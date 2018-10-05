@@ -4,11 +4,11 @@
 This page describes the steps to install PacBot. PacBot is built to be deployed in AWS mostly using managed services. There are 3 major components in PacBot.  
 
 ```
-PacBot Rule Engine                  : CloudWatch Rules, Lambda, AWS Batch, AWS Elastic Search
+PacBot Rule Engine                  : CloudWatch Rules, Lambda, AWS Batch, AWS ElasticSearch
 
-PacBot Web Application (UI & APIs)  : AWS ECS, Fargate, AWS Elastic Search, RDS
+PacBot Web Application (UI & APIs)  : AWS ECS, Fargate, AWS ElasticSearch, RDS
 
-PacBot Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS Elastic Search, Redshift, RDS
+PacBot Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS ElasticSearch, Redshift, RDS
 ```
 
 **List of AWS resources that will be created by the installer.**
@@ -19,7 +19,7 @@ PacBot Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS Elastic S
   * RDS
     * MySQL 5.6.X
   * Elasticsearch Service
-    * Elasticsearch version5.5
+    * Elasticsearch version 5.5
   * Redshift
     * Single Node
   * Batch
@@ -27,7 +27,7 @@ PacBot Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS Elastic S
   * Elastic Container Registry
     * Repositories - for batch job, API and UI
   * Elastic Container Service - [AWS Fargate](https://aws.amazon.com/fargate/)
-    * Clusters - for APIs and UI
+    * Clusters - for APIs, UI and Batch
     * Task Definitions - for APIs and UI
   * Lambda Functions
     * SubmitBatchJob and SubmitRuleJob
@@ -59,7 +59,7 @@ PacBot installer built using Python and Terraform. For the installer to run, you
       * python-terraform
       * termcolor
       * gitpython
-      * npm & sg
+      * npm
   
    4. Install latest versions of
       * Terraform
