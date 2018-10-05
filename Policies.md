@@ -54,7 +54,8 @@
 1.   [AWS Dynamo DB Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
 
 ```
- We are working to make all of the policies available in the open source version. This is not the exhaustive list.
+     We are working to make all of the policies available in the open source version. 
+     This is not the exhaustive list.
 ```
 
 ## Non white-listed S3 buckets should not be publicly accessible for write
