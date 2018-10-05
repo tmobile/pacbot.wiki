@@ -1,7 +1,7 @@
 # PacBot Policies
 
 
-1.	[Non white-listed S3 buckets should not be publicly accessible for write](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#non-white-listed-s3-buckets-should-not-be-publicly-accessible-for-write)
+1.	[Non white-listed S3 buckets should not be publicly accessible for write](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible-for-write)
 2.	[Non white-listed S3 buckets should not be publicly accessible for read](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#non-white-listed-s3-buckets-should-not-be-publicly-accessible-for-read)
 3.	[Security groups should not have inbound rule allowing 0.0.0.0/0 for non DMZ resources](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#security-groups-should-not-have-inbound-rule-allowing-00000-for-non-dmz-resources)
 4.	[Redshift endpoints should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#redshift-endpoints-should-not-be-publicly-accessible)
