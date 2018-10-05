@@ -2,11 +2,11 @@
 
 
 1.	[Non white-listed S3 buckets should not be publicly accessible for write](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible-for-write)
-2.	[Non white-listed S3 buckets should not be publicly accessible for read](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#non-white-listed-s3-buckets-should-not-be-publicly-accessible-for-read)
-3.	[Security groups should not have inbound rule allowing 0.0.0.0/0 for non DMZ resources](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#security-groups-should-not-have-inbound-rule-allowing-00000-for-non-dmz-resources)
-4.	[Redshift endpoints should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#redshift-endpoints-should-not-be-publicly-accessible)
+2.	[Non white-listed S3 buckets should not be publicly accessible for read](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible-for-read)
+3.	[Security groups should not have inbound rule allowing 0.0.0.0/0 for non DMZ resources](https://github.com/tmobile/pacbot/wiki/Policies#security-groups-should-not-have-inbound-rule-allowing-00000-for-non-dmz-resources)
+4.	[RDS snapshots should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#rds-snapshots-should-not-be-publicly-accessible)
 
-5.	[EC2 instances should not have any publicly accessible ports](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#ec2-instances-should-not-have-any-publicly-accessible-ports)
+5.	[EC2 instances should not have any publicly accessible ports](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-have-any-publicly-accessible-ports)
 
 6.	[EC2 instance should not have guard duty findings](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#ec2-instance-should-not-have-guard-duty-findings)
 7.	[Security group with RDP port 3389 should not be open to internet](https://github.com/tmobile/pacbot/wiki/Rules#security-group-with-rdp-port-3389-should-not-be-open-to-internet)
