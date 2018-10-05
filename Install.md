@@ -111,7 +111,7 @@ PacBot installer built using Python and Terraform. For the installer to run, you
 
 1. Clone the repo
 ```
-    git clone git@github.com:tmobile/pacman.git
+    git clone git@github.com:tmobile/pacbot.git
 ```
 
 2. Configure resource.json - Mandaory Changes
