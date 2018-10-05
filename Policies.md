@@ -9,7 +9,7 @@
 5.	[EC2 instances should not have any publicly accessible ports](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-have-any-publicly-accessible-ports)
 
 6.	[EC2 instance should not have guard duty findings](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instance-should-not-have-guard-duty-findings)
-7.	[Security group with RDP port 3389 should not be open to internet](https://github.com/tmobile/pacbot/wiki/Rules#security-group-with-rdp-port-3389-should-not-be-open-to-internet)
+7.	[Security group with RDP port 3389 should not be open to internet](https://github.com/tmobile/pacbot/wiki/Policies#security-group-with-rdp-port-3389-should-not-be-open-to-internet)
 8.	[Amazon EBS volumes should not be underutilized](https://github.com/tmobile/pacbot/wiki/Policies#amazon-ebs-volumes-should-not-be-underutilized) 
 9.	[EBS snapshots should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#ebs-snapshots-should-not-be-publicly-accessible)
 10.	[RDS snapshot should not be publicly accessible]( https://github.com/tmobile/pacbot/wiki/Policies#rds-snapshot-should-not-be-publicly-accessible)
