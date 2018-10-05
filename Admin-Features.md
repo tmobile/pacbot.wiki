@@ -1,0 +1,131 @@
+
+# PacBot Admin Features
+
+## Create Asset Group
+To Create new asset group follow below steps.
+### Step 1:
+
+Go to admin tab and click on Asset Group widget then click on **Create Asset Group** on your right.
+
+<img src="images/create-ag-0.PNG">
+
+### Step 2:
+Fill in the Group Details and click on **Next**
+
+<img src="images/create-ag-1.jpg">
+
+### Step 3:
+Select the Domains from the Domain Details and click on **Next**
+
+<img src="images/create-ag-2.PNG">
+
+### Step 4:
+Select the Targets from the Target Details and click on **Next**
+
+<img src="images/create-ag-3.PNG">
+
+### Step 5:
+Click on **CONFIG** from the selected Target type from the Attribute Details
+
+<img src="images/create-ag-4.PNG">
+
+### Step 6:
+Configure the attributes for target type and click close(**X**) button
+
+<img src="images/create-ag-5.PNG">
+
+### Step 7:
+Click on **Submit** to create the asset group
+
+<img src="images/create-ag-6.PNG">
+<img src="images/create-ag-7.PNG">
+
+## Asset Group - Update
+To update an asset group follow the below steps
+### Step 1:
+Go to admin tab and click on Asset Group widget then **Search** for the asset group to delete on your right.
+Click the drop down on the actions column to update and click **EDIT**
+
+<img src="images/update-ag-1.png">
+
+### Step 2:
+Update the Group Details if needed and click on **Next**
+
+<img src="images/update-ag-2.png">
+
+### Step 3:
+Update the attribute details by adding/removing target types and by adding/removing attributes if needed.
+Click on **Update** to update the asset group
+
+<img src="images/update-ag-3.png">
+<img src="images/update-ag-4.png">
+
+## Asset Group - Delete
+To delete an asset group follow the below steps
+### Step 1:
+Go to admin tab and click on Asset Group widget then **Search** for the asset group to delete on your right.
+Click the drop down on the actions column to delete and click **Delete**
+
+<img src="images/delete-ag-1.png">
+
+### Step 2:
+Click **DELETE** on the confirmation page
+
+<img src="images/delete-ag-2.png">
+
+<img src="images/delete-ag-3.png">
+
+## Target Types
+Target type refers to an actual entity for which PacBot collects data. Policies are evaluations are done on top of the data collected for a Target Type. In AWS each resource type is defined as a target type. You can create an logical entity, for example an API could be a target type and you could create rules measure some API policy compliance.
+
+## Target Type Creation
+To create a new target type follow below steps.
+### Step 1:
+Go to admin tab and click on Target Type widget then click on **CREATE TARGET TYPE** on your right.
+
+<img src="images/create-tt-1.png">
+
+### Step 2:
+Fill in the Target Type details and click on **Create**
+
+<img src="images/create-tt-2.png">
+<img src="images/create-tt-3.png">
+
+## Policy
+
+## Policy Creation
+To create new policy follow below steps.
+### Step 1:
+Go to admin tab and click on policies widget then click on **create policy** on your right.
+
+<img src="images/policy-create.jpg">
+
+### Step 2:
+Enter below required details then click create it will generate unique policy Id.
+
+<img src="images/policy-create-details.jpg">
+
+<img src="images/policyid.jpg">
+
+## Rule Creation
+### Step 1:
+Go to admin tab and click on Rules widget then click on **CREATE RULES** on your right.
+
+<img src="images/create-rule.jpg">
+
+### Step 2:
+Enter below required fields then click on **CREATE** button then it will create unique RuleId.
+
+<img src="images/rule-creation.jpg">
+
+<img src="images/ruleid.jpg">
+
+## Rule Invocation
+### Step 1:
+Go to admin tab and click on Rules widget then search RuleId which you would like to invoke
+
+click on Actions and select invoke
+
+<img src="images/invoke-rule.jpg">
+
+<img src="images/rule-invoked.jpg">
