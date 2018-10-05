@@ -118,8 +118,5 @@ Login as Admin user and go to the Admin page from the top menu. In the Admin sec
 See detailed instruction with screenshots on how to use the admin feature [here](https://github.com/tmobile/pacbot/wiki/Admin-Features
 )
 
-## User Guide / Wiki
-Wiki is [here](https://github.com/tmobile/pacbot/wiki) 
-
 ## License
 PacBot is open-sourced under the terms of section 7 of the Apache 2.0 license and is released AS-IS WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.
