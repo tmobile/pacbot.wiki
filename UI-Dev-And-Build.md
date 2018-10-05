@@ -33,7 +33,7 @@ Yay! you are good to start the application.
 Before we proceed to running the application, one last check, look at the application [configuration](https://github.com/tmobile/pacbot/blob/master/webapp/src/config/configurations.ts) and ensure required configurations have values, optional configuration can be skipped for now.
 
 Check the details about each configuration value [here](https://github.com/tmobile/pacbot/wiki/UI-Configuration)
-Check the details about each configuration value here
+
 *Let's start the application!*
 
 ### Development server
