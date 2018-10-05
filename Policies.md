@@ -1,0 +1,426 @@
+# PacBot Policies
+
+
+1.	[Non white-listed S3 buckets should not be publicly accessible for write](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#non-white-listed-s3-buckets-should-not-be-publicly-accessible-for-write)
+2.	[Non white-listed S3 buckets should not be publicly accessible for read](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#non-white-listed-s3-buckets-should-not-be-publicly-accessible-for-read)
+3.	[Security groups should not have inbound rule allowing 0.0.0.0/0 for non DMZ resources](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#security-groups-should-not-have-inbound-rule-allowing-00000-for-non-dmz-resources)
+4.	[Redshift endpoints should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#redshift-endpoints-should-not-be-publicly-accessible)
+
+5.	[EC2 instances should not have any publicly accessible ports](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#ec2-instances-should-not-have-any-publicly-accessible-ports)
+
+6.	[EC2 instance should not have guard duty findings](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#ec2-instance-should-not-have-guard-duty-findings)
+7.	[Security group with RDP port 3389 should not be open to internet](https://github.com/tmobile/pacbot/wiki/Rules#security-group-with-rdp-port-3389-should-not-be-open-to-internet)
+8.	[Amazon EBS volumes should not be underutilized](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#amazon-ebs-volumes-should-not-be-underutilized) 
+9.	[EBS snapshots should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#ebs-snapshots-should-not-be-publicly-accessible)
+10.	[RDS snapshot should not be publicly accessible]( https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#rds-snapshot-should-not-be-publicly-accessible)
+11.	[Amazon Redshift clusters should not be underutilized](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#amazon-redshift-clusters-should-not-be-underutilized)
+12.	[Elastic IP should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#elastic-ip-should-not-be-in-unused-state)
+13.	[Amazon RDS DB instances should not be idle](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#amazon-rds-db-instances-should-not-be-idle)
+14.	[Application ELB should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#application-elb-should-not-be-in-unused-state)
+15.	[RDS database endpoints should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#rds-database-endpoints-should-not-be-publicly-accessible)
+16.	[All AWS accounts should follow the IAM password policy](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#all-aws-accounts-should-follow-the-iam-password-policy)
+17.	[AWS Guard Duty service should be enabled on all regions of all AWS accounts](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#aws-guard-duty-service-should-be-enabled-on-all-regions-of-all-aws-accounts)
+18.	[Security groups should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#security-groups-should-not-be-in-unused-state)
+19.	[EBS volumes should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#ebs-volumes-should-not-be-in-unused-state)
+20.	[Load balancer should not be idle](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#load-balancer-should-not-be-idle)
+21.	[Classic ELB should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#classic-elb-should-not-be-in-unused-state)
+22.	[EC2 instances should not be in stopped state for more than 60 days](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#ec2-instances-should-not-be-in-stopped-state-for-more-than-60-days)
+23.	[VPC flow logs should be enabled for all VPCs](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#vpc-flow-logs-should-be-enabled-for-all-vpcs)
+24.	[Deprecated EC2 instances types should not be used to launch instances](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#deprecated-ec2-instances-types-should-not-be-used-to-launch-instances)
+25.	[Amazon EC2 instances should not have low utilization](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#amazon-ec2-instances-should-not-have-low-utilization)
+26.	[CORP ADFS integrated AWS accounts should not have IAM account for individuals](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#corp-adfs-integrated-aws-accounts-should-not-have-iam-account-for-individuals)
+27.	[Non Admin IAM roles should not have full IAM access](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#non-admin-iam-roles-should-not-have-full-iam-access)
+28.	[Lambda function invocations count should not exceed the threshold](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#lambda-function-invocations-count-should-not-exceed-the-threshold)
+29.	[All Mongo DB instances should be protected with access control mechanism](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#all-mongo-db-instances-should-be-protected-with-access-control-mechanism)
+30.	[IAM access key must be rotated every 90 days](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#iam-access-key-must-be-rotated-every-90-days)
+31.	[Lambda function throttle invocations should not exceed the threshold](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#lambda-function-throttle-invocations-should-not-exceed-the-threshold)
+32.	[All publicly accessible API behind API gateway should be protected with at least one custom authorizer](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#all-publicly-accessible-api-behind-api-gateway-should-be-protected-at-least-one-custom-authorizer)
+33.	[IAM users should not be inactive for more than 90 days](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#iam-users-should-not-be-inactive-for-more-than-90-days)
+34.	[Lambda functions should not have administrative permissions](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#lambda-functions-should-not-have-administrative-permissions)
+35.	[Ec2 with SSM agent rule](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#ec2-with-ssm-agent-rule)
+36.	[AWS service limits should be upgraded to match growing needs](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#aws-service-limits-should-be-upgraded-to-match-growing-needs)
+37.	[EC2 instances should not be publicly accessible on default MONGO DB port 27017](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#ec2-instances-should-not-be-publicly-accessible-on-default-mongo-db-port-27017)
+38.	[EC2 instances should not be publicly accessible on SSH port 22](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#ec2-instances-should-not-be-publicly-accessible-on-ssh-port-22)
+39.	[EC2 instances should not be publicly accessible on ports which are less than 1024](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#ec2-instances-should-not-be-publicly-accessible-on-ports-which-are-less-than-1024)
+40.	[EC2 instances should not be publicly accessible on default ELASTIC SEARCH port 9200](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#ec2-instances-should-not-be-publicly-accessible-on-default-elastic-search-port-9200)
+41.	[Security groups should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#aws-resources-should-be-tagged-with-mandatory-tags)
+42.	[EBS volumes should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#aws-resources-should-be-tagged-with-mandatory-tags) 
+43.	[Cloud formation stacks should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#aws-resources-should-be-tagged-with-mandatory-tags)
+44.	[Lambda functions should be tagged with mandatory tags ](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#aws-resources-should-be-tagged-with-mandatory-tags)
+45.	[S3 should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#aws-resources-should-be-tagged-with-mandatory-tags)
+46.	[Subnets should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#aws-resources-should-be-tagged-with-mandatory-tags)  
+47.	[AWS Lambda Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#aws-resource-application-tag-value-should-have-approved-application-name)
+48.	[AWS Classic Elastic Load Balancer Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#aws-resource-application-tag-value-should-have-approved-application-name)
+49.	[AWS Relational Database Service Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#aws-resource-application-tag-value-should-have-approved-application-name)
+50.  [AWS Dynamo DB Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policy-Knowledge-Base#aws-resource-application-tag-value-should-have-approved-application-name)
+
+
+## Non white-listed S3 buckets should not be publicly accessible for write
+### Pre-requisite: S3 Inventory
+### Description
+AWS S3 buckets cannot be publicly accessible for WRITE actions in order to protect S3 data from unauthorized users. An S3 bucket that allows WRITE (UPLOAD/DELETE) access to everyone (i.e. anonymous users) can provide attackers the capability to add, delete and replace objects within the bucket, which can lead to S3 data loss or unintended changes to applications using that bucket or a big bill.
+### Resolution
+To remediate this issue:
+1) Make the S3 bucket private by applying ACLs or bucket policies
+
+## Non white-listed s3 buckets should not be publicly accessible for read
+### Pre-requisite: S3 Inventory
+### Description
+Unprotected S3 buckets are one of the major causes for data theft and intrusions. Except for the S3 buckets used for hosting static website, none of the S3 buckets should be globally accessible for unauthenticated users or for 'Any AWS Authenticate Users'.
+### Resolution
+To re-mediate this issue:
+1) S3 buckets should be protected by using the bucket ACL and bucket policies
+2) If you want to share data via S3 buckets to other users
+3) you could create pre-signed URLs which will be valid only for short duration
+4) For example below command will generate a pre-signed URL for the file 'samplefile.zip' 
+ aws s3 presign --expires-in 36000 s3://sharedfolder/samplefile.zip
+5) This command will generate pre-signed URLS for every object in a S3 bucket
+ ```
+ aws s3 ls --recursive s3://sharedfolder | awk '{print $4}' | while read line; do aws s3 presign --expires-in 36000 s3://sharedfolder/$line; done
+ ```
+
+
+## Security groups should not have inbound rule allowing 0.0.0.0/0 for non dmz resources
+### Pre-requisite: Security Groups Inventory
+### Description
+It is best practice to allow required IP ranges and specific port in the security groups that will be used for securing EC2 instances in private subnets.
+### Resolution
+To remediate this issue:
+1) Edit the security groups and allow only specific IP ranges and ports
+
+
+## RDS snapshots should not be publicly accessible
+### Pre-requisite: RDS Snapshot Inventory
+### Description
+A RDS snapshot may contain sensitive or customer information. No RDS snapshot should be made public from our accounts. There are very rare cases where this might be required. Those cases have to go through exception process.
+### Resolution
+To remediate this issue:
+1) Make the snapshot private
+
+## EC2 instances should not have any publicly accessible ports
+### Pre-requisite: Ec2 Inventory
+### Description
+EC2 instances should not be directly accessible from internet (Except for the servers in DMZ zone). Ideally these instances should be behind firewall (AWS WAF or any other firewall).
+### Resolution
+To remediate this issue:
+1) Do not allow global access to well known ports of an EC2 instance directly.
+
+## EC2 instance should not have guard duty findings
+### Pre-requisite: Ec2 Inventory
+### Description
+Amazon GuardDuty is a managed threat detection service that continuously monitors your VPC flow logs, CloudTrail event logs and DNS logs for malicious or unauthorized behavior. When GuardDuty detects a suspicious or unexpected behavior in your AWS account, it generates a finding. A finding is a notification that contains information about a potential security threat identified by the GuardDuty service. The finding details includes data about the finding actor, the AWS resource(s) involved in the suspicious activity, the time when the activity occurred and so on.
+### Resolution
+To remediate this issue:
+1) Follow the step by step guide line provided for each finding from the Guard Duty console
+
+## Security group with RDP port 3389 should not be open to internet
+### Pre-requisite: Security Group Inventory
+### Description
+Global permission to access the well known services like RDP on port 3389 (Windows RDP) should not be allowed.
+### Resolution
+To remediate this issue:
+1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+
+## Amazon EBS volumes should not be underutilized
+### Pre-requisite:EBS volume Inventory
+### Description
+Charges begin when a volume is created. If a volume remains unattached or has very low write activity (excluding boot volumes) for a period of time, the volume is probably not being used.
+### Resolution
+To remediate this issue:
+1) Consider creating a snapshot and deleting the volume to reduce costs
+#### Alert Criteria
+Yellow: A volume is unattached or had less than 1 IOPS per day for the past 7 days.
+
+## EBS snapshots should not be publicly accessible
+### Pre-equisite:EBS Snapshot Inventory
+### Description
+Depending on the purpose for which the EBS was used, the snapshot might carry sensitive information about our cloud ecosystem or might carry customer PII or CPNI or it could be anything. The cases where we need to make a snapshot public is very rare, those cases have to go through an exception process
+### Resolution
+To remediate this issue:
+1) Make the snapshot private
+
+## RDS snapshot should not be publicly accessible
+### Pre-requisite: Snapshot Inventory
+### Description
+A RDS snapshot may contain sensitive or customer information. No RDS snapshot should be made public from our accounts. There are very rare cases where this might be required. Those cases have to go through exception process.
+### Resolution
+To remediate this issue:
+1) Make the snapshot private
+
+## Amazon Redshift clusters should not be underutilized
+### Pre-requisite: Redshift Inventory
+### Description
+If an Amazon Redshift cluster has not had a connection for a prolonged period of time or is using a low amount of CPU, we can use lower-cost options such as downsizing the cluster or shutting down the cluster and taking a final snapshot.
+
+#### Alert Criteria
+Yellow: A running cluster has not had a connection in the last 7 days.
+Yellow: A running cluster had less than 5% cluster-wide average CPU utilization for 99% of the last 7 days.
+### Resolution
+To remediate this issue:
+1) Consider shutting down the cluster and taking a final snapshot
+2) Or downsizeg the cluster
+
+## Elastic IP should not be in unused state
+### Pre-requisite: Elasticip Inventory
+### Description
+EIPs are static IP addresses designed for dynamic cloud computing. Unlike traditional static IP addresses, EIPs can mask the failure of an instance or Availability Zone by remapping a public IP address to another instance in your account. A nominal charge is imposed for an EIP that is not associated with a running instance.
+### Resolution
+To remediate this issue:
+1) Associate the EIP with a running active instance
+2) Or Release the unassociated EIP
+
+
+## Amazon RDS DB instances should not be idle
+### Pre-requisite: Rdsdb Inventory
+### Description
+If a DB instance has not had a connection for a prolonged period of time, you can delete the instance to reduce costs. If persistent storage is needed for data on the instance, you can use lower-cost options such as taking and retaining a DB snapshot. Manually created DB snapshots are retained until you delete them.
+### Resolution
+To remediate this issue:
+1) Consider taking a snapshot of the idle DB instance and then deleting it
+
+## Application ELB should not be in unused state
+### Pre-requisite: Appelb Inventory
+### Description
+Un-used assets should be terminated promptly for obvious cost saving reasons
+### Resolution
+To remediate this issue:
+1) Terminate the ELB if it is no longer required
+
+## RDS database endpoints should not be publicly accessible
+### Pre-requisite: Rdsdb Inventory
+### Description
+A publicly accessible database end-point would be vulnerable to bruteforce login attempts and subsequent data leak /loss. Unauthorised access attempts should be restricted to minimize security risks.
+### Resolution
+To remediate this issue:
+1) To restrict access to any publicly accessible RDS database instance, you must disable the database Publicly Accessible flag and update the VPC security group associated with the instance.
+
+## All AWS accounts should follow the IAM password policy
+### Pre-requisite: Account Inventory
+### Description
+Enforce a strong password policy on IAM console authentications. By default AWS does not configure the maximal strength password complexity policy on your behalf.
+### Resolution
+To remediate this issue:
+1) Log into your AWS console
+2) Go to the IAM service
+3) On the left menu select Password Policy which should be the bottom option
+4) Set the Minimum Password Length form field to XX (or higher) and Select each of the checkboxes so that all four required complexity options are selected
+
+## AWS Guard Duty service should be enabled on all regions of all AWS accounts
+### Pre-requisite: Account Inventory
+### Description
+All the AWS accounts should have guard duty enabled. Amazon GuardDuty is a managed threat detection service that continuously monitors for malicious or unauthorized behavior to help you protect your AWS accounts and workloads. It monitors for activity such as unusual API calls or potentially unauthorized deployments that indicate a possible account compromise. GuardDuty also detects potentially compromised instances or reconnaissance by attackers
+### Resolution
+To remediate this issue:
+1) Enable Guardduty for all regions.
+
+## Security groups should not be in unused state
+### Pre-requisite: Sg Inventory
+### Description
+Cleaning up un-used security groups is best practice to keep the security groups upto date and relevant.
+### Resolution
+To remediate this issue:
+1) Delete the unused security groups
+
+## EBS volumes should not be in unused state
+### Pre-requisite: Volume Inventory
+### Description
+Un-used assets should be terminated promptly for obvious cost saving reasons
+### Resolution
+To remediate this issue:
+1) Delete the volume if it is no longer required
+
+## Load balancer should not be idle
+### Pre-requisite: Classicelb Inventory
+### Description
+Checks your Elastic Load Balancing configuration for load balancers that are not actively used. Any load balancer that is configured accrues charges. If a load balancer has no associated back-end instances or if network traffic is severely limited, the load balancer is not being used effectively.
+### Resolution
+To remediate this issue:
+1) If your load balancer has no active back-end instance then consider registering instances or deleting your load balancer
+
+## Classic ELB should not be in unused state
+### Pre-requisite: Classicelb Inventory
+### Description
+Un-used assets should be terminated promptly for obvious cost saving reasons
+### Resolution
+To remediate this issue:
+1) Terminate the ELB if it is no longer required
+
+## EC2 instances should not be in stopped state for more than 60 days
+### Pre-requisite: Ec2 Inventory
+### Description
+Stopped EC2 instances still incur cost for the volumes, elastic IP associated with it, potential AWS marketplace license costs as well.
+### Resolution
+To remediate this issue:
+1) Terminate the EC2 instance if it is no longer required.
+
+## VPC flow logs should be enabled for all VPCs
+### Pre-requisite: Vpc Inventory
+### Description
+VPC flow logs provide vital information for debugging and forensic exercise in case of any incidents. These should be always enabled
+### Resolution
+To remediate this issue:
+1) Enable VPC flow logs
+
+## Deprecated EC2 instances types should not be used to launch instances
+### Pre-requisite: Ec2 Inventory
+### Description
+Deprecated Ec2 instance types (Old generation instance types) should not be used. Using old generation instance types have cost implication, they are not covered in our RI purchase as well
+### Resolution
+To remediate this issue:
+1) Stop the instance and change the instance type to a newer generation one and start it
+
+## Amazon EC2 instances should not have low utilization
+### Pre-requisite: Ec2 Inventory
+### Description
+Checks the Amazon Elastic Compute Cloud (Amazon EC2) instances that were running at any time during the last 14 days and alerts yu if the daily CPU utilization was 10% or less and network I/O was 5 MB or less on 4 or more days.
+
+### Resolution
+To remediate this issue:
+1) Consider stopping or terminating instances that have low utilization
+
+## AWS Accounts should have one corp AD identity provider configured
+### Pre-requisite: Iamuser Inventory
+### Description
+Every AWS account should be configured with corp AD as IAM Identity provider. This identity provider is required for logging into AWS with our corp AD account
+### Resolution
+To remediate this issue:
+1) Add the corp AD identity provider configuration back to the AWS account
+
+## Non Admin IAM roles should not have full IAM access
+### Pre-requisite: Iamrole Inventory
+### Description
+Only the role named 'Admin' should have full access to IAM. No other AWS role is supposed have IAM full access.
+### Resolution
+To remediate this issue:
+1) Remove the IAM privilleges from that role.
+
+## Lambda function invocations count should not exceed the threshold
+### Pre-requisite: Lambda Inventory
+### Description
+AWS Lambda is cheap but is pay per use. An errant lambda function calling itself, cyclic lambda function calls bentween functions can result is huge bills. Any lambda functions that is going to exceed 1 million executions a day should be reviewed.
+### Resolution
+To remediate this issue:
+1) Review the code and design and inspect if there is any problem with the logic. If it known and expected behaviour please request for an exception.
+
+## All Mongo DB instances should be protected with access control mechanism
+### Pre-requisite: Ec2 Inventory
+### Description
+To prevent data theft and data loss all Mongo DBs should be protected with access control mechanism.
+### Resolution
+To remediate this issue:
+1) Disable anonymous access to MongoDB
+
+## IAM access key must be rotated every 90 days
+### Pre-requisite: Iamuser Inventory
+### Description
+Access keys of IAM accounts should be rotated every 90 days in order to decrease the likelihood of accidental exposures and protect AWS resources against unauthorized access
+### Resolution
+To remediate this issue:
+1) Rotate the access keys every 90 days
+
+## Lambda function throttle invocations should not exceed the threshold
+### Pre-requisite: Lambda Inventory
+### Description
+Lambda function throttle invocations should not exceed the threshold
+### Resolution
+To remediate this issue:
+1) Review the code and design and inspect if there is any problem with the logic. If it known and expected behaviour please request for an exception.
+
+## All publicly accessible API behind API gateway should be protected with at least one custom authorizer
+### Pre-requisite: Api Inventory
+### Description
+AWS API gateway resources are by default publicly accessible, all of the API resources should be protected by a Authorizer or a API key. Unprotected API's can lead to data leaks and security breaches.
+### Resolution
+To remediate this issue:
+1) Protect the API gateway with an API key OR Use a custom authorizers at the gateway level
+
+## IAM users should not be inactive for more than 90 days
+### Pre-requisite: Iamuser Inventory
+### Description
+IAM users who have not logged into AWS and have no API activity for 90 days will be considered inactive IAM users and their accounts will be terminated.
+### Resolution
+To remediate this issue:
+1) Reach out to xxxxxx@t-mobile.com for exceptions
+
+## Lambda functions should not have administrative permissions
+### Pre-requisite: Lambda Inventory
+### Description
+Lambda functions should not have administrative permissions (Managed Policy : AdministratorAccess). Least privileges should be granted to lambda functions. Also IAM privileges should never be granted to lambda functions. (Exceptional cases has to be reviewed and prior whitelisting would be required.)
+### Resolution
+To remediate this issue:
+1) Remove AdministratorAccess policy associated with lambda functions
+2) Remove IAM privileges associated with the lambda function
+
+## Ec2 with SSM agent rule
+### Pre-requisite: Ec2 Inventory
+### Description
+This rule checks if EC2 instance has SSM agent with pingstatus as Online, if not its an issue
+### Resolution
+To remediate this issue:
+
+## AWS service limits should be upgraded to match growing needs
+### Pre-requisite: Account Inventory
+### Description
+All AWS service limits should be extended from time to time based on the growing needs. Cloudformation execution, Auotscalling or A,B deplymnet for production workloads may fail if the service limit is reached causing downtime. Proactively service limits should be extended when limit thresholds reach 75% or above
+### Resolution
+To remediate this issue:
+1) Open a case with AWS and increase the service limits
+
+## EC2 instances should not be publicly accessible on default MONGO DB port 27017
+### Pre-requisite: Ec2 Inventory
+### Description
+Global permission to access the well known services like TCP on port 27017 (Mongo DB) should not be allowed.
+### Resolution
+To remediate this issue:
+1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+
+## EC2 instances should not be publicly accessible on SSH port 22
+### Pre-requisite: Ec2 Inventory
+### Description
+SSH port 22 should not be accessible from internet. Port 22 should be open only to the internal 10.*.*.* network. Further reducing the permitted IP addresses or ranges allowed to communicate to destination hosts on TCP port 22 is recommended. An exposed SSH port 22 pose a great security risk. Dedicated bastion hosts can have port open to internet with appropriate SSH config.
+### Resolution
+To remediate this issue:
+1) Remove the rule from the security groups that allows inbound access from 0.0.0.0/0.
+
+
+## EC2 instances should not be publicly accessible on ports which are less than 1024
+### Pre-requisite: Ec2 Inventory
+### Description
+Global permission to access the well known services running on privileged ports should not be allowed.
+### Resolution
+To remediate this issue:
+1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+
+## EC2 instances should not be publicly accessible on default ELASTIC SEARCH port 9200
+### Pre-requisite: Ec2 Inventory
+### Description
+Global permission to access the well known services like TCP on Port 9200 (Elastic Search) should not be allowed.
+### Resolution
+To remediate this issue:
+1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+
+## AWS Resources should be tagged with mandatory tags 
+### Description
+All AWS assets should be tagged with following mandatory tags. Application, XXX, YYY and ZZZ. Assets without these mandatory tags will be marked as non-complaint. Below is an example for the tag value pairs.
+
+Tag name: Application
+Example value: Rebellion
+
+Each asset should at least have these 4 mandatory tags. You can have additional tags as well.
+### Resolution
+To remediate this issue:
+1) Add the mandatory tags to the assets
+2) Follow the Cloud Asset Tagging guidelines.
+   
+### Note
+This policy can applied for all AWS resources types which can be taggable. example(EC2/S3/Lambda/RDS.....).
+
+## AWS Resource application tag value should have approved application name
+### Description
+The value of 'Application' tag of the asset should be one of the application names approved by the cloud intake team. Assets with wrong value for Application tag would generally get orphaned from monitoring, patching, centralized access control, etc. Lot of auomations rely on correct application tag and care should be taken to make sure all assets are tagged with correct value for this tag.
+
+### Resolution
+To remediate this issue:
+1) Add correct value for the Application tag.
+### Note
+This policy can applied for all AWS resources types which can be taggable. example(EC2/S3/Lambda/RDS.....).
