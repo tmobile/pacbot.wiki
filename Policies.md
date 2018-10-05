@@ -1,6 +1,5 @@
 # PacBot Policies
 
-
 1.	[Non white-listed S3 buckets should not be publicly accessible for write](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible-for-write)
 2.	[Non white-listed S3 buckets should not be publicly accessible for read](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible-for-read)
 3.	[Security groups should not have inbound rule allowing 0.0.0.0/0 for non DMZ resources](https://github.com/tmobile/pacbot/wiki/Policies#security-groups-should-not-have-inbound-rule-allowing-00000-for-non-dmz-resources)
@@ -54,6 +53,9 @@
 49.	[AWS Relational Database Service Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
 1.   [AWS Dynamo DB Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
 
+```
+ We are working to make all of the policies available in the open source version. This is not the exhaustive list.
+```
 
 ## Non white-listed S3 buckets should not be publicly accessible for write
 ### Pre-requisite: S3 Inventory
