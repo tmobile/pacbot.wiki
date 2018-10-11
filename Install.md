@@ -109,6 +109,7 @@ PacBot installer built using Python and Terraform. For the installer to run, you
 
 ## Install
 
+
 1. Clone the repo
 ```
     git clone git@github.com:tmobile/pacbot.git
@@ -146,6 +147,19 @@ PacBot installer built using Python and Terraform. For the installer to run, you
 **Once the installation is complete, go to the PacBot ELB URL to access the web application. Use the default credentials**
   * Admin User : admin@pacbot.org / pacman
   * Readonly User : user@pacbot.org / user
+
+## Uninstall
+```
+
+python setup_pacman.py destroy
+
+```
+'destroy' will terminate all the resources created during the installation.
+
+## Troubleshooting
+Installation issues will be mostly around permissions and dependencies required by the installer. Please make sure all the dependencies are installed correctly before installing PacBot. If you missed any and the installer throws error half way through, the best option would be to run the destroy and then install again.
+
+_The installer was the latest addition to the project. It is still in its infancy. Nevertheless you should be able to get everything up and running with a little help from a cup of coffee._ 😄 
 
 
 ## Adding New AWS Accounts to PacBot to Monitor
