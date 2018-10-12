@@ -136,7 +136,7 @@ PacBot installer built using Python and Terraform. For the installer to run, you
 
 4. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
 ```
-    python setup_pacman.py install
+    sudo python setup_pacman.py install
 ```
 5. Tail the installation logs
 ```
