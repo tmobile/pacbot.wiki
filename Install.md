@@ -151,7 +151,7 @@ PacBot installer built using Python and Terraform. For the installer to run, you
 ## Uninstall
 ```
 
-python setup_pacman.py destroy
+sudo python setup_pacman.py destroy
 
 ```
 'destroy' will terminate all the resources created during the installation.
