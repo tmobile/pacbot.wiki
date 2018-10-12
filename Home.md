@@ -19,7 +19,7 @@ Asset groups are not for just setting the scope of the data shown in the UI. It 
 
 ## PacBot Key Capabilities
 
-* Continous compliance assessment.
+* Continuous compliance assessment.
 * Detailed compliance reporting.
 * Auto-Fix for policy violations.
 * Omni Search - Ability to search all discovered resources.
@@ -33,14 +33,14 @@ Asset groups are not for just setting the scope of the data shown in the UI. It 
 * Supports multiple AWS accounts.
 * Completely automated installer.
 * Customizable dashboards.
-* OAuth Support.
+* OAuth2 Support.
 * Azure AD integration for login.
 * Role-based access control.
 * Asset 360 degree.
 
 
 ## Technology Stack
-* Front End - AngularJS 5
+* Front End - Angular 4
 * Backend End APIs, Jobs, Rules - Java
 * Installer - Python and Terraform
   
