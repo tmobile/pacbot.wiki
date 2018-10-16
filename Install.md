@@ -75,7 +75,7 @@ PacBot installer built using Python and Terraform. For the installer to run, you
 
 1. Installer System: 
   ```
-      Recommended to use Amazon Linux / CentOS 7 
+      Recommended to use Amazon Linux / CentOS 7 / Ubuntu
   ```
 
 2. Install Git
