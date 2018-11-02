@@ -1,4 +1,4 @@
-1. **How to Add new Account to PacBot Manually?**
+  **How to Add new Account to PacBot Manually?**
 
     For on-boarding new account to PacBot follow below steps from wiki.
 
