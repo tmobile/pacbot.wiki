@@ -7,7 +7,6 @@ You probably missing an index. As a short-term fix please create the below index
 
 
 PUT exceptions {
-
     "mappings": {
       "sticky_exceptions": {
         "properties": {
