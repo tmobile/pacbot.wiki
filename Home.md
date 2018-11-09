@@ -48,11 +48,11 @@ Asset groups are not for just setting the scope of the data shown in the UI. It 
 * AWS ECS & ECR - For hosting UI and APIs
 * AWS Batch - For rules and resource collection jobs
 * AWS CloudWatch Rules - For rule trigger, scheduler
-* AWS Redshit - Data warehouse for all the inventory collected from multiple sources
+* AWS Redshift - Data warehouse for all the inventory collected from multiple sources
 * AWS Elastic Search - Primary data store used by the web application
 * AWS RDS - For admin CRUD functionalities
 * AWS S3 - For storing inventory files and persistent storage of historical data
-* AWS Lambda - For gluing few components of PacBot
+* AWS Lambda - For glueing few components of PacBot
 
 PacBot installer automatically launches all of these services configure them. For detailed instruction on installation look at the installation documentation. 
 
@@ -100,7 +100,7 @@ Detailed installation instructions are available [here](https://github.com/tmobi
 
 ## Usage
 
-The installer will launch required AWS services listed in the [installation instructions](https://github.com/tmobile/pacbot/wiki/Install). After successful installation hit the UI load balancer URL. Login into the application using the credentials supplied during the installation. The results from the policy evaluation will start getting populated within an hour. Trendline widgets will be populated when there are at least two data points.
+The installer will launch required AWS services listed in the [installation instructions](https://github.com/tmobile/pacbot/wiki/Install). After successful installation hit the UI load balancer URL. Login into the application using the credentials supplied during the installation. The results from the policy evaluation will start getting populated within an hour. Trend line widgets will be populated when there are at least two data points.
 
 ```
 When you install PacBot, the AWS account where you install is the source account. PacBot installed on the source account can monitor other target AWS accounts. Refer to the instructions [here](https://github.com/tmobile/pacbot/wiki/Install) to add new accounts to PacBot. By default source account will be monitored by PacBot.
