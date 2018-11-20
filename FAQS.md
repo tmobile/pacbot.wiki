@@ -92,4 +92,15 @@ PUT "exceptions": {
 
 If you are looking to add a new DB user please follow the below steps.
 
-1.
+1. Insert user to oauth_user table
+```SQL
+  insert into oauth_user(id,user_id,user_name,first_name,last_name,email,created_date,modified_date) values (1,'<userid>','<name>','<first name>','<last name>','<email>',CURDATE(),CURDATE());
+```
+2. Insert user credentials to oauth_user_credentials. 
+   You need to bcrypt the password and could possibly use some online tool
+   https://www.browserling.com/tools/bcrypt
+```SQL
+insert into oauth_user_credentials (id, password, type) values('<id>','<bcrypted password','db');
+```
+
+
