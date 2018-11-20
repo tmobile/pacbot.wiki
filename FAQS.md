@@ -88,3 +88,8 @@ PUT "exceptions": {
   }
 }
 ```
+## How can I add a new user ?
+
+If you are looking to add a new DB user please follow the below steps.
+
+1.
