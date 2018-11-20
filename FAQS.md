@@ -97,10 +97,16 @@ If you are looking to add a new DB user please follow the below steps.
   insert into oauth_user(id,user_id,user_name,first_name,last_name,email,created_date,modified_date) values (1,'<userid>','<name>','<first name>','<last name>','<email>',CURDATE(),CURDATE());
 ```
 2. Insert user credentials to oauth_user_credentials. 
-   You need to bcrypt the password and could possibly use some online tool
-   https://www.browserling.com/tools/bcrypt
+   You need to bcrypt the password. 
+   You could possibly use some online tool. For e.g https://www.browserling.com/tools/bcrypt
 ```SQL
-insert into oauth_user_credentials (id, password, type) values('<id>','<bcrypted password','db');
+   insert into oauth_user_credentials (id, password, type) values('<id>','<bcrypted password','db');
 ```
-
-
+3. Insert the role mapping to oauth_user_role_mapping
+          Role ids supported
+              1- Normal User
+              2- Admin User
+```SQL
+insert into oauth_user_role_mapping(userRoleId,userId,roleId,clientId,allocator,createdDate,modifiedDate) values 
+('<id>','<userid>','<role_id>','22e14922-87d7-4ee4-a470-da0bb10d45d3','PaBotAdmin','CURDATE(),CURDATE()),
+```
