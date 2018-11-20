@@ -168,22 +168,22 @@ _The installer was the latest addition to the project. It is still in its infanc
 1. **IAM Role Changes**
    The account where PacBot is installed is called base account. The accounts that are monitored by PacBot is called client account.
 
-    * Client Account Change: Create an IAM role named pacman_ro and attach ReadOnlyAccess, AmazonGuardDutyReadOnlyAccess & AWSSupportAccess policies. Allow pacman_ro from the base account to assume this role.
-      Sample trust configuration for pacman_ro role is here
+    * Client Account Change: Create an IAM role named pacbot_ro and attach ReadOnlyAccess, AmazonGuardDutyReadOnlyAccess & AWSSupportAccess policies. Allow pacbot_ro from the base account to assume this role.
+      Sample trust configuration for pacbot_ro role is here
         ```javascript
         {
           "Version":"2012-10-17",
           "Statement":[
             {"Effect":"Allow",
             "Principal":{
-              "AWS":["arn:aws:iam::Base_Account_ID:role/pacman_ro"]
+              "AWS":["arn:aws:iam::Base_Account_ID:role/pacbot_ro"]
               },
               "Action":"sts:AssumeRole"
               }]
           }
         ```
 
-    * Base Account Change: Fetch client account pacman_ro role arn and update pacman_ro policy which is associated with pacman_role in Base account. Sample pacman_ro policy, 
+    * Base Account Change: Fetch client account pacbot_ro role arn and update pacbot_ro policy which is associated with pacman_role in Base account. Sample pacbot_ro policy, 
         ```javascript
         {
           "Version":"2012-10-17",
@@ -191,7 +191,7 @@ _The installer was the latest addition to the project. It is still in its infanc
             {"Sid":"",
             "Effect":"Allow",
             "Action":"sts:AssumeRole",
-            "Resource":["arn:aws:iam::Client_Account_ID_1:role/pacman_ro","arn:aws:iam::Client_Account_ID_2:role/pacman_ro"]
+            "Resource":["arn:aws:iam::Client_Account_ID_1:role/pacman_ro","arn:aws:iam::Client_Account_ID_2:role/pacbot_ro"]
             }]
         }
         ```
