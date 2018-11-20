@@ -109,7 +109,7 @@ If you are looking to add a new DB user please follow the below steps.
           Role ids supported
 
               1- Normal User
-              2- Admin User
+              703- Admin User
 ```SQL
 insert into oauth_user_role_mapping(userRoleId,userId,roleId,clientId,allocator,createdDate,modifiedDate) values 
 ('<id>','<userid>','<role_id>','22e14922-87d7-4ee4-a470-da0bb10d45d3','PaBotAdmin','CURDATE(),CURDATE()),
