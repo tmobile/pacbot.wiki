@@ -77,33 +77,37 @@ PacBot installer built using Python and Terraform. For the installer to run, you
   ```
       Recommended to use Amazon Linux / CentOS 7 / Ubuntu
   ```
-
-2. Install Git
+2. System Configurations: 
+  ```
+      Recommended instance type: t2.large (Minimum 8GB memory)
+      VPC: Same as where PacBot is desired to be installed
+  ```
+3. Install Git
    
 ```
     sudo yum install git
 ```
 
-3. Install Pip & required modules
+4. Install Pip & required modules
 ```
     sudo yum install -y epel-release python-pip
     sudo pip install -r requirements.txt
 ```
 
-4. Install other dependencies
+5. Install other dependencies
 ```
      sudo yum -y install java-1.8.0-openjdk npm docker maven wget unzip mysql
      sudo systemctl start docker
 ```
 
-5. To install terraform, download the latest version
+6. To install terraform, download the latest version
 ```
      wget https://releases.hashicorp.com/terraform/0.11.8/terraform_0.11.8_linux_amd64.zip
      unzip terraform_0.11.8_linux_amd64.zip
      mv terraform /bin/
 ```
 
-6. To install UI build dependencies, please click [here](https://github.com/tmobile/pacbot/wiki/UI-Development-&-Build)
+7. To install UI build dependencies, please click [here](https://github.com/tmobile/pacbot/wiki/UI-Development-&-Build)
 
 
 
