@@ -114,7 +114,12 @@ Go to admin tab and click on Rules widget then click on **CREATE RULES** on your
 <img src="images/create-rule.jpg">
 
 ### Step 2:
-Select the Rule Type as federated rule and upload the jar which you have created under the target folder of your custom rule class
+Select the policy you created during the policy creation
+
+<img src="images/selectPolicy.PNG">
+
+### Step 3:
+After configuring the required data,select the Rule Type as federated rule and upload the jar which you have created under the target folder of your custom rule class
 
 <img src="images/federatedRule.PNG">
 
