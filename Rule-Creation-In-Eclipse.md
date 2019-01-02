@@ -1,8 +1,8 @@
 # PacBot Rule Creation
 
-## Create Federated/Managed Custom Rules in PacBot
+## Create Federated Custom Rules in PacBot
 
-To create federated/managed custom rules in pacbot follow below steps.
+To create federated custom rules in pacbot follow below steps.
 ### Step 1:
 
 Go to Eclipse(Package Explorer)-->Right click-->New-->Maven-->Maven Project
@@ -26,7 +26,7 @@ Note: Make sure your pom has the groupid,artifactid and name as of your project 
 
 <img src="images/RuleExecutor.PNG">
 
-NOTE: [You can test it from your main method thoroughly by just providing necessary params and calling the execute method](https://github.com/tmobile/pacbot/wiki/Rule-creation-in-eclipse#main-method-test) but it will not post the data to ES.**[Recommended]**
+NOTE: [You can test it from your main method thoroughly by just providing necessary params and calling the execute method](https://github.com/tmobile/pacbot/wiki/Rule-Creation-In-Eclipse#main-method-test) but it will not post the data to ES.**[Recommended]**
 
 ### Step 5:
 Go to Debug configuration-->Java Application-->New-->give class name-->select project-->select the class as shown
@@ -42,7 +42,7 @@ ES_URI is to get the inventory and to post the issues
 ### Step 7:
 Configure your rule in PacBot [Rule configuration steps from admin page](https://github.com/tmobile/pacbot/wiki/Admin-Features#Policy)
 
-NOTE : Before configuring, please thoroughly test your code from [Main method](https://github.com/tmobile/pacbot/wiki/Rule-creation-in-eclipse#main-method-test) to avoid posting wrong data to the ES **[Recommended]**
+NOTE : Before configuring, please thoroughly test your code from [Main method](https://github.com/tmobile/pacbot/wiki/Rule-Creation-In-Eclipse#main-method-test) to avoid posting wrong data to the ES **[Recommended]**
 
 ### Step 8:
 After the configuration-->go to admin-->select your rule at the left->copy the ruleParams as shown
