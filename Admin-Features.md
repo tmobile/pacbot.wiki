@@ -114,6 +114,12 @@ Go to admin tab and click on Rules widget then click on **CREATE RULES** on your
 <img src="images/create-rule.jpg">
 
 ### Step 2:
+While entering the rule params, give the ruleKey as in your class key as shown below
+
+<img src="images/ruleKeyParam.jpg">
+<img src="images/ruleKeyParam1.jpg">
+
+### Step 3:
 Enter below required fields then click on **CREATE** button then it will create unique RuleId.
 
 <img src="images/rule-creation.jpg">
