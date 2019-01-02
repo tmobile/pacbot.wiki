@@ -5,3 +5,4 @@
 * [Policies](https://github.com/tmobile/pacbot/wiki/Policies)
 * [UI Configuration](https://github.com/tmobile/pacbot/wiki/UI-Configuration)
 * [UI Dev And Build](https://github.com/tmobile/pacbot/wiki/UI-Dev-And-Build)
+* [Rule Creation And Troubleshoot](https://github.com/tmobile/pacbot/wiki/Rule-Creation-And-Troubleshoot)
