@@ -65,7 +65,7 @@ Go to Eclipse now-->debug configuration-->Java Application-->Select the class wh
 <img src="images/arguments.PNG">
 
 ## Main Method Test
-<img src="images/mainMethodTest.PNG">
+<img src="images/mainMethodTest1.PNG">
 
 
 
