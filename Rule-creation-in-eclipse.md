@@ -59,7 +59,7 @@ Scroll down and copy the escaped string
 <img src="images/escapedString.PNG">
 
 ### Step 11:
-Go to Eclipse now-->debug configuration-->Java Application-->Select the class which you wanted to test-->add the arguments as shown below
+Go to Eclipse now-->debug configuration-->Java Application-->Select the class which you wanted to test-->add the arguments as shown below-->apply-->debug
 <img src="images/arguments.PNG">
 
 
