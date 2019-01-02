@@ -55,6 +55,10 @@ Go to json escape online tool-->paste your json string to escape here
 <img src="images/escapeEditor.PNG">
 
 
+Scroll down and copy the escaped string
+<img src="images/escapedString.PNG">
+
+
 
 
 
