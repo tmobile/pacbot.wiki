@@ -125,8 +125,8 @@ After configuring the required data,select the Rule Type as federated rule and u
 <img src="images/federatedRule.PNG">
 
 ### Step 3:
-While entering the rule params, give the ruleKey as in your class key as shown below.
-severity as critical,high,medium,low and ruleCategory as governance,security,costOptimization etc
+While entering the rule params, give the ruleKey as in your class key as shown below,
+severity as one of the critical,high,medium,low and ruleCategory as one of the governance,security,costOptimization etc
 Also enter your rule based params if exists.
 
 <img src="images/ruleKeyParam.PNG">
