@@ -38,7 +38,7 @@ NOTE : BASE_AWS_ACCOUNT is required in the env only when you describing the clie
 ES_URI is to get the inventory and to post the issues 
 
 ### Step 7:
-Configure the rule in PacBot [Rule configuration steps from admin page](https://github.com/tmobile/pacbot/wiki/Admin-Features#Policy)
+Configure your rule in PacBot [Rule configuration steps from admin page](https://github.com/tmobile/pacbot/wiki/Admin-Features#Policy)
 
 
 
