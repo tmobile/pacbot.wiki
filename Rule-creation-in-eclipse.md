@@ -1,11 +1,11 @@
 # PacBot Rule Creation
 
-## Create Custom Rules in PacBot
+## Create federated/managed Custom Rules in PacBot
 
-To create custom rules in pacbot follow below steps.
+To create federated/managed custom rules in pacbot follow below steps.
 ### Step 1:
 
-Go to Eclipse and create maven java project.
+Go to Eclipse and create a maven java project.
 
 <img src="images/create-maven-java-project.PNG">
 
