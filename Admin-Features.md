@@ -152,14 +152,15 @@ click on Actions and select invoke
 
 <img src="images/rule-invoked.jpg">
 
-## Rule Troubleshooting : To insure the rule is successfully created then follow the steps
-### Step 1:Execute the below query and ensure the entry
+## Rule Troubleshooting  
+## To insure the rule is successfully created then follow the steps
+### Step 1:
+Execute the below query and ensure the entry
 SELECT * FROM cf_RuleInstance A, cf_Policy B WHERE A.policyId = B.policyId AND A.status = 'ENABLED' AND B.policyId = 'PacMan_TaggingRule_version-1' AND A.ruleId = 'PacMan_TaggingRule_version-1_Ec2TaggingRule_ec2'
 
-NOTE : RuleId which mentioned in the above query is an example
+NOTE : ruleId and policyId which mentioned in the above query is an example
 
 ### Step 2:
-
 Go to compliance tab in the PacBot-->search the rule which you have configured-->and find the entry 
 
 <img src="images/complianncePage.PNG">
