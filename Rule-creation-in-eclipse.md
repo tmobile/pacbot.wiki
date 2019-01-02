@@ -48,6 +48,8 @@ After the configuration-->go to admin-->select your rule at the left->copy the r
 Go to json online editor-->paste your json and remove the white space if any
 <img src="images/jsonParams.PNG">
 
+NOTE : Make sure there should not be any space between the alexakeyword's value and ruleType's value, otherwise error will throw
+
 
 
 
