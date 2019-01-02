@@ -64,7 +64,7 @@ Scroll down and copy the escaped string
 Go to Eclipse now-->debug configuration-->Java Application-->Select the class which you wanted to test-->add the arguments as shown below-->apply-->debug
 <img src="images/arguments.PNG">
 
-**Main Method Test**
+## Main Method Test
 <img src="images/mainMethodTest.PNG">
 
 
