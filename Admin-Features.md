@@ -130,5 +130,3 @@ click on Actions and select invoke
 
 <img src="images/rule-invoked.jpg">
 
-# PacBot Admin Features Test
-<img src="images/create-maven-java-project.jpg">
