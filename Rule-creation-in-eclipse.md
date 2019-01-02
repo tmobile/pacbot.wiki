@@ -26,6 +26,8 @@ Note: Make sure your pom has the groupid,artifactid and name as of your project 
 
 <img src="images/RuleExecutor.PNG">
 
+NOTE:[ You can test it from your main method by just providing necessary params and calling the execute method](https://github.com/tmobile/pacbot/wiki/Rule-creation-in-eclipse#Main Method Test) but it will not post the data to ES.
+
 ### Step 5:
 Go to Debug configuration-->Java Application-->New-->give class name-->select project-->select the class as shown
 <img src="images/debugConfig.PNG">
@@ -61,6 +63,10 @@ Scroll down and copy the escaped string
 ### Step 11:
 Go to Eclipse now-->debug configuration-->Java Application-->Select the class which you wanted to test-->add the arguments as shown below-->apply-->debug
 <img src="images/arguments.PNG">
+
+**Main Method Test**
+<img src="images/mainMethodTest.PNG">
+
 
 
 
