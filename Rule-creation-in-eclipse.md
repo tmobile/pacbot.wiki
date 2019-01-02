@@ -1,6 +1,6 @@
 # PacBot Rule Creation
 
-## Create federated/managed Custom Rules in PacBot
+## Create Federated/Managed Custom Rules in PacBot
 
 To create federated/managed custom rules in pacbot follow below steps.
 ### Step 1:
