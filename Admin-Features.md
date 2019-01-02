@@ -126,7 +126,8 @@ Also enter your rule based params if exists.
 <img src="images/ruleKeyParam.PNG">
 <img src="images/ruleKeyParam2.PNG">
 
-NOTE : a) Dont forget to configure the key params such as ruleKey,severity,ruleCategory since they are required params.
+NOTE : a) Dont forget to configure the key params such as ruleKey,severity,ruleCategory since they are required params.</br>
+
 b)Dont make the typo mistake during the configuration of these 3 params
 
 ### Step 4:
