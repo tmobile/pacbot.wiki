@@ -119,7 +119,8 @@ Select the policy you created during the policy creation
 <img src="images/selectPolicy.PNG">
 
 ### Step 3:
-After configuring the required data,select the Rule Type as federated rule and upload the jar which you have created under the target folder of your custom rule class
+After configuring the required data,select the Rule Type as federated rule and upload the jar which you have created under the target folder of your custom rule 
+<img src="images/federatedruleJar.PNG">
 
 <img src="images/federatedRule.PNG">
 
