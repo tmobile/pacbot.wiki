@@ -13,7 +13,7 @@ Copy paste the pom.xml from OSS aws-rules into your pom.xml along with your proj
 Note: Make sure your pom has the groupid,artifactid and name as of your project details
 
 ### Step 3:
-1.Create a java class and extend the base class from the batch commons
-2.Override the execute and getHelpText methods
-3.Add the class annotation as @PacmanRule with its key,desc and severity as shown below
+1.Create a java class and extend the base class from the batch commons</br>
+2.Override the execute and getHelpText methods</br>
+3.Add the class annotation as @PacmanRule with its key,desc and severity as shown below</br>
 <img src="images/SampleRule.PNG">
