@@ -50,6 +50,11 @@ Go to json online editor-->paste your json and remove the white space if any
 
 NOTE : Make sure there should not be any space between the alexakeyword's value and ruleType's value, otherwise error will throw
 
+### Step 10:
+Go to json escape online tool-->paste your json string to escape here
+<img src="images/escapeEditor.PNG">
+
+
 
 
 
