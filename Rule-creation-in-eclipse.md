@@ -5,14 +5,15 @@
 To create federated/managed custom rules in pacbot follow below steps.
 ### Step 1:
 
-Go to Eclipse and create a maven java project.
-
-<img src="images/create-maven-java-project.PNG">
+Go to Eclipse(Package Explorer)-->Right click-->New-->Maven-->Maven Project
 
 ### Step 2:
-Fill in the Group Details and click on **Next**
+Copy paste the pom.xml from OSS aws-rules into your pom.xml along with your project details
 
-<img src="images/create-ag-1.jpg">
+Note: Make sure your pom has the groupid,artifactid and name as of your project details
 
 ### Step 3:
-Select the Domains from the Domain Details and click on **Next**
+1.Create a java class and extend the base class from the batch commons
+2.Override the execute and getHelpText methods
+3.Add the class annotation as @PacmanRule with its key,desc and severity as shown below
+<img src="images/SampleRule.PNG">
