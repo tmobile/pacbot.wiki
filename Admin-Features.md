@@ -119,7 +119,8 @@ Select the Rule Type as federated rule and upload the jar which you have created
 <img src="images/federatedRule.PNG">
 
 ### Step 3:
-While entering the rule params, give the ruleKey as in your class key as shown below
+While entering the rule params, give the ruleKey(Mandatory) as in your class key as shown below.
+Also enter your rule based params if exists.
 
 <img src="images/ruleKeyParam.PNG">
 <img src="images/ruleKeyParam2.PNG">
