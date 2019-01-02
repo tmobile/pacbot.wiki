@@ -114,16 +114,20 @@ Go to admin tab and click on Rules widget then click on **CREATE RULES** on your
 <img src="images/create-rule.jpg">
 
 ### Step 2:
-Select the Rule Type as federated rule and upload the jar which you have created under target folder for your custom rule class
+Select the Rule Type as federated rule and upload the jar which you have created under the target folder of your custom rule class
 
 <img src="images/federatedRule.PNG">
 
 ### Step 3:
-While entering the rule params, give the ruleKey(Mandatory) as in your class key as shown below.
+While entering the rule params, give the ruleKey as in your class key as shown below.
+severity as critical,high,medium,low and ruleCategory as governance,security,costOptimization etc
 Also enter your rule based params if exists.
 
 <img src="images/ruleKeyParam.PNG">
 <img src="images/ruleKeyParam2.PNG">
+
+NOTE : a) Dont forget to configure the key params such as ruleKey,severity,ruleCategory since they are required params.
+b)Dont make the typo mistake during the configuration of these 3 params
 
 ### Step 4:
 Enter below required fields then click on **CREATE** button then it will create unique RuleId.
