@@ -34,7 +34,7 @@ Go to Debug configuration-->Java Application-->New-->give class name-->select pr
 Go to Debug configuration-->Java Application-->select the class you mentioned earlier-->click environment tab--enter the BASE_AWS_ACCOUNT and ES_URI as shown
 <img src="images/envConfig.PNG">
 
-NOTE : BASE_AWS_ACCOUNT is required in the env only when you describing the client in your code.otherwise can't create the client exception will come.
+NOTE : BASE_AWS_ACCOUNT is required in the env only when you describing the client in your code,otherwise can't create the client exception will come.
 ES_URI is to get the inventory and to post the issues 
 
 
