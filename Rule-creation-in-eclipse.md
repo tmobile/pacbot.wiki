@@ -40,5 +40,10 @@ ES_URI is to get the inventory and to post the issues
 ### Step 7:
 Configure your rule in PacBot [Rule configuration steps from admin page](https://github.com/tmobile/pacbot/wiki/Admin-Features#Policy)
 
+### Step 8:
+After the configuration-->go to admin-->select your rule at the left->copy the ruleParams as shown
+<img src="images/adminRuleParams.PNG">
+
+
 
 
