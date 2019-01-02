@@ -44,6 +44,10 @@ Configure your rule in PacBot [Rule configuration steps from admin page](https:/
 After the configuration-->go to admin-->select your rule at the left->copy the ruleParams as shown
 <img src="images/adminRuleParams.PNG">
 
+### Step 9:
+Go to json online editor-->paste your json and remove the white space if any
+<img src="images/jsonParams.PNG">
+
 
 
 
