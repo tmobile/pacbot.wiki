@@ -30,5 +30,9 @@ Note: Make sure your pom has the groupid,artifactid and name as of your project 
 Go to Debug configuration-->Java Application-->New-->give class name-->select project-->select the class as shown
 <img src="images/debugConfig.PNG">
 
+### Step 6:
+Go to Debug configuration-->Java Application-->select the class you mentioned earlier
+<img src="images/envConfig.PNG">
+
 
 
