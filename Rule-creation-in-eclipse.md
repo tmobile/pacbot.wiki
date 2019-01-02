@@ -22,8 +22,13 @@ Note: Make sure your pom has the groupid,artifactid and name as of your project 
 <img src="images/SampleRule.PNG">
 
 ### Step 4:
-1.Have RuleExecutor.main method from the rule-engine in your main method for executing locally as shown
+1.Have RuleExecutor.main method from the rule-engine in your main method for executing locally for you to test as shown
 
 <img src="images/RuleExecutor.PNG">
+
+### Step 5:
+Go to Debug configuration-->Java Application-->New-->give class name-->select project-->select the class as shown
+<img src="images/debugConfig.PNG">
+
 
 
