@@ -107,7 +107,7 @@ Enter below required details then click create it will generate unique policy Id
 
 <img src="images/policyid.jpg">
 
-## Federated Rule Creation
+## Rule Creation
 ### Step 1:
 Go to admin tab and click on Rules widget then click on **CREATE RULES** on your right.
 
