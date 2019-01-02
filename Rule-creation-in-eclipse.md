@@ -20,3 +20,10 @@ Note: Make sure your pom has the groupid,artifactid and name as of your project 
 3.Add the class annotation as @PacmanRule with its key,desc and severity as shown below</br>
 
 <img src="images/SampleRule.PNG">
+
+### Step 4:
+1.Have RuleExecutor.main method from the rule-engine in your main method for executing locally as shown
+
+<img src="images/RuleExecutor.PNG">
+
+
