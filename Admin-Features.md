@@ -114,12 +114,17 @@ Go to admin tab and click on Rules widget then click on **CREATE RULES** on your
 <img src="images/create-rule.jpg">
 
 ### Step 2:
+Select the Rule Type as federated rule and upload the jar which you have created under target folder for your custom rule class
+
+<img src="images/federatedRule.PNG">
+
+### Step 3:
 While entering the rule params, give the ruleKey as in your class key as shown below
 
 <img src="images/ruleKeyParam.PNG">
 <img src="images/ruleKeyParam2.PNG">
 
-### Step 3:
+### Step 4:
 Enter below required fields then click on **CREATE** button then it will create unique RuleId.
 
 <img src="images/rule-creation.jpg">
