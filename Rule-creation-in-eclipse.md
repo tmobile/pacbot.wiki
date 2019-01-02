@@ -26,7 +26,7 @@ Note: Make sure your pom has the groupid,artifactid and name as of your project 
 
 <img src="images/RuleExecutor.PNG">
 
-NOTE:[You can test it from your main method by just providing necessary params and calling the execute method](https://github.com/tmobile/pacbot/wiki/Rule-creation-in-eclipse#main-method-test) but it will not post the data to ES.
+NOTE: [You can test it from your main method thoroughly by just providing necessary params and calling the execute method](https://github.com/tmobile/pacbot/wiki/Rule-creation-in-eclipse#main-method-test) but it will not post the data to ES.**[Recommended]**
 
 ### Step 5:
 Go to Debug configuration-->Java Application-->New-->give class name-->select project-->select the class as shown
