@@ -1,5 +1,8 @@
 
 # PacBot Admin Features
+Create Asset Group
+Update Asset Group
+Delete Asset Group
 
 ## Create Asset Group
 To Create new asset group follow below steps.
@@ -40,7 +43,7 @@ Click on **Submit** to create the asset group
 <img src="images/create-ag-6.PNG">
 <img src="images/create-ag-7.PNG">
 
-## Asset Group - Update
+## Update Asset Group - Update
 To update an asset group follow the below steps
 ### Step 1:
 Go to admin tab and click on Asset Group widget then **Search** for the asset group to delete on your right.
@@ -60,7 +63,7 @@ Click on **Update** to update the asset group
 <img src="images/update-ag-3.png">
 <img src="images/update-ag-4.png">
 
-## Asset Group - Delete
+## Delete Asset Group 
 To delete an asset group follow the below steps
 ### Step 1:
 Go to admin tab and click on Asset Group widget then **Search** for the asset group to delete on your right.
