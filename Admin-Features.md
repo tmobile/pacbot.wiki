@@ -2,7 +2,7 @@
 # PacBot Admin Features
 
 [Create Asset Group](https://github.com/tmobile/pacbot/wiki/Admin-Features#step-1)
-Update Asset Group
+[Update Asset Group](https://github.com/tmobile/pacbot/wiki/Admin-Features#update-asset-group---update)
 Delete Asset Group
 
 ## Create Asset Group
