@@ -32,11 +32,10 @@ Copy paste the pom.xml from OSS aws-rules into your pom.xml along with your proj
 <img src="images/SampleRule.PNG">
 
 ### Step 4:
-1.Have RuleExecutor.main method from the rule-engine in your main method for local execution to test your code as shown
+Have RuleExecutor.main method from the rule-engine in your main method for local execution to test your code as shown
 
 <img src="images/RuleExecutor.PNG">
 
-NOTE: [You can test it from your main method thoroughly by just providing necessary params and calling the execute method]
 
 ### Step 5:
 Go to Debug configuration-->Java Application-->New-->give class name-->select project-->select the class as shown
