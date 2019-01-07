@@ -7,6 +7,10 @@
 
 [Delete Asset Group](https://github.com/tmobile/pacbot/wiki/Admin-Features#delete-asset-group)
 
+[Rule\Policy Configuration](https://github.com/tmobile/pacbot/wiki/Admin-Features#policy)
+
+[Troubleshooting](https://github.com/tmobile/pacbot/wiki/Admin-Features#rule-troubleshooting)
+
 ## Create Asset Group
 To Create new asset group follow below steps.
 ### Step 1:
