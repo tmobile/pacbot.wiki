@@ -7,7 +7,7 @@ To write new rule in PacBot user has to perform below steps.
 [Troubleshooting](https://github.com/tmobile/pacbot/wiki/Admin-Features#rule-troubleshooting) : If you are not able to see the rule result then go to troubleshoot page 
 
 
-# PacBot Rule Creation
+#  Rule Class Creation
 
 ## Create Federated Custom Rule in PacBot
 
