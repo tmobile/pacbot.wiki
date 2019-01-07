@@ -1,4 +1,4 @@
-To write new rule in PacBot user has perform below steps.
+To write new rule in PacBot user has to perform below steps.
 
 1. [Rule Class Creation](https://github.com/tmobile/pacbot/wiki/Development-Of-New-Rule-In-PacBot#pacBot-rule-creation) : Create the custom rule from the maven project
 2. [Rule/Policy configuration](https://github.com/tmobile/pacbot/wiki/Admin-Features#Policy) : Configure the policy from the PacBot admin page
