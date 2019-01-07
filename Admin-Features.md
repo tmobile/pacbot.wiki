@@ -172,6 +172,12 @@ SELECT * FROM cf_RuleInstance A, cf_Policy B WHERE A.policyId = B.policyId AND A
 NOTE : ruleId and policyId which mentioned in the above query is an example
 
 ### Step 2:
+Go to Elasticsearch and query for frestats to ensure the trigger has happened for the currently configured rule as shown 
+
+<img src="images/frestats.PNG">
+
+
+### Step 3:
 Go to compliance tab in the PacBot-->search the rule which you have configured-->and find the entry 
 
 <img src="images/complianncePage.PNG">
