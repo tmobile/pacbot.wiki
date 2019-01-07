@@ -1,7 +1,8 @@
 To write new rule in PacBot user has to perform below steps.
 
 1. [Create Rule class using any editor ](https://github.com/tmobile/pacbot/wiki/Write-new-Rule-In-PacBot#create-rule-class)
-2.[Configure Policy/Rule from PacBot Admin page](https://github.com/tmobile/pacbot/wiki/Admin-Features#policy)
+
+2. [Configure Policy/Rule from PacBot Admin page](https://github.com/tmobile/pacbot/wiki/Admin-Features#policy)
 3. Visualize Rule compliance using PacBot generic Dashboards
 
 [Troubleshooting](https://github.com/tmobile/pacbot/wiki/Admin-Features#rule-troubleshooting) : If you are not able to see the rule result then go to troubleshoot page 
