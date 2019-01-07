@@ -54,28 +54,14 @@ After the configuration-->go to admin-->select your rule at the left->copy the r
 <img src="images/adminRuleParams.PNG">
 
 ### Step 9:
-Go to json online editor-->paste your json and remove the white space if any
-<img src="images/jsonParams.PNG">
-
-NOTE : Make sure there should not be any space between the alexakeyword's value and ruleType's value, otherwise error will throw
-
-### Step 10:
-Go to json escape online tool-->paste your json string to escape here
-<img src="images/escapeEditor.PNG">
-
-
-Scroll down and copy the escaped string
-<img src="images/escapedString.PNG">
-
-### Step 11:
 Go to Eclipse now-->debug configuration-->Java Application-->Select the class which you wanted to test-->add the arguments as shown below-->apply-->debug
 <img src="images/arguments.PNG">
 
 ## Main Method Test
 <img src="images/mainMethodTest1.PNG">
 
-NOTE : If you want to test it this way then you can avoid the steps from 7 to 11.
-After your full fledged test then you can go with 7 to 11 steps
+NOTE : If you want to test it this way then you can avoid the steps from 7 to 9.
+After your full fledged test then you can go with 7 to 9 steps
 
 
 
