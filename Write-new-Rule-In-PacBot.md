@@ -1,6 +1,6 @@
 To write new rule in PacBot user has to perform below steps.
 
-1. Create Rule Class using any editor 
+1. [Create Rule class using any editor ](https://github.com/tmobile/pacbot/wiki/Write-new-Rule-In-PacBot#create-rule-class)
 2.Configure Rule from PacBot Admin page
 3. Visualize Rule compliance using PacBot generic Dashboards
 
