@@ -58,8 +58,7 @@ Go to Eclipse now-->debug configuration-->Java Application-->Select the class wh
 ## Main Method Test
 <img src="images/mainMethodTest1.PNG">
 
-NOTE : If you want to test it this way then you can avoid the steps from 7 to 9.
-After your full fledged test then you can go with 7 to 9 steps
+
 
 
 
