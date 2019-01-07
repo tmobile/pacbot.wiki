@@ -164,7 +164,7 @@ click on Actions and select invoke
 <img src="images/rule-invoked.jpg">
 
 ## Rule Troubleshooting  
-## To ensure the rule is successfully created then follow the steps
+## To ensure the rule is successfully created/triggered then follow the steps
 ### Step 1:
 Execute the below query and ensure the entry
 SELECT * FROM cf_RuleInstance A, cf_Policy B WHERE A.policyId = B.policyId AND A.status = 'ENABLED' AND B.policyId = 'PacMan_TaggingRule_version-1' AND A.ruleId = 'PacMan_TaggingRule_version-1_Ec2TaggingRule_ec2'
