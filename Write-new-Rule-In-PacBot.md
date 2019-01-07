@@ -20,14 +20,12 @@ Go to Eclipse(Package Explorer)-->Right click-->New-->Maven-->Maven Project
 ### Step 2:
 Copy paste the pom.xml from OSS aws-rules into your pom.xml along with your project details
 
-Note: Make sure your pom has the groupid,artifactid and name as of your project details
-
 ### Step 3:
 1.Create a java class and extend the BaseRule class from the batch commons
 
 2.Override the execute and getHelpText methods
 
-3.Add the class annotation as @PacmanRule with its key,desc and severity as shown below
+3.Add the class annotation as @PacmanRule with its key,description as shown below
 
 4.Add your business logic inside the execute()
 
@@ -38,7 +36,7 @@ Note: Make sure your pom has the groupid,artifactid and name as of your project 
 
 <img src="images/RuleExecutor.PNG">
 
-NOTE: [You can test it from your main method thoroughly by just providing necessary params and calling the execute method](https://github.com/tmobile/pacbot/wiki/Development-Of-New-Rule-In-PacBot#main-method-test) 
+NOTE: [You can test it from your main method thoroughly by just providing necessary params and calling the execute method]
 
 ### Step 5:
 Go to Debug configuration-->Java Application-->New-->give class name-->select project-->select the class as shown
