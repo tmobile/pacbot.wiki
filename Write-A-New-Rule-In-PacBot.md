@@ -1,4 +1,4 @@
-To write new rule in PacBot user has to perform below steps.
+ PacBot user has to perform below steps to write new rule.
 
 1. [Create Rule class using any editor ](https://github.com/tmobile/pacbot/wiki/Write-new-Rule-In-PacBot#create-rule-class)
 
