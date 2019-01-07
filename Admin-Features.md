@@ -172,7 +172,7 @@ SELECT * FROM cf_RuleInstance A, cf_Policy B WHERE A.policyId = B.policyId AND A
 NOTE : ruleId and policyId which mentioned in the above query is an example
 
 ### Step 2:
-Go to Elasticsearch and query for frestats to ensure the trigger has happened for the currently configured rule as shown 
+Go to Elasticsearch and query for frestats to ensure the trigger has happened to the currently configured rule as shown 
 
 <img src="images/frestats.PNG">
 
