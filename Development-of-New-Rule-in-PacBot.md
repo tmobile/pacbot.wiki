@@ -1,5 +1,6 @@
-1.[Rule Class Creation](https://github.com/tmobile/pacbot/wiki/Development-Of-New-Rule-In-PacBot#pacBot-rule-creation)
-
+1. [Rule Class Creation](https://github.com/tmobile/pacbot/wiki/Development-Of-New-Rule-In-PacBot#pacBot-rule-creation)
+2. [Rule/Policy Creation](https://github.com/tmobile/pacbot/wiki/Admin-Features#Policy)
+3. [Troubleshooting](https://github.com/tmobile/pacbot/wiki/Admin-Features#rule-troubleshooting)
 
 
 # PacBot Rule Creation
