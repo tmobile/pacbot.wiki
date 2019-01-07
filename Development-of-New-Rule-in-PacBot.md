@@ -24,6 +24,8 @@ Note: Make sure your pom has the groupid,artifactid and name as of your project 
 
 3.Add the class annotation as @PacmanRule with its key,desc and severity as shown below
 
+4.Add your business logic inside the execute()
+
 <img src="images/SampleRule.PNG">
 
 ### Step 4:
