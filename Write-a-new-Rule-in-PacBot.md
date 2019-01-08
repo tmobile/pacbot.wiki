@@ -60,7 +60,13 @@ Go to Eclipse now-->debug configuration-->Java Application-->Select the class wh
 
 ### Dashboard 1:
 
-Go to Eclipse(Package Explorer)-->Right click-->New-->Maven-->Maven Project
+<img src="images/complianncePage.PNG">
+
+<img src="images/complianncePage.PNG">
+
+<img src="images/complianncePage.PNG">
+
+<img src="images/complianncePage.PNG">
 
 
 
