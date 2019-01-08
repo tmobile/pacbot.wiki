@@ -59,11 +59,16 @@ Go to Eclipse now-->debug configuration-->Java Application-->Select the class wh
 #  Visualize Rule compliance using PacBot generic Dashboards
 
 ## Dashboard 1:
+Go to compliance overview and search for the rule which you have created by its display name or ruleId
 <img src="images/complianncePage.PNG">
+
 ## Dashboard 2:
+Go to policy violation and search for the rule where you can see the open issue details
 <img src="images/policyViolation.PNG">
-## Dashboard 3:
+
+## Dashboard 3:Go to policy knowledge base and search for the rule where you can see, rule description, resolution details
 <img src="images/policyknowledgebase.PNG">
+
 ## Dashboard 4:
 <img src="images/complianncePage.PNG">
 
