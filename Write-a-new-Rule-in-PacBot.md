@@ -64,7 +64,7 @@ Go to Eclipse now-->debug configuration-->Java Application-->Select the class wh
 
 <img src="images/policyViolation.PNG">
 
-<img src="images/complianncePage.PNG">
+<img src="images/policyknowledgebase.PNG">
 
 <img src="images/complianncePage.PNG">
 
