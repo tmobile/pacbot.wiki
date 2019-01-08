@@ -20,7 +20,8 @@ Go to Eclipse(Package Explorer)-->Right click-->New-->Maven-->Maven Project
 ### Step 2:
 Add below dependencies in your pom.xml
 1. [Add the batch common dependency](https://github.com/tmobile/pacbot/tree/master/commons/pac-batch-commons)
-2.Rule engine dependency
+
+2.[Rule engine dependency](https://github.com/tmobile/pacbot/tree/master/jobs/pacman-rule-engine-2.0)
 
 ### Step 3:
 1.Create a java class and extend the BaseRule class from the batch commons
