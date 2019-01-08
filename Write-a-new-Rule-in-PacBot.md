@@ -67,8 +67,12 @@ Go to policy violation and search for the rule where you can see the open issue 
 <img src="images/policyViolation.PNG">
 
 ## Dashboard 3:
-Go to policy knowledge base and search for the rule where you can see, rule description, resolution details
+Go to policy knowledge base and search for the rule.
 <img src="images/policyknowledgebase.PNG">
+
+Click on one of the rule then it will take you to the policy details page where you can see, rule description, resolution details
+<img src="images/policyDetails.PNG">
+
 
 
 
