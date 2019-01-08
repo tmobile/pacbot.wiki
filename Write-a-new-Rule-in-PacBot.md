@@ -3,7 +3,7 @@
 1. [Create Rule class using any editor ](https://github.com/tmobile/pacbot/wiki/Write-A-New-Rule-In-PacBot#create-rule-class)
 
 2. [Configure Policy/Rule from PacBot Admin page](https://github.com/tmobile/pacbot/wiki/Admin-Features#policy)
-3. Visualize Rule compliance using PacBot generic Dashboards
+3. [Visualize Rule compliance using PacBot generic Dashboards](https://github.com/tmobile/pacbot/wiki/Write-A-New-Rule-In-PacBot#visualize-rule-compliance-using-pacbot-generic-dashboards)
 
 [Troubleshooting](https://github.com/tmobile/pacbot/wiki/Admin-Features#rule-troubleshooting) : If you are not able to see the rule result then go to troubleshoot page 
 
@@ -54,6 +54,14 @@ Go to Eclipse now-->debug configuration-->Java Application-->Select the class wh
 
 ## Main Method Test
 <img src="images/mainMethodTest1.PNG">
+
+
+#  Visualize Rule compliance using PacBot generic Dashboards
+
+### Dashboard 1:
+
+Go to Eclipse(Package Explorer)-->Right click-->New-->Maven-->Maven Project
+
 
 
 
