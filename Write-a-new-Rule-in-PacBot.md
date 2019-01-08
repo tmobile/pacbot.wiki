@@ -66,6 +66,9 @@ Go to Eclipse now-->debug configuration-->Java Application-->Select the class wh
 Go to compliance overview and search for the rule which you have created by its display name or ruleId
 <img src="images/complianncePage.PNG">
 
+Click on the the policy title,you will be directed to policy compliance page
+<img src="images/policyCompliance.PNG">
+
 ## Dashboard 2:
 Go to policy violation and search for the rule where you can see the open issue details
 <img src="images/policyViolation.PNG">
