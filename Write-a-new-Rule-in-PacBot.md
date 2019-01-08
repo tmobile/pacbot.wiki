@@ -1,4 +1,4 @@
- PacBot user has to perform below steps to write new rule.
+ PacBot user has to perform below steps to write new rule. The new rule can be Federated/Managed/Server-less rule.
 
 1. [Create Rule class using any editor ](https://github.com/tmobile/pacbot/wiki/Write-A-New-Rule-In-PacBot#create-rule-class)
 
@@ -82,6 +82,11 @@ Go to policy knowledge base and search for the rule.
 
 Click on the rule you selected, it will take you to the policy details page where you can see, rule description, resolution details
 <img src="images/policyDetails.PNG">
+
+
+## Managed Rule
+## Federated Rule
+## Serverless Rule
 
 
 
