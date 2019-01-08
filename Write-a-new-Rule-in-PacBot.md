@@ -66,7 +66,8 @@ Go to compliance overview and search for the rule which you have created by its 
 Go to policy violation and search for the rule where you can see the open issue details
 <img src="images/policyViolation.PNG">
 
-## Dashboard 3:Go to policy knowledge base and search for the rule where you can see, rule description, resolution details
+## Dashboard 3:
+Go to policy knowledge base and search for the rule where you can see, rule description, resolution details
 <img src="images/policyknowledgebase.PNG">
 
 
