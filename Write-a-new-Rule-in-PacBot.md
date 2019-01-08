@@ -58,14 +58,13 @@ Go to Eclipse now-->debug configuration-->Java Application-->Select the class wh
 
 #  Visualize Rule compliance using PacBot generic Dashboards
 
-### Dashboard 1:
-
+## Dashboard 1:
 <img src="images/complianncePage.PNG">
-
+## Dashboard 2:
 <img src="images/policyViolation.PNG">
-
+## Dashboard 3:
 <img src="images/policyknowledgebase.PNG">
-
+## Dashboard 4:
 <img src="images/complianncePage.PNG">
 
 
