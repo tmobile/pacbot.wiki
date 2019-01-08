@@ -18,7 +18,9 @@ To create federated custom rule in pacbot follow below steps.
 Go to Eclipse(Package Explorer)-->Right click-->New-->Maven-->Maven Project
 
 ### Step 2:
-Copy paste the pom.xml from OSS aws-rules into your pom.xml along with your project details
+Add below dependencies in your pom.xml
+1. [Add the batch common dependency](https://github.com/tmobile/pacbot/tree/master/commons/pac-batch-commons)
+2.Rule engine dependency
 
 ### Step 3:
 1.Create a java class and extend the BaseRule class from the batch commons
