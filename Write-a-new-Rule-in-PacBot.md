@@ -22,16 +22,12 @@ Add below dependencies in your pom.xml
 
 1.Add the batch common dependency
 
-&lt;dependency&gt;<br/>			&lt;groupId&gt;com.tmobile.pacman&lt;/groupId&gt;<br/>			&lt;artifactId&gt;rule-engine&lt;/artifactId&gt;<br/>			&lt;version&gt;0.0.1&lt;/version&gt;<br/>			&lt;scope&gt;provided&lt;/scope&gt;<br/>		&lt;/dependency&gt;
+
 
 2.Rule engine dependency
 
-<dependency>
- <groupId>com.tmobile.pacman</groupId>
- <artifactId>rule-engine</artifactId>
- <version>0.0.1</version>
- <scope>provided</scope>
-</dependency>
+&lt;dependency&gt;<br/>			&lt;groupId&gt;com.tmobile.pacman&lt;/groupId&gt;<br/>			&lt;artifactId&gt;rule-engine&lt;/artifactId&gt;<br/>			&lt;version&gt;0.0.1&lt;/version&gt;<br/>			&lt;scope&gt;provided&lt;/scope&gt;<br/>		&lt;/dependency&gt;
+
 
 ### Step 3:
 1.Create a java class and extend the BaseRule class from the batch commons
