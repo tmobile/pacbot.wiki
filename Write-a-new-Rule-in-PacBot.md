@@ -86,11 +86,13 @@ Click on the rule you selected, it will take you to the policy details page wher
 
 ## Managed Rule
 Managed Rules are PacBot Owned/Managed Rules and all these rule are part of [aws rules package](https://github.com/tmobile/pacbot/tree/master/jobs/pacman-awsrules)
-To add new  managed rule add to this repo and submit PR. To work in your organization you need to build the Jar and upload it to S3 bucket.
-## Federated Rule
+To add new  managed rule add to this repo and submit PR. To work in your organization you need to build the Jar and upload it to S3 bucket(**pacbot-data-us-east-1-youraccountnumber**). Rule Engine will be accessing rules from this jar by based on the rule class you have maintained at the time of rule configuration.
 
+## Federated Rule
+Federated Rule will have independent rule
 Federated Rule is nothing but 
 ## Server-less Rule
+it's rest API endpoint and it should able to return 200 response for the success scenario and 500 response code for policy violation scenario. 
 
 
 
