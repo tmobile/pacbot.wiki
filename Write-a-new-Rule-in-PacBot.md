@@ -20,9 +20,9 @@ Go to Eclipse(Package Explorer)-->Right click-->New-->Maven-->Maven Project
 ### Step 2:
 Add below dependencies in your pom.xml
 
-1.Add the batch common dependency
+1.Add the batch commons dependency
 
-&lt;dependency&gt;<br/> &lt;groupId&gt;com.tmobile.pacman&lt;/groupId&gt;<br/> &lt;artifactId&gt;rule-engine&lt;/artifactId&gt;<br/> &lt;version&gt;0.0.1&lt;/version&gt;<br/> &lt;scope&gt;provided&lt;/scope&gt;<br/>&lt;/dependency&gt;
+&lt;dependency&gt;<br/> &lt;groupId&gt;com.tmobile.pacman&lt;/groupId&gt;<br/> &lt;artifactId&gt;batch-commons&lt;/artifactId&gt;<br/> &lt;version&gt;1.0.0-SNAPSHOT&lt;/version&gt;<br/>&lt;/dependency&gt;
 
 2.Rule engine dependency
 
