@@ -21,12 +21,15 @@ Go to Eclipse(Package Explorer)-->Right click-->New-->Maven-->Maven Project
 Add below dependencies in your pom.xml
 
 1.Add the batch common dependency
+
 <dependency>
   <groupId>com.tmobile.cloud</groupId>
   <artifactId>batch-commons</artifactId>
   <version>1.0.0-SNAPSHOT</version>
 </dependency>
+
 2.Rule engine dependency
+
 <dependency>
  <groupId>com.tmobile.pacman</groupId>
  <artifactId>rule-engine</artifactId>
