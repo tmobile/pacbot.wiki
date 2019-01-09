@@ -22,11 +22,7 @@ Add below dependencies in your pom.xml
 
 1.Add the batch common dependency
 
-<dependency>
-  <groupId>com.tmobile.cloud</groupId>
-  <artifactId>batch-commons</artifactId>
-  <version>1.0.0-SNAPSHOT</version>
-</dependency>
+&lt;dependency&gt;<br/>			&lt;groupId&gt;com.tmobile.pacman&lt;/groupId&gt;<br/>			&lt;artifactId&gt;rule-engine&lt;/artifactId&gt;<br/>			&lt;version&gt;0.0.1&lt;/version&gt;<br/>			&lt;scope&gt;provided&lt;/scope&gt;<br/>		&lt;/dependency&gt;
 
 2.Rule engine dependency
 
