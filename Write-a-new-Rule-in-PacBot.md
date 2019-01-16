@@ -1,7 +1,7 @@
  PacBot user has to perform below steps to write new rule.
  The new rule can be [Managed](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#managed-rule)/[Federated](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#federated-rule)/[Server-less](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#server-less-rule) rule. At the time of Rule configuration you will give option to select these rule steps.
 
-1. [Create Rule class using any editor ](https://github.com/tmobile/pacbot/wiki/Write-A-New-Rule-In-PacBot#create-rule-class)
+1. [Create Rule class using JAVA editor ](https://github.com/tmobile/pacbot/wiki/Write-A-New-Rule-In-PacBot#create-rule-class)
 
 2. [Configure Policy/Rule from PacBot Admin page](https://github.com/tmobile/pacbot/wiki/Admin-Features#policy)
 3. [Visualize Rule compliance using PacBot generic Dashboards](https://github.com/tmobile/pacbot/wiki/Write-A-New-Rule-In-PacBot#visualize-rule-compliance-using-pacbot-generic-dashboards)
