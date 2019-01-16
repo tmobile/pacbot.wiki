@@ -76,7 +76,6 @@ Click on the the policy title,you will be directed to policy compliance page
 
 ## Dashboard 2:
 Go to policy violation and search for the rule where you can see the open issue details
-<img src="images/policyViolation.PNG">
 
 Click on any of the issue id, then you will go to policy violation details page 
 <img src="images/policyViolationDetails.PNG">
