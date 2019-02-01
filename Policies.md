@@ -76,6 +76,18 @@
 26.	[Elasticip resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 27.	[Elasticsearch resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 28.	[Emr resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+29.	[Eni resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+30.	[KMS resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+31.	[Rdsdb resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+32.	[Redshift resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+33.	[VPC resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+34.	[Asg should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+35.	[Classicelb should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+36.	[Lambda should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+37.	[Launchconfig should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+38.	[RDS Snapshot should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+39.	[EC2 instance should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+40.	[S3 should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
 ```
      We are working to make all of the policies available in the open source version. 
