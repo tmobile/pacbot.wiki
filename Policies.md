@@ -34,7 +34,7 @@
 30.	[IAM users should not be inactive for more than 90 days](https://github.com/tmobile/pacbot/wiki/Policies#iam-users-should-not-be-inactive-for-more-than-90-days)
 31.	[Ec2 with SSM agent rule](https://github.com/tmobile/pacbot/wiki/Policies#ec2-with-ssm-agent-rule)
 32.	[AWS service limits should be upgraded to match growing needs](https://github.com/tmobile/pacbot/wiki/Policies#aws-service-limits-should-be-upgraded-to-match-growing-needs)
-33.	[EC2 instances should not be publicly accessible on default MONGO DB port 27017](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mongo-db-port-27017)
+
 
 
 # PacBot Policies Release 1.1
@@ -449,13 +449,7 @@ All AWS service limits should be extended from time to time based on the growing
 To remediate this issue:
 1) Open a case with AWS and increase the service limits
 
-## EC2 instances should not be publicly accessible on default MONGO DB port 27017
-### Pre-requisite: Ec2 Inventory
-### Description
-Global permission to access the well known services like TCP on port 27017 (Mongo DB) should not be allowed.
-### Resolution
-To remediate this issue:
-1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+
 
 
 
