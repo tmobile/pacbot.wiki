@@ -35,8 +35,6 @@
 31.	[Ec2 with SSM agent rule](https://github.com/tmobile/pacbot/wiki/Policies#ec2-with-ssm-agent-rule)
 32.	[AWS service limits should be upgraded to match growing needs](https://github.com/tmobile/pacbot/wiki/Policies#aws-service-limits-should-be-upgraded-to-match-growing-needs)
 33.	[EC2 instances should not be publicly accessible on default MONGO DB port 27017](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mongo-db-port-27017)
-34.	[EC2 instances should not be publicly accessible on SSH port 22](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ssh-port-22)
-
 
 
 # PacBot Policies Release 1.1
@@ -458,16 +456,6 @@ Global permission to access the well known services like TCP on port 27017 (Mong
 ### Resolution
 To remediate this issue:
 1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
-
-## EC2 instances should not be publicly accessible on SSH port 22
-### Pre-requisite: Ec2 Inventory
-### Description
-SSH port 22 should not be accessible from internet. Port 22 should be open only to the internal 10.*.*.* network. Further reducing the permitted IP addresses or ranges allowed to communicate to destination hosts on TCP port 22 is recommended. An exposed SSH port 22 pose a great security risk. Dedicated bastion hosts can have port open to internet with appropriate SSH config.
-### Resolution
-To remediate this issue:
-1) Remove the rule from the security groups that allows inbound access from 0.0.0.0/0.
-
-
 
 
 
