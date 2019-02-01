@@ -33,13 +33,12 @@
 29.	[Lambda function throttle invocations should not exceed the threshold](https://github.com/tmobile/pacbot/wiki/Policies#lambda-function-throttle-invocations-should-not-exceed-the-threshold)
 20.	[All publicly accessible API behind API gateway should be protected with at least one custom authorizer](https://github.com/tmobile/pacbot/wiki/Policies#all-publicly-accessible-api-behind-api-gateway-should-be-protected-at-least-one-custom-authorizer)
 31.	[IAM users should not be inactive for more than 90 days](https://github.com/tmobile/pacbot/wiki/Policies#iam-users-should-not-be-inactive-for-more-than-90-days)
-32.	[Lambda functions should not have administrative permissions](https://github.com/tmobile/pacbot/wiki/Policies#lambda-functions-should-not-have-administrative-permissions)
-33.	[Ec2 with SSM agent rule](https://github.com/tmobile/pacbot/wiki/Policies#ec2-with-ssm-agent-rule)
-34.	[AWS service limits should be upgraded to match growing needs](https://github.com/tmobile/pacbot/wiki/Policies#aws-service-limits-should-be-upgraded-to-match-growing-needs)
-35.	[EC2 instances should not be publicly accessible on default MONGO DB port 27017](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mongo-db-port-27017)
-36.	[EC2 instances should not be publicly accessible on SSH port 22](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ssh-port-22)
-37.	[EC2 instances should not be publicly accessible on ports which are less than 1024](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ports-which-are-less-than-1024)
-38.	[EC2 instances should not be publicly accessible on default ELASTIC SEARCH port 9200](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-elastic-search-port-9200)
+32.	[Ec2 with SSM agent rule](https://github.com/tmobile/pacbot/wiki/Policies#ec2-with-ssm-agent-rule)
+33.	[AWS service limits should be upgraded to match growing needs](https://github.com/tmobile/pacbot/wiki/Policies#aws-service-limits-should-be-upgraded-to-match-growing-needs)
+34.	[EC2 instances should not be publicly accessible on default MONGO DB port 27017](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mongo-db-port-27017)
+35.	[EC2 instances should not be publicly accessible on SSH port 22](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ssh-port-22)
+36.	[EC2 instances should not be publicly accessible on ports which are less than 1024](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ports-which-are-less-than-1024)
+37.	[EC2 instances should not be publicly accessible on default ELASTIC SEARCH port 9200](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-elastic-search-port-9200)
 
 
 
@@ -445,15 +444,6 @@ IAM users who have not logged into AWS and have no API activity for 90 days will
 ### Resolution
 To remediate this issue:
 1) Reach out to xxxxxx@t-mobile.com for exceptions
-
-## Lambda functions should not have administrative permissions
-### Pre-requisite: Lambda Inventory
-### Description
-Lambda functions should not have administrative permissions (Managed Policy : AdministratorAccess). Least privileges should be granted to lambda functions. Also IAM privileges should never be granted to lambda functions. (Exceptional cases has to be reviewed and prior whitelisting would be required.)
-### Resolution
-To remediate this issue:
-1) Remove AdministratorAccess policy associated with lambda functions
-2) Remove IAM privileges associated with the lambda function
 
 ## Ec2 with SSM agent rule
 ### Pre-requisite: Ec2 Inventory
