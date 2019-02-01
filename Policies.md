@@ -48,6 +48,7 @@
 44.   [AWS Dynamo DB Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
 
 # PacBot Policies Release 1.1
+1.      [Amazon RDS DB instances should not be idle](https://github.com/tmobile/pacbot/wiki/Policies#amazon-rds-db-instances-should-not-be-idle)
 1.	[Security groups should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 2.	[EBS volumes should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
 3.	[Cloud formation stacks should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
@@ -427,6 +428,16 @@ The value of 'Application' tag of the asset should be one of the application nam
 ### Resolution
 To remediate this issue:
 1) Add correct value for the Application tag.
+
+## Amazon RDS DB instances should not be idle
+### Pre-requisite: Rds db Inventory
+### Description
+Checks the configuration of your Amazon Relational Database Service (Amazon RDS) for any DB instances that appear to be idle. If a DB instance has not had a connection for a prolonged period of time, you can delete the instance to reduce costs. If persistent storage is needed for data on the instance, you can use lower-cost options such as taking and retaining a DB snapshot. Manually created DB snapshots are retained until you delete them.
+### Resolution
+To remediate this issue:
+1) Consider taking a snapshot of the idle DB instance and then deleting it
+2) See Deleting a DB Instance with a Final Snapshot
 ### Note
 This policy can applied for all AWS resources types which can be taggable. example(EC2/S3/Lambda/RDS.....).
+
 
