@@ -150,6 +150,8 @@
 
 51.	[Classic ELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#elb-should-not-be-exposed-to-internet)
 
+52.	[Redshift attached Security Group should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#redshift-attached-security-group-should-not-be-publicly-accessible)
+
 
 ```
      We are working to make all of the policies available in the open source version. 
@@ -566,6 +568,15 @@ The reason why all internet-facing are marked as violation is, the number of cas
 ### Resolution
 To remediate this issue:
 1) Request for an exception legitimate internet-facing ELB.
+
+##  Redshift attached Security Group should not be publicly accessible
+### Pre-requisite: Redshift Inventory
+### Description
+A Redshift snapshot may contain sensitive or customer information. No RDS snapshot should be made public from our accounts. There are very rare cases where this might be required. Those cases have to go through exception process. 
+
+### Resolution
+To remediate this issue:
+1) Make the snapshot private
    
 ### Note
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
