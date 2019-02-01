@@ -30,15 +30,14 @@
 26.	[Lambda function invocations count should not exceed the threshold](https://github.com/tmobile/pacbot/wiki/Policies#lambda-function-invocations-count-should-not-exceed-the-threshold)
 27.	[All Mongo DB instances should be protected with access control mechanism](https://github.com/tmobile/pacbot/wiki/Policies#all-mongo-db-instances-should-be-protected-with-access-control-mechanism)
 28.	[IAM access key must be rotated every 90 days](https://github.com/tmobile/pacbot/wiki/Policies#iam-access-key-must-be-rotated-every-90-days)
-29.	[Lambda function throttle invocations should not exceed the threshold](https://github.com/tmobile/pacbot/wiki/Policies#lambda-function-throttle-invocations-should-not-exceed-the-threshold)
-20.	[All publicly accessible API behind API gateway should be protected with at least one custom authorizer](https://github.com/tmobile/pacbot/wiki/Policies#all-publicly-accessible-api-behind-api-gateway-should-be-protected-at-least-one-custom-authorizer)
-31.	[IAM users should not be inactive for more than 90 days](https://github.com/tmobile/pacbot/wiki/Policies#iam-users-should-not-be-inactive-for-more-than-90-days)
-32.	[Ec2 with SSM agent rule](https://github.com/tmobile/pacbot/wiki/Policies#ec2-with-ssm-agent-rule)
-33.	[AWS service limits should be upgraded to match growing needs](https://github.com/tmobile/pacbot/wiki/Policies#aws-service-limits-should-be-upgraded-to-match-growing-needs)
-34.	[EC2 instances should not be publicly accessible on default MONGO DB port 27017](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mongo-db-port-27017)
-35.	[EC2 instances should not be publicly accessible on SSH port 22](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ssh-port-22)
-36.	[EC2 instances should not be publicly accessible on ports which are less than 1024](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ports-which-are-less-than-1024)
-37.	[EC2 instances should not be publicly accessible on default ELASTIC SEARCH port 9200](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-elastic-search-port-9200)
+29.	[All publicly accessible API behind API gateway should be protected with at least one custom authorizer](https://github.com/tmobile/pacbot/wiki/Policies#all-publicly-accessible-api-behind-api-gateway-should-be-protected-at-least-one-custom-authorizer)
+30.	[IAM users should not be inactive for more than 90 days](https://github.com/tmobile/pacbot/wiki/Policies#iam-users-should-not-be-inactive-for-more-than-90-days)
+31.	[Ec2 with SSM agent rule](https://github.com/tmobile/pacbot/wiki/Policies#ec2-with-ssm-agent-rule)
+32.	[AWS service limits should be upgraded to match growing needs](https://github.com/tmobile/pacbot/wiki/Policies#aws-service-limits-should-be-upgraded-to-match-growing-needs)
+33.	[EC2 instances should not be publicly accessible on default MONGO DB port 27017](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mongo-db-port-27017)
+34.	[EC2 instances should not be publicly accessible on SSH port 22](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ssh-port-22)
+35.	[EC2 instances should not be publicly accessible on ports which are less than 1024](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ports-which-are-less-than-1024)
+36.	[EC2 instances should not be publicly accessible on default ELASTIC SEARCH port 9200](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-elastic-search-port-9200)
 
 
 
@@ -421,13 +420,7 @@ Access keys of IAM accounts should be rotated every 90 days in order to decrease
 To remediate this issue:
 1) Rotate the access keys every 90 days
 
-## Lambda function throttle invocations should not exceed the threshold
-### Pre-requisite: Lambda Inventory
-### Description
-Lambda function throttle invocations should not exceed the threshold
-### Resolution
-To remediate this issue:
-1) Review the code and design and inspect if there is any problem with the logic. If it known and expected behaviour please request for an exception.
+
 
 ## All publicly accessible API behind API gateway should be protected with at least one custom authorizer
 ### Pre-requisite: Api Inventory
