@@ -154,7 +154,9 @@
 
 54.	[Unapproved security groups should not have inbound rule allowing 0.0.0.0/0 for any port](https://github.com/tmobile/pacbot/wiki/Policies#unapproved-security-groups-should-not-have-open-to-internet-port)
 
-54.	[Security group with SSH port 22 should not be open to the internet](https://github.com/tmobile/pacbot/wiki/Policies#unapproved-security-groups-should-not-have-open-to-internet-port)
+55.	[Security group with SSH port 22 should not be open to the internet](https://github.com/tmobile/pacbot/wiki/Policies#unapproved-security-groups-should-not-have-open-to-internet-port)
+
+56.	[Non-White listed SQS resources should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-sqs-resources-should-not-be-publicly-accessible)
 
 
 ```
@@ -585,6 +587,15 @@ It is a best practice to allow only required ip ranges and specific port in the 
 ### Resolution
 To remediate this issue:
 1) Edit the security groups and allow only specific IP ranges and ports
+
+##  Non White listed SQS resources should not be publicly accessible
+### Pre-requisite: SQS Inventory
+### Description
+
+
+### Resolution
+To remediate this issue:
+
    
 ### Note
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
