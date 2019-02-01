@@ -36,7 +36,7 @@
 
 
 
-# PacBot Policies Release 1.1
+# PacBot Policies from Release 1.1
 1.	[Application ELB  should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
 
 2.	[Auto scaling groups should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
@@ -150,12 +150,6 @@
 56.	[Non-White listed SQS resources should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-sqs-resources-should-not-be-publicly-accessible)
 
 57.	[EBS volumes should not be in unused or untagged state](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-or-untagged-state)
-
-
-```
-     We are working to make all of the policies available in the open source version. 
-     This is not the exhaustive list.
-```
 
 ## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
@@ -544,3 +538,8 @@ To remediate this issue:
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
 
 
+
+```
+     We are working to make all of the policies available in the open source version. 
+     This is not the exhaustive list.
+```
