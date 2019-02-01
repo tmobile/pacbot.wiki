@@ -154,6 +154,8 @@
 
 54.	[Unapproved security groups should not have inbound rule allowing 0.0.0.0/0 for any port](https://github.com/tmobile/pacbot/wiki/Policies#unapproved-security-groups-should-not-have-open-to-internet-port)
 
+54.	[Security group with SSH port 22 should not be open to the internet](https://github.com/tmobile/pacbot/wiki/Policies#unapproved-security-groups-should-not-have-open-to-internet-port)
+
 
 ```
      We are working to make all of the policies available in the open source version. 
