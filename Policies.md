@@ -427,3 +427,5 @@ To remediate this issue:
 1) Add correct value for the Application tag.
 ### Note
 This policy can applied for all AWS resources types which can be taggable. example(EC2/S3/Lambda/RDS.....).
+
+# PacBot Policies Release 1.1
