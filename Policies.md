@@ -151,7 +151,8 @@
 52.	[Redshift attached Security Group should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#redshift-attached-security-group-should-not-be-publicly-accessible)
 
 53.	[Non whitelisted S3 buckets should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible)
-54.	[Non white-listed S3 buckets should not be publicly accessible for read](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible-for-read)
+
+54.	[Unapproved security groups should not have inbound rule allowing 0.0.0.0/0 for any port](https://github.com/tmobile/pacbot/wiki/Policies#unapproved-security-groups-should-not-have-open-to-internet-port)
 
 
 ```
@@ -573,6 +574,15 @@ A Redshift snapshot may contain sensitive or customer information. No RDS snapsh
 ### Resolution
 To remediate this issue:
 1) Make the snapshot private
+
+##  Unapproved security groups should not have open to internet port
+### Pre-requisite: Sg Inventory
+### Description
+It is a best practice to allow only required ip ranges and specific port in the security groups. There are cases where security group should allow access to everyone, for those cases request for an exception.
+
+### Resolution
+To remediate this issue:
+1) Edit the security groups and allow only specific IP ranges and ports
    
 ### Note
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
