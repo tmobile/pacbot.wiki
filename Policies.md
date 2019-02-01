@@ -42,16 +42,18 @@
 38.	[EC2 instances should not be publicly accessible on SSH port 22](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ssh-port-22)
 39.	[EC2 instances should not be publicly accessible on ports which are less than 1024](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ports-which-are-less-than-1024)
 40.	[EC2 instances should not be publicly accessible on default ELASTIC SEARCH port 9200](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-elastic-search-port-9200)
-41.	[Security groups should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
-42.	[EBS volumes should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
-43.	[Cloud formation stacks should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
-44.	[Lambda functions should be tagged with mandatory tags ](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
-45.	[S3 should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
-46.	[Subnets should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)  
-47.	[AWS Lambda Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
-48.	[AWS Classic Elastic Load Balancer Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
-49.	[AWS Relational Database Service Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
-1.   [AWS Dynamo DB Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
+41.	[AWS Lambda Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
+42.	[AWS Classic Elastic Load Balancer Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
+43.	[AWS Relational Database Service Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
+44.   [AWS Dynamo DB Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
+
+# PacBot Policies Release 1.1
+1.	[Security groups should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+2.	[EBS volumes should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
+3.	[Cloud formation stacks should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+4.	[Lambda functions should be tagged with mandatory tags ](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+5.	[S3 should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+6.	[Subnets should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)  
 
 ```
      We are working to make all of the policies available in the open source version. 
@@ -428,4 +430,3 @@ To remediate this issue:
 ### Note
 This policy can applied for all AWS resources types which can be taggable. example(EC2/S3/Lambda/RDS.....).
 
-# PacBot Policies Release 1.1
