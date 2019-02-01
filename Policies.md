@@ -144,7 +144,7 @@
 
 48.	[EC2 instances should not be publicly accessible on port 80](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-80)
 
-48.	[Elastic Search endpoint should not be open to internet](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-80)
+48.	[Elastic Search endpoint should not be open to internet](https://github.com/tmobile/pacbot/wiki/Policies#elastic-search-endpoint-should-not-be-open-to-internet)
 
 
 ```
