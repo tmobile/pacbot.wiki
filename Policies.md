@@ -525,6 +525,13 @@ All AWS assets in T-Mobile using some standard region (us-est/west). As part of 
 ### Resolution
 To remediate this issue:
 
+## EC2 instances should not be publicly accessible on port 80
+### Pre-requisite: Ec2 Inventory
+### Description
+Global permission to access the well known services like HTTP on port 80 should not be allowed.
+### Resolution
+To remediate this issue:
+1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
    
 ### Note
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
