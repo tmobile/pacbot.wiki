@@ -142,7 +142,7 @@
 
 47.	[Snstopic should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-48.	[EC2 instances should not be publicly accessible on port 80](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ssh-port-22)
+48.	[EC2 instances should not be publicly accessible on port 80](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-80)
 
 
 ```
