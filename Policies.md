@@ -37,8 +37,6 @@
 33.	[EC2 instances should not be publicly accessible on default MONGO DB port 27017](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mongo-db-port-27017)
 34.	[EC2 instances should not be publicly accessible on SSH port 22](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ssh-port-22)
 35.	[EC2 instances should not be publicly accessible on ports which are less than 1024](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ports-which-are-less-than-1024)
-36.	[EC2 instances should not be publicly accessible on default ELASTIC SEARCH port 9200](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-elastic-search-port-9200)
-
 
 
 # PacBot Policies Release 1.1
@@ -478,13 +476,6 @@ Global permission to access the well known services running on privileged ports 
 To remediate this issue:
 1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
 
-## EC2 instances should not be publicly accessible on default ELASTIC SEARCH port 9200
-### Pre-requisite: Ec2 Inventory
-### Description
-Global permission to access the well known services like TCP on Port 9200 (Elastic Search) should not be allowed.
-### Resolution
-To remediate this issue:
-1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
 
 ## AWS Resources should be tagged with mandatory tags 
 ### Description
