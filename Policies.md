@@ -429,7 +429,7 @@ The value of 'Application' tag of the asset should be one of the application nam
 To remediate this issue:
 1) Add correct value for the Application tag.
 
-## Amazon RDS DB instances should not be idle
+##Amazon RDS DB instances should not be idle
 ### Pre-requisite: Rds db Inventory
 ### Description
 Checks the configuration of your Amazon Relational Database Service (Amazon RDS) for any DB instances that appear to be idle. If a DB instance has not had a connection for a prolonged period of time, you can delete the instance to reduce costs. If persistent storage is needed for data on the instance, you can use lower-cost options such as taking and retaining a DB snapshot. Manually created DB snapshots are retained until you delete them.
