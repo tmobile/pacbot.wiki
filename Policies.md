@@ -69,6 +69,13 @@
 19.	[EBS volumes should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 20.	[VPCs should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 21.	[API resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+22.	[Appelb resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+23.	[Dynamodb should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+24.	[Efs resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+25.	[Elasticache resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+26.	[Elasticip resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+27.	[Elasticsearch resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+28.	[Emr resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
 ```
      We are working to make all of the policies available in the open source version. 
