@@ -1,51 +1,49 @@
 # PacBot Policies
 
-1.	[Non white-listed S3 buckets should not be publicly accessible for write](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible-for-write)
-2.	[Non white-listed S3 buckets should not be publicly accessible for read](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible-for-read)
-3.	[Security groups should not have inbound rule allowing 0.0.0.0/0 for non DMZ resources](https://github.com/tmobile/pacbot/wiki/Policies#security-groups-should-not-have-inbound-rule-allowing-00000-for-non-dmz-resources)
-4.	[RDS snapshots should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#rds-snapshots-should-not-be-publicly-accessible)
+1.	[Security groups should not have inbound rule allowing 0.0.0.0/0 for non DMZ resources](https://github.com/tmobile/pacbot/wiki/Policies#security-groups-should-not-have-inbound-rule-allowing-00000-for-non-dmz-resources)
+2.	[RDS snapshots should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#rds-snapshots-should-not-be-publicly-accessible)
 
-5.	[EC2 instances should not have any publicly accessible ports](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-have-any-publicly-accessible-ports)
+3.	[EC2 instances should not have any publicly accessible ports](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-have-any-publicly-accessible-ports)
 
-6.	[EC2 instance should not have guard duty findings](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instance-should-not-have-guard-duty-findings)
-7.	[Security group with RDP port 3389 should not be open to internet](https://github.com/tmobile/pacbot/wiki/Policies#security-group-with-rdp-port-3389-should-not-be-open-to-internet)
-8.	[Amazon EBS volumes should not be underutilized](https://github.com/tmobile/pacbot/wiki/Policies#amazon-ebs-volumes-should-not-be-underutilized) 
-9.	[EBS snapshots should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#ebs-snapshots-should-not-be-publicly-accessible)
-10.	[RDS snapshot should not be publicly accessible]( https://github.com/tmobile/pacbot/wiki/Policies#rds-snapshot-should-not-be-publicly-accessible)
-11.	[Amazon Redshift clusters should not be underutilized](https://github.com/tmobile/pacbot/wiki/Policies#amazon-redshift-clusters-should-not-be-underutilized)
-12.	[Elastic IP should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#elastic-ip-should-not-be-in-unused-state)
-13.	[Amazon RDS DB instances should not be idle](https://github.com/tmobile/pacbot/wiki/Policies#amazon-rds-db-instances-should-not-be-idle)
-14.	[Application ELB should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#application-elb-should-not-be-in-unused-state)
-15.	[RDS database endpoints should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#rds-database-endpoints-should-not-be-publicly-accessible)
-16.	[All AWS accounts should follow the IAM password policy](https://github.com/tmobile/pacbot/wiki/Policies#all-aws-accounts-should-follow-the-iam-password-policy)
-17.	[AWS Guard Duty service should be enabled on all regions of all AWS accounts](https://github.com/tmobile/pacbot/wiki/Policies#aws-guard-duty-service-should-be-enabled-on-all-regions-of-all-aws-accounts)
-18.	[Security groups should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#security-groups-should-not-be-in-unused-state)
-19.	[EBS volumes should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-state)
-20.	[Load balancer should not be idle](https://github.com/tmobile/pacbot/wiki/Policies#load-balancer-should-not-be-idle)
-21.	[Classic ELB should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#classic-elb-should-not-be-in-unused-state)
-22.	[EC2 instances should not be in stopped state for more than 60 days](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-in-stopped-state-for-more-than-60-days)
-23.	[VPC flow logs should be enabled for all VPCs](https://github.com/tmobile/pacbot/wiki/Policies#vpc-flow-logs-should-be-enabled-for-all-vpcs)
-24.	[Deprecated EC2 instances types should not be used to launch instances](https://github.com/tmobile/pacbot/wiki/Policies#deprecated-ec2-instances-types-should-not-be-used-to-launch-instances)
-25.	[Amazon EC2 instances should not have low utilization](https://github.com/tmobile/pacbot/wiki/Policies#amazon-ec2-instances-should-not-have-low-utilization)
-26.	[CORP ADFS integrated AWS accounts should not have IAM account for individuals](https://github.com/tmobile/pacbot/wiki/Policies#corp-adfs-integrated-aws-accounts-should-not-have-iam-account-for-individuals)
-27.	[Non Admin IAM roles should not have full IAM access](https://github.com/tmobile/pacbot/wiki/Policies#non-admin-iam-roles-should-not-have-full-iam-access)
-28.	[Lambda function invocations count should not exceed the threshold](https://github.com/tmobile/pacbot/wiki/Policies#lambda-function-invocations-count-should-not-exceed-the-threshold)
-29.	[All Mongo DB instances should be protected with access control mechanism](https://github.com/tmobile/pacbot/wiki/Policies#all-mongo-db-instances-should-be-protected-with-access-control-mechanism)
-30.	[IAM access key must be rotated every 90 days](https://github.com/tmobile/pacbot/wiki/Policies#iam-access-key-must-be-rotated-every-90-days)
-31.	[Lambda function throttle invocations should not exceed the threshold](https://github.com/tmobile/pacbot/wiki/Policies#lambda-function-throttle-invocations-should-not-exceed-the-threshold)
-32.	[All publicly accessible API behind API gateway should be protected with at least one custom authorizer](https://github.com/tmobile/pacbot/wiki/Policies#all-publicly-accessible-api-behind-api-gateway-should-be-protected-at-least-one-custom-authorizer)
-33.	[IAM users should not be inactive for more than 90 days](https://github.com/tmobile/pacbot/wiki/Policies#iam-users-should-not-be-inactive-for-more-than-90-days)
-34.	[Lambda functions should not have administrative permissions](https://github.com/tmobile/pacbot/wiki/Policies#lambda-functions-should-not-have-administrative-permissions)
-35.	[Ec2 with SSM agent rule](https://github.com/tmobile/pacbot/wiki/Policies#ec2-with-ssm-agent-rule)
-36.	[AWS service limits should be upgraded to match growing needs](https://github.com/tmobile/pacbot/wiki/Policies#aws-service-limits-should-be-upgraded-to-match-growing-needs)
-37.	[EC2 instances should not be publicly accessible on default MONGO DB port 27017](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mongo-db-port-27017)
-38.	[EC2 instances should not be publicly accessible on SSH port 22](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ssh-port-22)
-39.	[EC2 instances should not be publicly accessible on ports which are less than 1024](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ports-which-are-less-than-1024)
-40.	[EC2 instances should not be publicly accessible on default ELASTIC SEARCH port 9200](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-elastic-search-port-9200)
-41.	[AWS Lambda Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
-42.	[AWS Classic Elastic Load Balancer Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
-43.	[AWS Relational Database Service Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
-44.   [AWS Dynamo DB Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
+4.	[EC2 instance should not have guard duty findings](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instance-should-not-have-guard-duty-findings)
+5.	[Security group with RDP port 3389 should not be open to internet](https://github.com/tmobile/pacbot/wiki/Policies#security-group-with-rdp-port-3389-should-not-be-open-to-internet)
+6.	[Amazon EBS volumes should not be underutilized](https://github.com/tmobile/pacbot/wiki/Policies#amazon-ebs-volumes-should-not-be-underutilized) 
+7.	[EBS snapshots should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#ebs-snapshots-should-not-be-publicly-accessible)
+8.	[RDS snapshot should not be publicly accessible]( https://github.com/tmobile/pacbot/wiki/Policies#rds-snapshot-should-not-be-publicly-accessible)
+9.	[Amazon Redshift clusters should not be underutilized](https://github.com/tmobile/pacbot/wiki/Policies#amazon-redshift-clusters-should-not-be-underutilized)
+10.	[Elastic IP should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#elastic-ip-should-not-be-in-unused-state)
+11.	[Amazon RDS DB instances should not be idle](https://github.com/tmobile/pacbot/wiki/Policies#amazon-rds-db-instances-should-not-be-idle)
+12.	[Application ELB should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#application-elb-should-not-be-in-unused-state)
+13.	[RDS database endpoints should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#rds-database-endpoints-should-not-be-publicly-accessible)
+14.	[All AWS accounts should follow the IAM password policy](https://github.com/tmobile/pacbot/wiki/Policies#all-aws-accounts-should-follow-the-iam-password-policy)
+15.	[AWS Guard Duty service should be enabled on all regions of all AWS accounts](https://github.com/tmobile/pacbot/wiki/Policies#aws-guard-duty-service-should-be-enabled-on-all-regions-of-all-aws-accounts)
+16.	[Security groups should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#security-groups-should-not-be-in-unused-state)
+17.	[EBS volumes should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-state)
+18.	[Load balancer should not be idle](https://github.com/tmobile/pacbot/wiki/Policies#load-balancer-should-not-be-idle)
+19.	[Classic ELB should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#classic-elb-should-not-be-in-unused-state)
+20.	[EC2 instances should not be in stopped state for more than 60 days](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-in-stopped-state-for-more-than-60-days)
+21.	[VPC flow logs should be enabled for all VPCs](https://github.com/tmobile/pacbot/wiki/Policies#vpc-flow-logs-should-be-enabled-for-all-vpcs)
+22.	[Deprecated EC2 instances types should not be used to launch instances](https://github.com/tmobile/pacbot/wiki/Policies#deprecated-ec2-instances-types-should-not-be-used-to-launch-instances)
+23.	[Amazon EC2 instances should not have low utilization](https://github.com/tmobile/pacbot/wiki/Policies#amazon-ec2-instances-should-not-have-low-utilization)
+24.	[CORP ADFS integrated AWS accounts should not have IAM account for individuals](https://github.com/tmobile/pacbot/wiki/Policies#corp-adfs-integrated-aws-accounts-should-not-have-iam-account-for-individuals)
+25.	[Non Admin IAM roles should not have full IAM access](https://github.com/tmobile/pacbot/wiki/Policies#non-admin-iam-roles-should-not-have-full-iam-access)
+26.	[Lambda function invocations count should not exceed the threshold](https://github.com/tmobile/pacbot/wiki/Policies#lambda-function-invocations-count-should-not-exceed-the-threshold)
+27.	[All Mongo DB instances should be protected with access control mechanism](https://github.com/tmobile/pacbot/wiki/Policies#all-mongo-db-instances-should-be-protected-with-access-control-mechanism)
+28.	[IAM access key must be rotated every 90 days](https://github.com/tmobile/pacbot/wiki/Policies#iam-access-key-must-be-rotated-every-90-days)
+29.	[Lambda function throttle invocations should not exceed the threshold](https://github.com/tmobile/pacbot/wiki/Policies#lambda-function-throttle-invocations-should-not-exceed-the-threshold)
+20.	[All publicly accessible API behind API gateway should be protected with at least one custom authorizer](https://github.com/tmobile/pacbot/wiki/Policies#all-publicly-accessible-api-behind-api-gateway-should-be-protected-at-least-one-custom-authorizer)
+31.	[IAM users should not be inactive for more than 90 days](https://github.com/tmobile/pacbot/wiki/Policies#iam-users-should-not-be-inactive-for-more-than-90-days)
+32.	[Lambda functions should not have administrative permissions](https://github.com/tmobile/pacbot/wiki/Policies#lambda-functions-should-not-have-administrative-permissions)
+33.	[Ec2 with SSM agent rule](https://github.com/tmobile/pacbot/wiki/Policies#ec2-with-ssm-agent-rule)
+34.	[AWS service limits should be upgraded to match growing needs](https://github.com/tmobile/pacbot/wiki/Policies#aws-service-limits-should-be-upgraded-to-match-growing-needs)
+35.	[EC2 instances should not be publicly accessible on default MONGO DB port 27017](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mongo-db-port-27017)
+36.	[EC2 instances should not be publicly accessible on SSH port 22](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ssh-port-22)
+37.	[EC2 instances should not be publicly accessible on ports which are less than 1024](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ports-which-are-less-than-1024)
+38.	[EC2 instances should not be publicly accessible on default ELASTIC SEARCH port 9200](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-elastic-search-port-9200)
+39.	[AWS Lambda Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
+40.	[AWS Classic Elastic Load Balancer Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
+41.	[AWS Relational Database Service Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
+42.   [AWS Dynamo DB Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
 
 # PacBot Policies Release 1.1
 1.	[Application ELB  should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
@@ -152,26 +150,24 @@
 
 52.	[Redshift attached Security Group should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#redshift-attached-security-group-should-not-be-publicly-accessible)
 
+53.	[Non whitelisted S3 buckets should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible)
+54.	[Non white-listed S3 buckets should not be publicly accessible for read](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible-for-read)
+
 
 ```
      We are working to make all of the policies available in the open source version. 
      This is not the exhaustive list.
 ```
 
-## Non white-listed S3 buckets should not be publicly accessible for write
+## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
 ### Description
-AWS S3 buckets cannot be publicly accessible for WRITE actions in order to protect S3 data from unauthorized users. An S3 bucket that allows WRITE (UPLOAD/DELETE) access to everyone (i.e. anonymous users) can provide attackers the capability to add, delete and replace objects within the bucket, which can lead to S3 data loss or unintended changes to applications using that bucket or a big bill.
+Write :  AWS S3 buckets cannot be publicly accessible for WRITE actions in order to protect S3 data from unauthorized users. An S3 bucket that allows WRITE (UPLOAD/DELETE) access to everyone (i.e. anonymous users) can provide attackers the capability to add, delete and replace objects within the bucket, which can lead to S3 data loss or unintended changes to applications using that bucket or a big bill.
+
+Read : Unprotected S3 buckets are one of the major causes for data theft and intrusions. Except for the S3 buckets used for hosting static website, none of the S3 buckets should be globally accessible for unauthenticated users or for 'Any AWS Authenticate Users'.
+
 ### Resolution
 To remediate this issue:
-1) Make the S3 bucket private by applying ACLs or bucket policies
-
-## Non white-listed s3 buckets should not be publicly accessible for read
-### Pre-requisite: S3 Inventory
-### Description
-Unprotected S3 buckets are one of the major causes for data theft and intrusions. Except for the S3 buckets used for hosting static website, none of the S3 buckets should be globally accessible for unauthenticated users or for 'Any AWS Authenticate Users'.
-### Resolution
-To re-mediate this issue:
 1) S3 buckets should be protected by using the bucket ACL and bucket policies
 2) If you want to share data via S3 buckets to other users
 3) you could create pre-signed URLs which will be valid only for short duration
@@ -180,8 +176,7 @@ To re-mediate this issue:
 5) This command will generate pre-signed URLS for every object in a S3 bucket
  ```
  aws s3 ls --recursive s3://sharedfolder | awk '{print $4}' | while read line; do aws s3 presign --expires-in 36000 s3://sharedfolder/$line; done
- ```
-
+6) For all automation related work use the bucket policy and grant access to the required roles.
 
 ## Security groups should not have inbound rule allowing 0.0.0.0/0 for non dmz resources
 ### Pre-requisite: Security Groups Inventory
