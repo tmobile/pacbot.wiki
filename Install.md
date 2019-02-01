@@ -45,9 +45,9 @@ PacBot Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS ElasticSe
 This python installer script will launch the above listed AWS resources and configure them as required for the PacBot application. This will also
 build the application from the source code. The built JARs and Angular app are then deployed in AWS ECS.
 
-* [Prerequisites](##prerequisites)
-* [Install](##Install)
-* [Limitations](##limitations)
+* [Prerequisites](https://github.com/tmobile/pacbot/wiki/Install#prerequisites)
+* [Install](https://github.com/tmobile/pacbot/wiki/Install#install-and-deploy-pacbot)
+* [Limitations](https://github.com/tmobile/pacbot/wiki/Install#limitations)
 
 ## Prerequisites
 
