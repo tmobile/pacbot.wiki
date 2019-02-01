@@ -43,7 +43,7 @@
 39.	[AWS Lambda Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
 40.	[AWS Classic Elastic Load Balancer Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
 41.	[AWS Relational Database Service Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
-42.   [AWS Dynamo DB Application Tag value should have approved application name](https://github.com/tmobile/pacbot/wiki/Policies#aws-resource-application-tag-value-should-have-approved-application-name)
+
 
 # PacBot Policies Release 1.1
 1.	[Application ELB  should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
@@ -521,13 +521,6 @@ To remediate this issue:
 ### Note
 This policy can applied for all AWS resources types which can be taggable. example(EC2/S3/Lambda/RDS.....).
 
-## AWS Resource application tag value should have approved application name
-### Description
-The value of 'Application' tag of the asset should be one of the application names approved by the cloud intake team. Assets with wrong value for Application tag would generally get orphaned from monitoring, patching, centralized access control, etc. Lot of auomations rely on correct application tag and care should be taken to make sure all assets are tagged with correct value for this tag.
-
-### Resolution
-To remediate this issue:
-1) Add correct value for the Application tag.
 
 ## AWS Resources should have standard region 
 ### Description
