@@ -32,8 +32,7 @@
 28.	[IAM access key must be rotated every 90 days](https://github.com/tmobile/pacbot/wiki/Policies#iam-access-key-must-be-rotated-every-90-days)
 29.	[All publicly accessible API behind API gateway should be protected with at least one custom authorizer](https://github.com/tmobile/pacbot/wiki/Policies#all-publicly-accessible-api-behind-api-gateway-should-be-protected-at-least-one-custom-authorizer)
 30.	[IAM users should not be inactive for more than 90 days](https://github.com/tmobile/pacbot/wiki/Policies#iam-users-should-not-be-inactive-for-more-than-90-days)
-31.	[Ec2 with SSM agent rule](https://github.com/tmobile/pacbot/wiki/Policies#ec2-with-ssm-agent-rule)
-32.	[AWS service limits should be upgraded to match growing needs](https://github.com/tmobile/pacbot/wiki/Policies#aws-service-limits-should-be-upgraded-to-match-growing-needs)
+31.	[AWS service limits should be upgraded to match growing needs](https://github.com/tmobile/pacbot/wiki/Policies#aws-service-limits-should-be-upgraded-to-match-growing-needs)
 
 
 
@@ -433,13 +432,6 @@ IAM users who have not logged into AWS and have no API activity for 90 days will
 ### Resolution
 To remediate this issue:
 1) Reach out to xxxxxx@t-mobile.com for exceptions
-
-## Ec2 with SSM agent rule
-### Pre-requisite: Ec2 Inventory
-### Description
-This rule checks if EC2 instance has SSM agent with pingstatus as Online, if not its an issue
-### Resolution
-To remediate this issue:
 
 ## AWS service limits should be upgraded to match growing needs
 ### Pre-requisite: Account Inventory
