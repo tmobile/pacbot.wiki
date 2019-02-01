@@ -144,6 +144,8 @@
 
 48.	[EC2 instances should not be publicly accessible on port 80](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-80)
 
+48.	[Elastic Search endpoint should not be open to internet](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-80)
+
 
 ```
      We are working to make all of the policies available in the open source version. 
@@ -532,6 +534,19 @@ Global permission to access the well known services like HTTP on port 80 should 
 ### Resolution
 To remediate this issue:
 1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+
+## Elastic Search endpoint should not be open to internet
+### Pre-requisite: Elasticsearch Inventory
+### Description
+AWS Elastic Search should not be publicly accessible from internet to protect data from unauthorized user access, data loss and possible leakage of sensitive data. As a general if you need to put anything internet facing it has to go through security review and approval from DSO.
+### Resolution
+To remediate this issue:
+1) Make necessary changes to the access control policy and security groups to make the ES endpoint private 
+2) Allow only a specific list of IP addresses
+3) Once the Elastic Search endpoint is not publicly accessible PacBot will auotmatically close the issue
+4) In case you want this to be public then send a request for exeception to cloudsecops@t-mobile.com
+5) You can also request exception from the policy violation details page
+6) Secops will review and  involve DSO if required and grant exception and PacBot will automatically ignore this resource till the expiry of exception.
    
 ### Note
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
