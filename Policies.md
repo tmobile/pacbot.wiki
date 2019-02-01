@@ -148,6 +148,8 @@
 
 50.	[Application ELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#elb-should-not-be-exposed-to-internet)
 
+51.	[Classic ELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#elb-should-not-be-exposed-to-internet)
+
 
 ```
      We are working to make all of the policies available in the open source version. 
