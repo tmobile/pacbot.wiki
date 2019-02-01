@@ -158,6 +158,8 @@
 
 56.	[Non-White listed SQS resources should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-sqs-resources-should-not-be-publicly-accessible)
 
+57.	[EBS volumes should not be in unused or untagged state](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-or-untagged-state)
+
 
 ```
      We are working to make all of the policies available in the open source version. 
@@ -592,6 +594,14 @@ To remediate this issue:
 ### Pre-requisite: SQS Inventory
 ### Description
 
+
+### Resolution
+To remediate this issue:
+
+##  EBS volumes should not be in unused or untagged state
+### Pre-requisite: Volume Inventory
+### Description
+AWS Volume resource should not be untagged or unused to avoid the cost.
 
 ### Resolution
 To remediate this issue:
