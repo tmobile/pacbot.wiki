@@ -176,6 +176,7 @@ To remediate this issue:
 5) This command will generate pre-signed URLS for every object in a S3 bucket
  ```
  aws s3 ls --recursive s3://sharedfolder | awk '{print $4}' | while read line; do aws s3 presign --expires-in 36000 s3://sharedfolder/$line; done
+```
 6) For all automation related work use the bucket policy and grant access to the required roles.
 
 ## Security groups should not have inbound rule allowing 0.0.0.0/0 for non dmz resources
