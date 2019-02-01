@@ -144,7 +144,9 @@
 
 48.	[EC2 instances should not be publicly accessible on port 80](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-80)
 
-48.	[Elastic Search endpoint should not be open to internet](https://github.com/tmobile/pacbot/wiki/Policies#elastic-search-endpoint-should-not-be-open-to-internet)
+49.	[Elastic Search endpoint should not be open to internet](https://github.com/tmobile/pacbot/wiki/Policies#elastic-search-endpoint-should-not-be-open-to-internet)
+
+50.	[Application ELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#elb-should-not-be-exposed-to-internet)
 
 
 ```
@@ -547,6 +549,21 @@ To remediate this issue:
 4) In case you want this to be public then send a request for exeception to cloudsecops@t-mobile.com
 5) You can also request exception from the policy violation details page
 6) Secops will review and  involve DSO if required and grant exception and PacBot will automatically ignore this resource till the expiry of exception.
+
+##  ELB should not be exposed to internet
+### Pre-requisite: Appelb/classicelb Inventory
+### Description
+All internet facing ELB's will be marked as a policy violation. You would need to request for an exception by providing
+Cloud Application Name
+What component of the application is made public?
+Why it has to be public?
+What data will be exposed via the internet facing system?
+ 
+The reason why all internet-facing are marked as violation is, the number of cases where we need to have internet-facing load balancers is small and these legitimate cases will be reviewed and granted exception. Developer often associate internet-facing load balancers for internal applications and end up exposing sensitive data.
+
+### Resolution
+To remediate this issue:
+1) Request for an exception legitimate internet-facing ELB.
    
 ### Note
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
