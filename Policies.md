@@ -36,7 +36,7 @@
 32.	[AWS service limits should be upgraded to match growing needs](https://github.com/tmobile/pacbot/wiki/Policies#aws-service-limits-should-be-upgraded-to-match-growing-needs)
 33.	[EC2 instances should not be publicly accessible on default MONGO DB port 27017](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mongo-db-port-27017)
 34.	[EC2 instances should not be publicly accessible on SSH port 22](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ssh-port-22)
-35.	[EC2 instances should not be publicly accessible on ports which are less than 1024](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-ports-which-are-less-than-1024)
+
 
 
 # PacBot Policies Release 1.1
@@ -468,13 +468,7 @@ To remediate this issue:
 1) Remove the rule from the security groups that allows inbound access from 0.0.0.0/0.
 
 
-## EC2 instances should not be publicly accessible on ports which are less than 1024
-### Pre-requisite: Ec2 Inventory
-### Description
-Global permission to access the well known services running on privileged ports should not be allowed.
-### Resolution
-To remediate this issue:
-1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+
 
 
 ## AWS Resources should be tagged with mandatory tags 
