@@ -214,7 +214,7 @@ installed correctly before installing PacBot.
             {"Sid":"",
             "Effect":"Allow",
             "Action":"sts:AssumeRole",
-            "Resource":["arn:aws:iam::Client_Account_ID_1:role/pacman_ro","arn:aws:iam::Client_Account_ID_2:role/pacbot_ro"]
+            "Resource":["arn:aws:iam::Client_Account_ID_1:role/pacbot_ro","arn:aws:iam::Client_Account_ID_2:role/pacbot_ro"]
             }]
         }
         ```
