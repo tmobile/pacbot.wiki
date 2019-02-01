@@ -86,59 +86,61 @@
 
 19.	[EBS volumes should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-20.	[VPCs should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+20.	[VPCs should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
 
-21.	[API resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+21.	[Elastic search resources should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-22.	[Appelb resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+22.	[API resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-23.	[Dynamodb should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+23.	[Appelb resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-24.	[Efs resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+24.	[Dynamodb should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-25.	[Elasticache resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+25.	[Efs resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-26.	[Elasticip resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+26.	[Elasticache resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-27.	[Elasticsearch resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+27.	[Elasticip resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-28.	[Emr resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+28.	[Elasticsearch resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-29.	[Eni resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+29.	[Emr resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-30.	[KMS resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+30.	[Eni resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-31.	[Rdsdb resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+31.	[KMS resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-32.	[Redshift resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+32.	[Rdsdb resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-33.	[VPC resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+33.	[Redshift resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-34.	[Asg should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+34.	[VPC resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-35.	[Classicelb should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+35.	[Asg should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-36.	[Lambda should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+36.	[Classicelb should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-37.	[Launchconfig should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+37.	[Lambda should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-38.	[RDS Snapshot should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+38.	[Launchconfig should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-39.	[EC2 instance should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+39.	[RDS Snapshot should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-40.	[S3 should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+40.	[EC2 instance should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-41.	[Security group should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+41.	[S3 should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-42.	[Snapshot should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+42.	[Security group should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-43.	[Stack should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+43.	[Snapshot should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-44.	[Subnet should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+44.	[Stack should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-45.	[EBS Volume should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+45.	[Subnet should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-46.	[Snstopic should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+46.	[EBS Volume should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+
+47.	[Snstopic should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
 
 ```
