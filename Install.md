@@ -1,7 +1,9 @@
 # PacBot Installer
 
 ## Overview
-This page describes the steps to install PacBot. PacBot is built to be deployed in AWS mostly using managed services. There are 3 major components in PacBot.  
+This page describes the steps to install PacBot. PacBot is built to be deployed in AWS mostly using managed services.
+There are 3 major components in PacBot.
+
 
 ```
 PacBot Rule Engine                  : CloudWatch Rules, Lambda, AWS Batch, AWS ElasticSearch
@@ -10,6 +12,9 @@ PacBot Web Application (UI & APIs)  : AWS ECS, Fargate, AWS ElasticSearch, RDS
 
 PacBot Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS ElasticSearch, Redshift, RDS
 ```
+
+## List of AWS resources that will be created by the installer.
+
 
 **List of AWS resources that will be created by the installer.**
 
@@ -32,71 +37,73 @@ PacBot Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS ElasticSe
   * Lambda Functions
     * SubmitBatchJob and SubmitRuleJob
   * CloudWatch Rules
-  
-
-## Installation Process
-1. Installer will launch above listed AWS services and configure them.
-2. It will build->package->deploy PacBot code.
-3. Load schema for RDS and load default configuration data.
 
 
-* [Prerequisites](#prerequisites)
-* [Install](#install)
-* [Limitations](#limitations)
+
+## Steps to Install
+
+This python installer script will launch the above listed AWS resources and configure them as required for the PacBot application. This will also
+build the application from the source code. The built JARs and Angular app are then deployed in AWS ECS.
+
+* [Prerequisites](##prerequisites)
+* [Install](##Install)
+* [Limitations](##limitations)
 
 ## Prerequisites
-PacBot installer built using Python and Terraform. For the installer to run, you would need to have below listed dependencies installed correctly.
+
+PacBot installer is developed using Python and Terraform. For the installer to run, you will need to have below listed dependencies installed correctly.
 
 * Software Dependencies:
-   1. Python supported version 2.7.5
-   2. Install pip module
-   3. List of pip modules to install.  
-      * awscli
-      * boto3
-      * click
-      * docker
-      * progressbar
-      * python-terraform
-      * termcolor
+   1. Python supported version is 3.4 or above
+   2. Following python packages are required.
+      * docker-py (1.10)]
+      * python-terraform (0.10)
+      * boto3 (1.9)
       * gitpython
-      * npm
-  
-   4. Install latest versions of
-      * Terraform
-      * Docker
-      * Java
-      * Maven
-  
-* AWS IAM Permission
-   Installer would need an IAM account to launch and configure the AWS resources. To keep it simple you can create an IAM account with full access to above listed AWS service or temporarily assign Poweruser/Administrator permission. After the installation, you can remove the IAM account.
+   3. Install the latest version of Terraform from https://learn.hashicorp.com/terraform/getting-started/install.html
+   4. Install `node` version 8.15.0 or higher
+   5. Install `npm` version 6.4.1 or higher
+   6. Install the following npm packages
+      * Install `Angular-CLI` version 7.1.4 or higher
+      * Install `bower` version 1.8.4 or higher
+   7. Install `java` version openjdk1.8 or higher
+   8. Install `mvn`(Maven) version 3.0 or higher
+   9. Install `docker` version 18.06 or higher
+   10. Install `MySQL` version 15.1 or higher
 
+* AWS IAM Permission Installer would need an IAM account to launch and configure the AWS resources. To keep it simple you can create an IAM account
+with full access to above listed AWS service or temporarily assign Poweruser/Administrator permission. After the installation, you can remove the
+IAM account.
+
+* Make sure that docker service is running during the installation time.
+* The installer box or machine from where the installation is happening should be on the same VPC or should be able to connect to MySQL DB
 
 ## System Setup To Run Installer
 
-1. Installer System: 
+1. Installer System:
   ```
       Recommended to use Amazon Linux / CentOS 7 / Ubuntu
   ```
-2. System Configurations: 
+2. System Configurations:
   ```
-      Recommended instance type: t2.large (Minimum 8GB memory)
+      Recommended instance type: t2.medium (Minimum 4GB memory)
       VPC: Same as where PacBot is desired to be installed
   ```
 3. Install Git
-   
+
 ```
     sudo yum install git
 ```
 
 4. Install Pip & required modules
 ```
-    sudo yum install -y epel-release python-pip
-    sudo pip install -r requirements.txt
+    sudo yum install -y epel-release python3-pip
+    sudo pip3 install -r requirements.txt
 ```
 
 5. Install other dependencies
 ```
-     sudo yum -y install java-1.8.0-openjdk npm docker maven wget unzip mysql
+     sudo yum -y install java-1.8.0-openjdk docker maven unzip mysql
      sudo systemctl start docker
 ```
 
@@ -104,14 +111,14 @@ PacBot installer built using Python and Terraform. For the installer to run, you
 ```
      wget https://releases.hashicorp.com/terraform/0.11.8/terraform_0.11.8_linux_amd64.zip
      unzip terraform_0.11.8_linux_amd64.zip
-     mv terraform /bin/
+     mv terraform /usr/bin/
 ```
 
 7. To install UI build dependencies, please click [here](https://github.com/tmobile/pacbot/wiki/UI-Development-&-Build)
 
 
 
-## Install
+## Install and Deploy PacBot
 
 
 1. Clone the repo
@@ -119,51 +126,61 @@ PacBot installer built using Python and Terraform. For the installer to run, you
     git clone git@github.com:tmobile/pacbot.git
 ```
 
-2. Configure resource.json - Mandaory Changes
+2. Go to pacbot-installer directory
+
+3. Create settings/local.py file by copying from settings/default.local.py
+
+4. Update settings/local.py file with the required values - Mandaory Changes
 ```
-   Update the following in the resource.json
    VPC ID
    VPC CIDR
-   SUBNET IDS (2 Subnets are required. The second subnet is just for Redshit HA. Both the subnets should not in same AZ.)
+   SUBNET IDS (2 Subnets are required. The second subnet is just for Redshit HA. Both the subnets should not be in the same AZ.)
 ```
 
-3. Configure resource.json - Optional Changes
-``` 
-  Resource.json contains default values for all the AWS resources that will be created by PacBot. If you would like to change it then
-  1. Update the names in following sections of the resource.json
-      S3Buckets
-      RDSInstances
-      Redshift
-      ES Repository
-  2. In OSS-API & OSS-UI sections, change only the cluster name
+5. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
+```
+    sudo python3 manager.py install
 ```
 
-4. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
+6. Installation logs will be available in logs directory
 ```
-    sudo python setup_pacman.py install
-```
-5. Tail the installation logs
-```
-    tail -1000f /var/log/pacman/pacman-installation.log
-
+    tail -f logs/debug.log -> To see the debug log
+    tail -f logs/error.log -> To see the error log
+    tail -f logs/terraform_install.log -> To see Terraform Installation log
+    tail -f logs/terraform_destroy.log -> To see Terraform Destroy log
 ```
 
 **Once the installation is complete, go to the PacBot ELB URL to access the web application. Use the default credentials**
   * Admin User : admin@pacbot.org / pacman
   * Readonly User : user@pacbot.org / user
 
+
+## Redeploy
+Once you have installed the application and later if any updation occurs then you would be able to redeploy it without any change
+in endpoints and URL. Please follow the below steps to redeploy the applications
+1. Go to pacbot source code and pull the latest changes
+```
+    git pull --rebase
+```
+
+2. Go to pacbot-installer directory
+
+3. Run the below command to redeploy the application
+```
+    sudo python3 manager.py redeploy
+```
+
 ## Uninstall
 ```
 
-sudo python setup_pacman.py destroy
+sudo python3 manager.py destroy
 
 ```
-'destroy' will terminate all the resources created during the installation.
+'destroy' will terminate all the AWS resources created during the installation.
 
 ## Troubleshooting
-Installation issues will be mostly around permissions and dependencies required by the installer. Please make sure all the dependencies are installed correctly before installing PacBot. If you missed any and the installer throws error half way through, the best option would be to run the destroy and then install again.
-
-_The installer was the latest addition to the project. It is still in its infancy. Nevertheless you should be able to get everything up and running with a little help from a cup of coffee._ 😄 
+Installation issues will be mostly around permissions and dependencies required by the installer. Please make sure all the dependencies are
+installed correctly before installing PacBot.
 
 
 ## Adding New AWS Accounts to PacBot to Monitor
@@ -172,7 +189,8 @@ _The installer was the latest addition to the project. It is still in its infanc
 1. **IAM Role Changes**
    The account where PacBot is installed is called base account. The accounts that are monitored by PacBot is called client account.
 
-    * Client Account Change: Create an IAM role named pacbot_ro and attach ReadOnlyAccess, AmazonGuardDutyReadOnlyAccess & AWSSupportAccess policies. Allow pacbot_ro from the base account to assume this role.
+    * Client Account Change: Create an IAM role named pacbot_ro and attach ReadOnlyAccess, AmazonGuardDutyReadOnlyAccess & AWSSupportAccess policies.
+    Allow pacbot_ro from the base account to assume this role.
       Sample trust configuration for pacbot_ro role is here
         ```javascript
         {
@@ -187,7 +205,8 @@ _The installer was the latest addition to the project. It is still in its infanc
           }
         ```
 
-    * Base Account Change: Fetch client account pacbot_ro role arn and update pacbot_ro policy which is associated with pacman_role in Base account. Sample pacbot_ro policy, 
+    * Base Account Change: Fetch client account pacbot_ro role arn and update pacbot_ro policy which is associated with pacman_role in Base account.
+    Sample pacbot_ro policy,
         ```javascript
         {
           "Version":"2012-10-17",
@@ -202,15 +221,17 @@ _The installer was the latest addition to the project. It is still in its infanc
 
 
 2. **Cloudwatch Rule Changes**
-*  Update "**accountinfo**" value (in _Constant (JSON text)_ of cloudwatch rule) with new client account ids in cloudwatch rule named "**AWS-Data-Collector**". Sample configuration is 
+*  Update "**accountinfo**" value (in _Constant (JSON text)_ of cloudwatch rule) with new client account ids in cloudwatch rule named "**AWS-Data-Collector**". Sample configuration is
   `{"encrypt":false,"value":"Base_Account_ID,Client_Account_ID_1,Client_Account_ID_2","key":"accountinfo"}`
 
 ```
-New AWS account management page with features to add remove accounts is being developed. Watch out this section for the updates. Till then you have to configure it manually
+New AWS account management page with features to add remove accounts is being developed. Watch out this section for the updates.
+Till then you have to configure it manually
 ```
 
 
 ## Limitations:
    * Current version supports only AWS stack.
    * AWS Fargate is not available in all AWS regions.
-Please visit  [AWS Region Table](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) for more information on AWS regions and services.
+Please visit  [AWS Region Table](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/) for more information on
+AWS regions and services.
