@@ -68,7 +68,7 @@
 18.	[Subnets should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 19.	[EBS volumes should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 20.	[VPCs should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
-21.	[API resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+21.	[API resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
 ```
      We are working to make all of the policies available in the open source version. 
@@ -443,15 +443,15 @@ The value of 'Application' tag of the asset should be one of the application nam
 To remediate this issue:
 1) Add correct value for the Application tag.
 
-## Amazon RDSS DB instances should not be idle
-### Pre-requisite: Rds db Inventory
+## AWS Resources should have standard region 
 ### Description
-Checks the configuration of your Amazon Relational Database Service (Amazon RDS) for any DB instances that appear to be idle. If a DB instance has not had a connection for a prolonged period of time, you can delete the instance to reduce costs. If persistent storage is needed for data on the instance, you can use lower-cost options such as taking and retaining a DB snapshot. Manually created DB snapshots are retained until you delete them.
+All AWS assets in T-Mobile using some standard region (us-est/west). As part of this rule if the resource finds non-standard region it should report as violation.
+
 ### Resolution
 To remediate this issue:
-1) Consider taking a snapshot of the idle DB instance and then deleting it
-2) See Deleting a DB Instance with a Final Snapshot
+
+   
 ### Note
-This policy can applied for all AWS resources types which can be taggable. example(EC2/S3/Lambda/RDS.....).
+This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
 
 
