@@ -114,7 +114,7 @@ IAM account.
      mv terraform /usr/bin/
 ```
 
-7. To install UI build dependencies, please click [here](https://github.com/tmobile/pacbot/wiki/UI-Development-&-Build)
+7. To install UI build dependencies, please click [here](https://github.com/tmobile/pacbot/wiki/UI-Dev-And-Build)
 
 
 
