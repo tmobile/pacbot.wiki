@@ -205,7 +205,7 @@ installed correctly before installing PacBot.
           }
         ```
 
-    * Base Account Change: Fetch client account pacbot_ro role arn and update pacbot_ro policy which is associated with pacman_role in Base account.
+    * Base Account Change: Fetch client account pacbot_ro role arn and update / add pacbot_ro policy which is associated with pacbot_ro role in Base account.
     Sample pacbot_ro policy,
         ```javascript
         {
