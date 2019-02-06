@@ -89,8 +89,7 @@ Click on the rule you selected, it will take you to the policy details page wher
 
 
 ## Managed Rule
-Maanged Rule is associated with Rule Class. Managed rules are PacBot Owned/Managed Rules and all these rule are part of [aws rules package](https://github.com/tmobile/pacbot/tree/master/jobs/pacman-awsrules) and all rules will have common jar.
-To add new  managed rule add your class to this repo and submit PR. To work in your organization you need to build the Jar and upload it to S3 bucket(**pacbot-data-us-east-1-youraccountnumber**). Rule Engine will be accessing rules from this jar by based on the rule class you have maintained at the time of rule configuration.
+Managed rules are PacBot Owned/Managed Rules and all these rule are part of [aws rules package](https://github.com/tmobile/pacbot/tree/master/jobs/pacman-awsrules) and all rules will have common jar. To add new  managed rule add your class to this repo and submit PR. To work in your organization you need to build the Jar and upload it to S3 bucket(**pacbot-data-us-east-1-youraccountnumber**). Rule Engine will be accessing rules from this jar by based on the rule class you have maintained at the time of rule configuration.
 
 ## Federated Rule
 Federated Rule is also associated with Rule Class. the only difference with Managed Rule it will have individual jar for every federated rule class and at the time of rule Configuration you will have option to upload the jar. 
