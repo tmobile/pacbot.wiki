@@ -537,7 +537,7 @@ To remediate this issue:
 ### Note
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
 
-
+PacBot Policies from Release 1.3
 
 ```
      We are working to make all of the policies available in the open source version. 
