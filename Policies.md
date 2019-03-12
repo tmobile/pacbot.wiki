@@ -153,6 +153,14 @@
 
 # PacBot Policies from Release 1.2
 
+1.	[Non-White listed IAM users should not have core networking privileges](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-or-untagged-state)
+
+2.	[Non-white listed IAM Roles should not have core networking privileges](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-or-untagged-state)
+
+3.	[Non-White listed  IAM Role should not have EC2 RunInstance privileges](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-or-untagged-state)
+
+4.	[Non-white listed  IAM Role Should not have Lambda  privilege](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-or-untagged-state)
+
 ## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
 ### Description
