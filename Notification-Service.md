@@ -7,7 +7,7 @@ It supports both open and non open relay servers
 Steps to get the issue mail as follows
 ### Step 1:
 Go to the overview page and click on the total violations
-<img src="images/TotalViolations.jpg">
+<img src="images/TotalViolations.PNG">
 
 ### Step 2:
 Click on any of the issue id and click on the email issue icon
