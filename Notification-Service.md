@@ -9,7 +9,7 @@ It supports both open and non open relay servers.
 
 
 # Notification Dashboard
-##Steps to get the issue mail as follows
+## Steps to get the issue mail as follows
 ### Step 1:
 Go to the overview page and click on the total violations
 <img src="images/TotalViolations.PNG">
