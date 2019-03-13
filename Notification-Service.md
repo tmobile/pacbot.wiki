@@ -12,15 +12,15 @@ Go to the overview page and click on the total violations
 ### Step 2:
 Click on any of the issue id and click on the email issue icon
 
-<img src="images/issueId.jpg">
+<img src="images/issueId.PNG">
 
-<img src="images/emailIssue.jpg">
+<img src="images/emailIssue.PNG">
 
 ### Step 3:
 Enter the from and to address's, you will see mail sent successfully message
-<img src="images/emailAddress.jpg">
+<img src="images/emailAddress.PNG">
 
-<img src="images/emailSuccess.jpg">
+<img src="images/emailSuccess.PNG">
 [Open relay server configurations](https://github.com/tmobile/pacbot/wiki/Admin-Features#create-asset-group)
 
 [Non open relay server configurations](https://github.com/tmobile/pacbot/wiki/Admin-Features#update-asset-group)
