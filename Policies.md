@@ -586,12 +586,11 @@ List of privileges it’s checking right now
 To remediate this issue:
 1) Remove run instance permission from the role or if you want exception you may please request exception for this rule through PacBot.
 
-## Non white listed IAM Role Should not have Lambda privilege
+##  Non white listed IAM Role Should not have Lambda privilege
 ### Pre-requisite: Iamrole Inventory
 ### Description
  IAM roles not supposed to have lambda function creation permissions
 List of privileges it’s checking right now are
-
 ```
     lambda:CreateFunction,lambda:Create*,*,lambda:*
 ```
