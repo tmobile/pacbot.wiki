@@ -159,8 +159,7 @@
 
 3.	[Non White listed IAM Role should not have EC2 RunInstance privilege](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-ec2-runinstance-privilege)
 
-4.	[Non white listed IAM Role Should not have Lambda privilege]
-(https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-lambda-privilege)
+4.	[Non white listed IAM Role Should not have Lambda privilege](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-lambda-privilege)
 
 ## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
