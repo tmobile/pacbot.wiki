@@ -3,9 +3,9 @@
 Notification will allow users to send issue-details and asset-details in a email.
 It supports both open and non open relay servers.
 
-[Open relay server configurations](https://github.com/tmobile/pacbot/wiki/Admin-Features#create-asset-group)
+[Open relay server configurations](https://github.com/tmobile/pacbot/wiki/Notification-Service#open-relay-server)
 
-[Non open relay server configurations](https://github.com/tmobile/pacbot/wiki/Admin-Features#update-asset-group)
+[Non open relay server configurations](https://github.com/tmobile/pacbot/wiki/Notification-Service#non-open-relay-server)
 
 
 # Notification Dashboard
@@ -26,5 +26,14 @@ Enter the from and to address's, you will see mail sent successfully message
 <img src="images/emailAddress.PNG">
 
 <img src="images/emailSuccess.PNG">
+
+## Open Relay Server
+
+## Policy Creation
+To create new policy follow below steps.
+### Step 1:
+Go to admin tab and click on policies widget then click on **create policy** on your right.
+
+<img src="images/policy-create.jpg">
 
 
