@@ -159,7 +159,7 @@
 
 3.	[Non White listed IAM Role should not have EC2 RunInstance privilege](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-ec2-runinstance-privilege)
 
-4.	[Non-white listed  IAM Role Should not have Lambda  privilege](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-or-untagged-state)
+4.	[Non white listed IAM Role Should not have Lambda privilege](https://github.com/tmobile/pacbot/wiki/Policies#non- white-listed-iam-role-should-not-have-lambda-privilege)
 
 ## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
@@ -585,6 +585,19 @@ List of privileges it’s checking right now
 ### Resolution
 To remediate this issue:
 1) Remove run instance permission from the role or if you want exception you may please request exception for this rule through PacBot.
+
+## Non white listed IAM Role Should not have Lambda privilege
+### Pre-requisite: Iamrole Inventory
+### Description
+ IAM roles not supposed to have lambda function creation permissions
+List of privileges it’s checking right now are
+
+```
+    lambda:CreateFunction,lambda:Create*,*,lambda:*
+```
+### Resolution
+To remediate this issue:
+1) Remove lambda create permission from role or if you want exception you may please request exception for this rule through PacBot.
    
 ### Note
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
