@@ -27,7 +27,7 @@ Enter the from and to address's, you will see mail sent successfully message
 
 <img src="images/emailSuccess.PNG">
 
-## Open Relay Server
+# Open Relay Server
 
 ## Configuration steps for open relay server
 
@@ -49,7 +49,7 @@ spring.mail.test-connection = false
 ```
 
 
-## Non Open Relay Server
+# Non Open Relay Server
 
 ## Configuration steps for non open relay server
 
