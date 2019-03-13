@@ -49,3 +49,24 @@ spring.mail.test-connection = false
 ```
 
 
+## Non Open Relay Server
+
+## Configuration steps for non open relay server
+
+### Step 1:
+Go to the table `pac_config_properties`, find the below cfkey's and update the values as follows.
+
+```
+spring.mail.host = Enter the mail server
+spring.mail.port = Enter the port
+spring.mail.protocol = smtp 
+spring.mail.defaultEncoding = UTF-8 
+spring.mail.username = Enter the mail address, it can be your from mail address
+spring.mail.password = Enter the password 
+spring.mail.properties.mail.smtp.auth = true
+spring.mail.properties.mail.smtp.ssl.trust = Enter the mail server
+spring.mail.properties.mail.smtp.starttls.enable = true
+spring.mail.test-connection = false
+ 
+```
+
