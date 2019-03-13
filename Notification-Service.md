@@ -1,33 +1,13 @@
-# Notification Service Feature
+# Notification Service
 
-Notification will allow users to send issue-details in a email.
+Notification will allow users to send Issue- Asset details in a email.
 It supports both open and non open relay servers.
 
 [Open relay server configurations](https://github.com/tmobile/pacbot/wiki/Notification-Service#open-relay-server)
 
 [Non open relay server configurations](https://github.com/tmobile/pacbot/wiki/Notification-Service#non-open-relay-server)
 
-
-# Notification Dashboard
-## Steps to get the issue mail as follows
-### Step 1:
-Go to the overview page and click on the total violations
-<img src="images/TotalViolations.PNG">
-
-### Step 2:
-Click on any of the issue id and click on the email issue icon
-
-<img src="images/issueId.PNG">
-
-<img src="images/emailIssue.PNG">
-
-### Step 3:
-Enter the from and to address's, you will see mail sent successfully message
-<img src="images/emailAddress.PNG">
-
-<img src="images/emailSuccess.PNG">
-
-# Open Relay Server
+# Open Relay Server 
 
 ## Configuration steps for open relay server
 
@@ -69,4 +49,23 @@ spring.mail.properties.mail.smtp.starttls.enable = true
 spring.mail.test-connection = false
  
 ```
+
+
+# Steps to go to Issue Details Page
+### Step 1:
+Go to the overview page and click on the total violations
+<img src="images/TotalViolations.PNG">
+
+### Step 2:
+Click on any of the issue id and click on the email issue icon
+
+<img src="images/issueId.PNG">
+
+<img src="images/emailIssue.PNG">
+
+### Step 3:
+Enter the from and to address's, you will see mail sent successfully message
+<img src="images/emailAddress.PNG">
+
+<img src="images/emailSuccess.PNG">
 
