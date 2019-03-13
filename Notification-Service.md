@@ -29,11 +29,23 @@ Enter the from and to address's, you will see mail sent successfully message
 
 ## Open Relay Server
 
-## Policy Creation
-To create new policy follow below steps.
-### Step 1:
-Go to admin tab and click on policies widget then click on **create policy** on your right.
+## Configuration steps for open relay server
 
-<img src="images/policy-create.jpg">
+### Step 1:
+Go to the table `pac_config_properties`, find the below cfkey's and update the values as follows.
+
+```
+spring.mail.host = Enter the mail server
+spring.mail.port = Enter the port
+spring.mail.protocol = smtp 
+spring.mail.defaultEncoding = UTF-8 
+spring.mail.username = Enter the mail address, it can be your from mail address
+spring.mail.password = Since it is a open relay server, you don't have to give the password or you can enter dummy value
+spring.mail.properties.mail.smtp.auth = you can make it true or false
+spring.mail.properties.mail.smtp.ssl.trust = Enter the mail server
+spring.mail.properties.mail.smtp.starttls.enable = true
+spring.mail.test-connection = false
+ 
+```
 
 
