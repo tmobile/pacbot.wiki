@@ -572,8 +572,7 @@ To remediate this issue:
 ### Description
  IAM roles donot have the permission to launch instances
 List of privileges it’s checking right now
-```
-ec2:*,*,ec2:RunInstances```
+```ec2:*,*,ec2:RunInstances
 
 ### Resolution
 To remediate this issue:
