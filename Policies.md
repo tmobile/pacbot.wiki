@@ -157,7 +157,7 @@
 
 2.	[Non white listed IAM Roles should not have core networking privileges](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-roles-should-not-have-core-networking-privileges)
 
-3.	[Non-White listed  IAM Role should not have EC2 RunInstance privileges](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-or-untagged-state)
+3.	[Non White listed IAM Role should not have EC2 RunInstance privilege](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-ec2-runinstance-privilege)
 
 4.	[Non-white listed  IAM Role Should not have Lambda  privilege](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-or-untagged-state)
 
@@ -567,6 +567,17 @@ To remediate this issue:
 1) Attach deny policy / remove elevated permissions
 2) If you want exception you may please request exception for this rule through PacBot.
 
+##  Non White listed IAM Role should not have EC2 RunInstance privilege
+### Pre-requisite: Iamrole Inventory
+### Description
+ IAM roles donot have the permission to launch instances
+List of privileges it’s checking right now
+
+ec2:*,*,ec2:RunInstances
+
+### Resolution
+To remediate this issue:
+1) Remove run instance permission from the role or if you want exception you may please request exception for this rule through PacBot.
    
 ### Note
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
