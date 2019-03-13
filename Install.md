@@ -10,7 +10,7 @@ PacBot Rule Engine                  : CloudWatch Rules, Lambda, AWS Batch, AWS E
 
 PacBot Web Application (UI & APIs)  : AWS ECS, Fargate, AWS ElasticSearch, RDS
 
-PacBot Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS ElasticSearch, Redshift, RDS
+PacBot Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS ElasticSearch, RDS
 ```
 
 ## List of AWS resources that will be created by the installer.
@@ -25,8 +25,6 @@ PacBot Inventory Collector          : Cloudwatch Rules, AWS Batch, AWS ElasticSe
     * MySQL 5.6.X
   * Elasticsearch Service
     * Elasticsearch version 5.5
-  * Redshift
-    * Single Node
   * Batch
     * Compute environments, Job Definitions and Job Queues
   * Elastic Container Registry
@@ -59,7 +57,6 @@ PacBot installer is developed using Python and Terraform. For the installer to r
       * docker-py (1.10)]
       * python-terraform (0.10)
       * boto3 (1.9)
-      * gitpython
    3. Install the latest version of Terraform from https://learn.hashicorp.com/terraform/getting-started/install.html
    4. Install `node` version 8.15.0 or higher
    5. Install `npm` version 6.4.1 or higher
@@ -87,7 +84,7 @@ IAM account.
 2. System Configurations:
   ```
       Recommended instance type: t2.medium (Minimum 4GB memory)
-      VPC: Same as where PacBot is desired to be installed
+      VPC: Same as where PacBot is desired to be installed. This is required for installer script to connect to MySQL DB
   ```
 3. Install Git
 
@@ -134,7 +131,7 @@ IAM account.
 ```
    VPC ID
    VPC CIDR
-   SUBNET IDS (2 Subnets are required. The second subnet is just for Redshit HA. Both the subnets should not be in the same AZ.)
+   SUBNET IDS (2 Subnets are required. Both the subnets should not be in the same AZ.)
 ```
 
 5. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
