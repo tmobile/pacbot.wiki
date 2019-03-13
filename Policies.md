@@ -572,8 +572,10 @@ To remediate this issue:
 ### Description
  IAM roles donot have the permission to launch instances
 List of privileges it’s checking right now
-```ec2:*,*,ec2:RunInstances
 ```
+    ec2:*,*,ec2:RunInstances
+```
+
 ### Resolution
 To remediate this issue:
 1) Remove run instance permission from the role or if you want exception you may please request exception for this rule through PacBot.
