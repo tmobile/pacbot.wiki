@@ -64,7 +64,7 @@ Click on any of the issue id and click on the email issue icon
 <img src="images/emailIssue.PNG">
 
 ### Step 3:
-Enter the from and to address's, you will see mail sent successfully message
+Enter the from and to addresses and click send,then you will see mail sent successfully message
 <img src="images/emailAddress.PNG">
 
 <img src="images/emailSuccess.PNG">
