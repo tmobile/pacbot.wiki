@@ -1,4 +1,4 @@
-
+DISCLAIMER: Features listed were releases at T-Mobile. A few of the features were also opensourced. 
 ![Our Quarter 2 Release Plan](https://github.com/tmobile/pacbot/blob/master/wiki/images/Roadmap%20-%20Q2%202019.PNG)
 
 
