@@ -635,7 +635,7 @@ To remediate this issue:
 ## EC2 instances should not be publicly accessible on port 138
 ### Pre-requisite: Ec2 Inventory
 ### Description
-This rule creates an issue, if the port 8080 is open to internet.
+Global permission to access the well known services like TCP on port 138 should not be allowed.
 
 ### Resolution
 To remediate this issue:
