@@ -161,6 +161,12 @@
 
 4.	[Non white listed IAM Role Should not have Lambda privilege](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-lambda-privilege)
 
+
+
+# PacBot Policies from Release 1.3
+
+1.	[Service Account should not have listed privileges](https://github.com/tmobile/pacbot/wiki/Policies#service-account-should-not-have-listed-privileges)
+
 ## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
 ### Description
@@ -597,6 +603,22 @@ List of privileges it’s checking right now are
 ### Resolution
 To remediate this issue:
 1) Remove lambda create permission from role or if you want exception you may please request exception for this rule through PacBot.
+
+
+## Service Account should not have listed privileges
+### Pre-requisite: Iamuser Inventory
+### Description
+Service account should only has the read permission
+List of privileges it’s checking right now
+
+```
+ec2:TerminateInstances,ec2:RunInstances,s3:DeleteBucket,s3:PutBucketPolicy,ec2:ModifyInstanceAttribute,s3:DeleteObject,ec2:*,*,s3:*,s3:Put*,cloudtrail:*,cloudtrail:DeleteTrail,config:*,config:DeleteConfigRule
+```
+
+### Resolution
+To remediate this issue:
+1) Remove write permissions from service accounts.
+
    
 ### Note
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
