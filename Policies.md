@@ -167,6 +167,8 @@
 
 1.	[Service Account should not have listed privileges](https://github.com/tmobile/pacbot/wiki/Policies#service-account-should-not-have-listed-privileges)
 
+2.	[EC2 instances should not be publicly accessible on port 8080](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-8080)
+
 ## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
 ### Description
@@ -619,6 +621,14 @@ ec2:TerminateInstances,ec2:RunInstances,s3:DeleteBucket,s3:PutBucketPolicy,ec2:M
 To remediate this issue:
 1) Remove write permissions from service accounts.
 
+## EC2 instances should not be publicly accessible on port 8080
+### Pre-requisite: Ec2 Inventory
+### Description
+This rule creates an issue, if the port 8080 is open to internet.
+
+### Resolution
+To remediate this issue:
+1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
    
 ### Note
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
