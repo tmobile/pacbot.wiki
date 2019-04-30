@@ -171,7 +171,9 @@
 
 3.	[EC2 instances should not be publicly accessible on port 138](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-138)
 
-4.	[Cloudfront should not have unauthorized html content](https://github.com/tmobile/pacbot/wiki/Policies#cloudfront-should-not-have-unauthorized-html-content)
+4.	[EC2 instances should not be publicly accessible on default MySQL port 3306](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mysql-port-3306)
+
+5.	[Cloudfront should not have unauthorized html content](https://github.com/tmobile/pacbot/wiki/Policies#cloudfront-should-not-have-unauthorized-html-content)
 
 ## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
@@ -642,6 +644,16 @@ Global permission to access the well known services like TCP on port 138 should 
 ### Resolution
 To remediate this issue:
 1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+
+## EC2 instances should not be publicly accessible on default MySQL port 3306
+### Pre-requisite: Ec2 Inventory
+### Description
+Global permission to access the well known services like TCP on port 3306 (MySQL) should not be allowed.
+
+### Resolution
+To remediate this issue:
+1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+
 
 ## Cloudfront should not have unauthorized html content 
 ### Pre-requisite: Cloudfront Inventory
