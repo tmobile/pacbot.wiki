@@ -169,6 +169,8 @@
 
 2.	[EC2 instances should not be publicly accessible on port 8080](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-8080)
 
+3.	[EC2 instances should not be publicly accessible on port 138](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-138)
+
 ## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
 ### Description
@@ -622,6 +624,15 @@ To remediate this issue:
 1) Remove write permissions from service accounts.
 
 ## EC2 instances should not be publicly accessible on port 8080
+### Pre-requisite: Ec2 Inventory
+### Description
+This rule creates an issue, if the port 8080 is open to internet.
+
+### Resolution
+To remediate this issue:
+1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+
+## EC2 instances should not be publicly accessible on port 138
 ### Pre-requisite: Ec2 Inventory
 ### Description
 This rule creates an issue, if the port 8080 is open to internet.
