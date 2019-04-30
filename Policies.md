@@ -171,6 +171,8 @@
 
 3.	[EC2 instances should not be publicly accessible on port 138](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-138)
 
+4.	[Cloudfront should not have unauthorized html content](https://github.com/tmobile/pacbot/wiki/Policies#cloudfront-should-not-have-unauthorized-html-content)
+
 ## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
 ### Description
@@ -640,6 +642,15 @@ Global permission to access the well known services like TCP on port 138 should 
 ### Resolution
 To remediate this issue:
 1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+
+## Cloudfront should not have unauthorized html content 
+### Pre-requisite: Cloudfront Inventory
+### Description
+This rule checks if the cloudfront has unauthorized html content, if so then it creates a violation.
+
+### Resolution
+To remediate this issue:
+1) 
    
 ### Note
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
