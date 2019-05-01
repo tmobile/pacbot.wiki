@@ -1,47 +1,38 @@
 You have to perform the autofix for the rules which you have already written and which has some violations.
-Links to write the new rule [Managed](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#managed-rule)/[Federated](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#federated-rule)/[Server-less](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#server-less-rule) rule
+Links to write the new rule [Managed](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#managed-rule)/[Federated](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#federated-rule)/[Server-less](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#server-less-rule)
 
 Follow below steps to write a new autofix in PacBot.
-1. [Create Rule class using JAVA editor ](https://github.com/tmobile/pacbot/wiki/Write-A-New-Rule-In-PacBot#create-rule-class)
+1. [Create Autofix class using JAVA editor ](https://github.com/tmobile/pacbot/wiki/Write-A-New-Autofix-In-PacBot#create-autofix-class)
 
 2. [Configure Policy/Rule from PacBot Admin page](https://github.com/tmobile/pacbot/wiki/Admin-Features#policy)
 3. [Visualize Rule compliance using PacBot generic Dashboards](https://github.com/tmobile/pacbot/wiki/Write-A-New-Rule-In-PacBot#visualize-rule-compliance-using-pacbot-generic-dashboards)
 4. [Troubleshooting](https://github.com/tmobile/pacbot/wiki/Admin-Features#rule-troubleshooting) 
 
 
-#  Create Rule Class
+#  Create Autofix Class
 
-## Create Federated Custom Rule in PacBot
-
-To create federated custom rule in pacbot follow below steps.
+##To create a custom autofix class in PacBot follow below steps
 ### Step 1:
 
-Go to Eclipse(Package Explorer)-->Right click-->New-->Maven-->Maven Project
+Go to Eclipse(Package Explorer)-->Right click-->import Rule Engine-->import batch commons
 
 ### Step 2:
-Add below dependencies in your pom.xml
+1.Create a java class and extend the BaseFix class from the batch commons
 
-1.Add the batch commons dependency
+2.Override the executeFix,backupExistingConfigForResource,isFixCandidate and addDetailsToTransactionLog methods
 
-&lt;dependency&gt;<br/> &lt;groupId&gt;com.tmobile.pacman&lt;/groupId&gt;<br/> &lt;artifactId&gt;batch-commons&lt;/artifactId&gt;<br/> &lt;version&gt;1.0.0-SNAPSHOT&lt;/version&gt;<br/>&lt;/dependency&gt;
+3.Add the class annotation as @PacmanFix with its key,description as shown below
 
-2.Rule engine dependency
+4.Add your autofix logic inside the executeFix()
 
-&lt;dependency&gt;<br/>			&lt;groupId&gt;com.tmobile.pacman&lt;/groupId&gt;<br/>			&lt;artifactId&gt;rule-engine&lt;/artifactId&gt;<br/>			&lt;version&gt;0.0.1&lt;/version&gt;<br/>			&lt;scope&gt;provided&lt;/scope&gt;<br/>		&lt;/dependency&gt;
+<img src="images/SampleAutoFix.PNG">
+5. Add your backup functionality inside the backupExistingConfigForResource to store the old configuration before autofx
 
+6. Add the logic to find whether the resource is a fixable candidate in isFixCandidate method before autofix
+
+7.Add the logic inside addDetailsToTransactionLog, which helps sending transactions
 
 ### Step 3:
-1.Create a java class and extend the BaseRule class from the batch commons
-
-2.Override the execute and getHelpText methods
-
-3.Add the class annotation as @PacmanRule with its key,description as shown below
-
-4.Add your business logic inside the execute()
-
-<img src="images/SampleRule.PNG">
-
-### Step 4:
 Have RuleExecutor.main method from the rule-engine in your main method for local execution to test your code as shown
 
 <img src="images/RuleExecutor.PNG">
