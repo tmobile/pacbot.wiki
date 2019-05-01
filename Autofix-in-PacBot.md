@@ -14,7 +14,7 @@ SELECT * FROM `pac_config_properties` WHERE application = 'rule' AND PROFILE='pr
 ```
 
 ### Step2 : 
-Click on the Enable autofix checkbox and Update
+After the execution, search for these properties and update the values as mentioned below
 
 ```
 pacman.auto.fix.mail.cc.to = Enter the comma separated mail id to whom you want to send the autofix mails
