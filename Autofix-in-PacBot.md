@@ -38,7 +38,7 @@ Go to Admin page-->Rules-->Search for "Non whitelisted S3 buckets should not be 
 
 ### Step2 : 
 Enter the fixKey as the value given in the autofix class
-<img src="images/fixkey.PNG">
+<img src="images/fixKey.PNG">
 
 
 ### Step3 : 
