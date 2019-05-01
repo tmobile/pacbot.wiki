@@ -42,6 +42,6 @@ Click on the Enable autofix checkbox and Update
 <img src="images/enableAutofixS3.PNG">
 
 
-# NOTE : 
+## NOTE : 
 Follow the same for EC2 instances should not have any publicly accessible ports.
 
