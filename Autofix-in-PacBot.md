@@ -16,8 +16,12 @@ SELECT * FROM `pac_config_properties` WHERE application = 'rule' AND PROFILE='pr
 ### Step2 : 
 Click on the Enable autofix checkbox and Update
 
-<img src="images/enableAutofix.PNG">
-
+```
+pacman.auto.fix.mail.cc.to = Enter the comma separated mail id to whom you want to send the autofix mails
+pacman.auto.fix.orphan.resource.owner =Enter the comma separated mail id. If the resource is not having the owner then the mail will send to this address
+autofix.whitelist.accounts.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 = Enter the comma seaparted account number for which you want to do the autofix
+pacman.auto.fix.max.email.notifications = Enter the number of auto generated notification mail you want to send before autofix to the owner/user Ex:2
+```
 
 
 ## Steps to enable the autofix for above rules are as follows
