@@ -1,11 +1,11 @@
-You have to perform the autofix for the rules which you have already written and which has some violations.
-Links to write the new rule [Create New Rule](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot)
+You have to perform the autofix, for the rules which you have already written and which has some violations.
+Link to write the new rule [Create New Rule](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot)
 
 Follow below steps to write a new autofix in PacBot.
 1. [Create Autofix class using JAVA editor ](https://github.com/tmobile/pacbot/wiki/Write-A-New-Autofix-In-PacBot#create-autofix-class)
 
-2. [Configure Policy/Rule from PacBot Admin page](https://github.com/tmobile/pacbot/wiki/Admin-Features#policy)
-3. [Visualize Rule compliance using PacBot generic Dashboards](https://github.com/tmobile/pacbot/wiki/Write-A-New-Rule-In-PacBot#visualize-rule-compliance-using-pacbot-generic-dashboards)
+2. [Eanble Autofix for the Rule from PacBot Admin page](https://github.com/tmobile/pacbot/wiki/Admin-Features#policy)
+
 4. [Troubleshooting](https://github.com/tmobile/pacbot/wiki/Admin-Features#rule-troubleshooting) 
 
 
@@ -22,10 +22,9 @@ Go to Eclipse(Package Explorer)-->Right click-->import Rule Engine-->import batc
 2.Override the executeFix,backupExistingConfigForResource,isFixCandidate and addDetailsToTransactionLog methods
 
 3.Add the class annotation as @PacmanFix with its key,description as shown below
-
+<img src="images/SampleAutoFix.PNG">
 4.Add your autofix logic inside the executeFix()
 
-<img src="images/SampleAutoFix.PNG">
 5. Add your backup functionality inside the backupExistingConfigForResource to store the old configuration before autofx
 
 6. Add the logic to find whether the resource is a fixable candidate in isFixCandidate method before autofix
