@@ -23,6 +23,7 @@ Go to Eclipse(Package Explorer)-->Right click-->import Rule Engine-->import batc
 
 3.Add the class annotation as @PacmanFix with its key,description as shown below
 <img src="images/SampleAutoFix.PNG">
+
 4.Add your autofix logic inside the executeFix() method
 
 5. Add your backup functionality inside the backupExistingConfigForResource to store the old configuration before autofx
