@@ -1,5 +1,5 @@
 # Autofix: 
-This feature is to auto re-mediate the AWS issues created by PacBot. This will send the reminder mails to user/owner before autofixing based on the number of mails you mentioned in the property and the waiting period.When the waiting period is finishes, then RE will backup the old configurations and then autofix the resource. After the autofix, it will send the autofixed mail to the owner.
+This feature is to auto re-mediate the AWS issues created by PacBot. This will send the reminder mails to user/owner before autofixing, based on the number of mails you mentioned in the property and the waiting period. When the waiting period is finished, then RE will backup the old configurations and then it will fix the resource. After the fix, it will send the autofix action mail to the owner.
 ### Autofix reminder mail with the subject "PacBot autofix - S3 bucket detected with anonymous access"
 <img src="images/ReminderMail.png">
 
