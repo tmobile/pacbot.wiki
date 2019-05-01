@@ -9,6 +9,7 @@ We have provided the autofix feature for below rules
 ## Steps to enable the autofix for above rules are as follows
 ### Step1 : 
 Go to Admin page-->Rules-->Search for EC2 instances should not have any publicly accessible ports --> click on actions-->Edit
+
 <img src="images/searchEc2PublicRule.PNG">
 
 
