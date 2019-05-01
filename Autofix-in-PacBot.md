@@ -6,8 +6,9 @@ We have provided the autofix feature for below rules
 2. [Non whitelisted S3 buckets should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible)
 
 
-# Steps to enable the autofix for above rules are as follows
-## Step1 : Go to Admin page-->Rules-->Search for EC2 instances should not have any publicly accessible ports --> click on actions-->Edit
-<img src=./wiki/images/searchEc2PublicRule.png>
+## Steps to enable the autofix for above rules are as follows
+### Step1 : 
+Go to Admin page-->Rules-->Search for EC2 instances should not have any publicly accessible ports --> click on actions-->Edit
+<img src=./wiki/images/searchEc2PublicRule.PNG>
 
 
