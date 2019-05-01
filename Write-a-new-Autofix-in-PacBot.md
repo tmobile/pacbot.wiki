@@ -1,5 +1,5 @@
 You have to perform the autofix, for the rules which you have already written and which has some violations.
-Link to write the new rule [Create New Rule](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot)
+[Link to Create New Rule](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot)
 
 Follow below steps to write a new autofix in PacBot.
 1. [Create Autofix class using JAVA editor ](https://github.com/tmobile/pacbot/wiki/Write-A-New-Autofix-In-PacBot#create-autofix-class)
