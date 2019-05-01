@@ -32,7 +32,7 @@ pacman.auto.fix.max.email.notifications = Enter the number of auto generated not
 
 ## Steps to enable the autofix for above rules are as follows
 ### Step1 : 
-Go to Admin page-->Rules-->Search for "Non whitelisted S3 buckets should not be publicly accessible" --> click on actions-->Edit
+Go to Admin page-->Rules-->Search for "Non whitelisted S3 buckets should not be publicly accessible" or the rule you want to enable autofix --> click on actions-->Edit
 
 <img src="images/searchS3PublicRule.PNG">
 
