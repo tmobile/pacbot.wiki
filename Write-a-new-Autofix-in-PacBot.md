@@ -33,4 +33,4 @@ Go to Eclipse(Package Explorer)-->Right click-->import Rule Engine-->import batc
 7.Add the logic inside addDetailsToTransactionLog, which helps sending transactions
 
 ### Step 3:
-In progree
+In progress
