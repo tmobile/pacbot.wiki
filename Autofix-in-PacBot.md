@@ -7,9 +7,11 @@ We have provided the autofix feature for below rules
 
 ## Steps to use the above autofix are as follows
 ### Step1 : 
-Go to Admin page-->Rules-->Search for EC2 instances should not have any publicly accessible ports --> click on actions-->Edit
+Execute this SQL query
 
-<img src="images/searchEc2PublicRule.PNG">
+```
+SELECT * FROM `pac_config_properties` WHERE application = 'rule' AND PROFILE='prd' AND label='latest';
+```
 
 ### Step2 : 
 Click on the Enable autofix checkbox and Update
