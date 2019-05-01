@@ -598,57 +598,6 @@ List of privileges it’s checking right now are
 To remediate this issue:
 1) Remove lambda create permission from role or if you want exception you may please request exception for this rule through PacBot.
 
-
-## Service Account should not have listed privileges
-### Pre-requisite: Iamuser Inventory
-### Description
-Service account should only has the read permission
-List of privileges it’s checking right now
-
-```
-ec2:TerminateInstances,ec2:RunInstances,s3:DeleteBucket,s3:PutBucketPolicy,ec2:ModifyInstanceAttribute,s3:DeleteObject,ec2:*,*,s3:*,s3:Put*,cloudtrail:*,cloudtrail:DeleteTrail,config:*,config:DeleteConfigRule
-```
-
-### Resolution
-To remediate this issue:
-1) Remove write permissions from service accounts.
-
-## EC2 instances should not be publicly accessible on port 8080
-### Pre-requisite: Ec2 Inventory
-### Description
-This rule creates an issue, if the port 8080 is open to internet.
-
-### Resolution
-To remediate this issue:
-1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
-
-## EC2 instances should not be publicly accessible on port 138
-### Pre-requisite: Ec2 Inventory
-### Description
-Global permission to access the well known services like TCP on port 138 should not be allowed.
-
-### Resolution
-To remediate this issue:
-1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
-
-## EC2 instances should not be publicly accessible on default MySQL port 3306
-### Pre-requisite: Ec2 Inventory
-### Description
-Global permission to access the well known services like TCP on port 3306 (MySQL) should not be allowed.
-
-### Resolution
-To remediate this issue:
-1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
-
-
-## Cloudfront should not have unauthorized html content 
-### Pre-requisite: Cloudfront Inventory
-### Description
-This rule checks if the cloudfront has unauthorized html content, if so then it creates a violation.
-
-### Resolution
-To remediate this issue:
-1) 
    
 ### Note
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
