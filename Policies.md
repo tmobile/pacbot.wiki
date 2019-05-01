@@ -161,20 +161,6 @@
 
 4.	[Non white listed IAM Role Should not have Lambda privilege](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-lambda-privilege)
 
-
-
-# PacBot Policies from Release 1.3
-
-1.	[Service Account should not have listed privileges](https://github.com/tmobile/pacbot/wiki/Policies#service-account-should-not-have-listed-privileges)
-
-2.	[EC2 instances should not be publicly accessible on port 8080](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-8080)
-
-3.	[EC2 instances should not be publicly accessible on port 138](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-138)
-
-4.	[EC2 instances should not be publicly accessible on default MySQL port 3306](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mysql-port-3306)
-
-5.	[Cloudfront should not have unauthorized html content](https://github.com/tmobile/pacbot/wiki/Policies#cloudfront-should-not-have-unauthorized-html-content)
-
 ## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
 ### Description
