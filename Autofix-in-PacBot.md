@@ -12,4 +12,9 @@ Go to Admin page-->Rules-->Search for EC2 instances should not have any publicly
 
 <img src="images/searchEc2PublicRule.PNG">
 
+### Step2 : 
+Click on the Enable autofix checkbox and Update
+
+<img src="images/enableAutofix.PNG">
+
 
