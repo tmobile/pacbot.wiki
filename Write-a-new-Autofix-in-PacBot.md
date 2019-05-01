@@ -1,5 +1,7 @@
-Your new autofix should be for your already written rules[Managed](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#managed-rule)/[Federated](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#federated-rule)/[Server-less](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#server-less-rule) rule. At the time of Rule configuration you will get to choose one of these rule types.
-Follow below steps to write a new rule in PacBot.
+You have to perform the autofix for the rules which you have already written and which has some violations.
+Links to write the new rule [Managed](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#managed-rule)/[Federated](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#federated-rule)/[Server-less](https://github.com/tmobile/pacbot/wiki/Write-a-new-Rule-in-PacBot#server-less-rule) rule
+
+Follow below steps to write a new autofix in PacBot.
 1. [Create Rule class using JAVA editor ](https://github.com/tmobile/pacbot/wiki/Write-A-New-Rule-In-PacBot#create-rule-class)
 
 2. [Configure Policy/Rule from PacBot Admin page](https://github.com/tmobile/pacbot/wiki/Admin-Features#policy)
