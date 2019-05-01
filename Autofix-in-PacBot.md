@@ -1,5 +1,7 @@
 # Autofix: 
 This feature is to auto re-mediate the AWS issues created by PacBot. This will send the reminder mails to user/owner before autofixing based on the number of mails you mentioned in the property and the waiting period.When the waiting period is finishes, then RE will backup the old configurations and then autofix the resource. After the autofix, it will send the autofixed mail to the owner.
+## Autofix reminder mail with the subject "PacBot autofix - S3 bucket detected with anonymous access"
+<img src="images/ReminderMail.PNG">
 
 We have provided the autofix feature for below rules
 1. [EC2 instances should not have any publicly accessible ports](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-have-any-publicly-accessible-ports)
