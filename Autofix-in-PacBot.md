@@ -1,9 +1,28 @@
 # Autofix: 
-This feature is to auto re-mediate the AWS issues created by PacBot. 
+This feature is to auto re-mediate the AWS issues created by PacBot. This will send the reminder mails to user/owner before autofixing based on the number of mails you mentioned in the property and the waiting period.When the waiting period is finishes, then RE will backup the old configurations and then autofix the resource. After the autofix, it will send the autofixed mail to the owner.
+
 We have provided the autofix feature for below rules
 1. [EC2 instances should not have any publicly accessible ports](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-have-any-publicly-accessible-ports)
 
 2. [Non whitelisted S3 buckets should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible)
+
+## Steps to use the above autofix are as follows
+### Step1 : 
+Execute this SQL query
+
+```
+SELECT * FROM `pac_config_properties` WHERE application = 'rule' AND PROFILE='prd' AND label='latest';
+```
+
+### Step2 : 
+After the execution, search for these properties and update the values as mentioned below
+
+```
+pacman.auto.fix.mail.cc.to = Enter the comma separated mail id to whom you want to send the autofix mails
+pacman.auto.fix.orphan.resource.owner =Enter the comma separated mail id. If the resource is not having the owner then the mail will send to this address
+autofix.whitelist.accounts.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 = Enter the comma seaparted account number for which you want to do the autofix
+pacman.auto.fix.max.email.notifications = Enter the number of auto generated notification mail you want to send before autofix to the owner/user Ex:2
+```
 
 
 ## Steps to enable the autofix for above rules are as follows
