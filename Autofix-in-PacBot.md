@@ -32,13 +32,15 @@ pacman.auto.fix.max.email.notifications = Enter the number of auto generated not
 
 ## Steps to enable the autofix for above rules are as follows
 ### Step1 : 
-Go to Admin page-->Rules-->Search for EC2 instances should not have any publicly accessible ports --> click on actions-->Edit
+Go to Admin page-->Rules-->Search for "Non whitelisted S3 buckets should not be publicly accessible" --> click on actions-->Edit
 
-<img src="images/searchEc2PublicRule.PNG">
+<img src="images/searchS3PublicRule.PNG">
 
 ### Step2 : 
 Click on the Enable autofix checkbox and Update
 
-<img src="images/enableAutofix.PNG">
+<img src="images/enableAutofixS3.PNG">
 
+
+# NOTE : Follow the same for 
 
