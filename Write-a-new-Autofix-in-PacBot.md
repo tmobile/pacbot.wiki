@@ -26,9 +26,9 @@ Go to Eclipse(Package Explorer)-->Right click-->import Rule Engine-->import batc
 
 4.Add your autofix logic inside the executeFix() method
 
-5. Add your backup functionality inside the backupExistingConfigForResource to store the old configuration before autofx
+5.Add your backup functionality inside the backupExistingConfigForResource to store the old configuration before autofx
 
-6. Add the logic to find whether the resource is a fixable candidate in isFixCandidate method before autofix
+6.Add the logic to find whether the resource is a fixable candidate in isFixCandidate method before autofix
 
 7.Add the logic inside addDetailsToTransactionLog, which helps sending transactions
 
