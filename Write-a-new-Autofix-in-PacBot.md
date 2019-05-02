@@ -11,7 +11,7 @@ Follow below steps to write a new autofix in PacBot.
 
 #  Create Autofix Class
 
-##To create a custom autofix class in PacBot follow below steps
+## To create a custom autofix class in PacBot follow below steps
 ### Step 1:
 
 Go to Eclipse(Package Explorer)-->Right click-->import Rule Engine-->import batch commons
