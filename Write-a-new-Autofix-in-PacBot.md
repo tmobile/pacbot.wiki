@@ -83,6 +83,8 @@ Many of the above are part of your installation, so only few you need to update 
 
 ### Specific properties based on your rule
 
+#### Properties required for "Non whitelisted S3 buckets should not be publicly accessible" are as follows 
+
 ```
 autofix.whitelist.accounts.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : Enter the comma seaparted account number for which you want to do the autofix
 pacman.autofix.policy.url.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : pacman.es.host/pl/compliance/policy-knowledgebase-details/PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3?ag=aws-all&domain=Infra%20%26%20Platforms
@@ -94,3 +96,18 @@ pacman.autofix.rule.post.fix.message.PacMan_S3GlobalAccess_version-1_S3BucketSho
 pacman.autofix.waittime.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : 2
 pacman.auto.fix.max.email.notifications.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : 1
 ```
+
+#### Properties required for "EC2 instances should not have any publicly accessible ports" are as follows
+pacman.autofix.policy.url.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 :pacman.es.host/pl/compliance/policy-knowledgebase-details/PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2?ag=aws-all&domain=Infra%20%26%20Platforms
+pacman.auto.fix.mail.subject.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : PacBot autofix action - Ec2 with public access restored back
+pacman.auto.warning.mail.subject.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : PacBot autofix - Ec2 instance detected with public access
+pacman.autofix.rule.violation.message.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : an Ec2 instance  (<b>${RESOURCE_ID}</b>) from account (<b>${ACCOUNT_ID}</b>) of region (<b>${REGION}</b>) created by you is open to internet
+pacman.autofix.rule.warning.message.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : The access to this Ec2 instance will be automatically fixed by PacBot after {days} days if no exception is granted.
+pacman.autofix.rule.post.fix.message.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : PacBot has now automatically revoked the public access of this Ec2 instance created by you as it was a violation of
+pacman.autofix.waittime.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : 48
+pacman.auto.fix.max.email.notifications.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : 4
+pacman.auto.fix.mail.template.columns.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : Resource Id,Account Id,Region,Attached Sg,Detached Sg
+pacman.auto.fix.common.email.notifications.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : commonTemplate
+```
+
+
