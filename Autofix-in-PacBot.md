@@ -1,5 +1,5 @@
 # Autofix: 
-This feature is to auto remediate the AWS violations created by PacBot. This will send the reminder mails to user/owner before autofixing, based on the number of mails you mentioned in the property and the waiting period. When the waiting period is finished, then RE will backup the old configurations and then it will fix the resource. After the fix, it will send the autofix action mail to the owner.
+This feature is to auto remediate the AWS violations created by PacBot. This will send the reminder mails to user/owner before autofixing, based on the number of mails you mentioned in the property and the waiting period. When the waiting period is finished, then Rule Engine(RE) will backup the old configurations and then it will fix the resource. After the fix, it will send the autofix action mail to the owner.
 ### Autofix reminder mail with the subject "PacBot autofix - S3 bucket detected with anonymous access"
 <img src="images/ReminderMail.png">
 
