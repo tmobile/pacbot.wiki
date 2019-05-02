@@ -33,4 +33,54 @@ Go to Eclipse(Package Explorer)-->Right click-->import Rule Engine-->import batc
 7.Add the logic inside addDetailsToTransactionLog, which helps sending transactions
 
 ### Step 3:
-In progress
+
+
+```
+pacman.es.host:  Enter the ES URL
+pacman.es.port: Enter the ES port
+esLoggingLevel: DEBUG
+heimdall-host: Enter the Heimdall ES URL
+heimdall-port: Enter the Heimdall ES port
+pacman.host: Enter the pacman host
+pacman.auto.fix.mail.cc.to: Enter the comma separated email Id's
+pacman.auto.fix.orphan.resource.owner : Enter the single mail id,if there is no owner then it will pick it from here
+pacman.auto.fix.role.name : role/pacman
+pacman.integrations.slack.webhook.url : Enter the slack URL(optional)
+pacman.target.type.alias : Enter the alias name Ex:-volume=ec2
+autofix.whitelist.accounts.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : Enter the comma seaparted account number for which you want to do the autofix
+autofix.cufoff.date : 3/28/2018
+api.backup.asset.config : pacman.es.host/api/asset/v1/save-asset-config
+api.resource.creationdate : pacman.es.host/api/asset/v1/get-resource-created-date
+api.getlastaction : pacman.es.host/api/compliance/v1/get-last-action
+api.postlastaction : pacman.es.host/api/compliance/v1/post-action
+api.register.reactors.url : pacman.es.host/api/admin/reactors
+api.auth.owner.slack.handle : 
+pacman.auto.fix.tag.name : pac_auto_fix_do_not_delete
+pacman.auto.fix.max.email.notifications : 2
+pacman.auto.fix.resource.name.filter.pattern : 
+pacman.es.stats.index : fre-stats
+pacman.es.stats.type : execution-stats
+pacman.es.auto.fix.transaction.index : fre-auto-fix-tran-log
+pacman.es.auto.fix.transaction.type : transaction-log
+pacman.api.sendmail : pacman.es.host/api/notifications/send-plain-text-mail
+square.one.slack.channel : #square-1-alerts
+pacman.auto.fix.mail.from : noreply@pacman-tmobile.com
+pacman.auto.fix.tag.salt : 
+pacman.auto.fix.tag.encyption.algorithm : AES
+pacman.exempted.mail.subject : PacMan AutoFix - Vulnerable resource is now exempted
+pacman.autofix.exempted.types.for.cutoff.data : iam
+pacman.autofix.non.taggable.services : iam
+pacman.autofix.policy.url.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : pacman.es.host/pl/compliance/policy-knowledgebase-details/PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3?ag=aws-all&domain=Infra%20%26%20Platforms
+pacman.auto.fix.mail.subject.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : PacBot autofix action - S3 bucket policy with anonymous read/write access restored back
+pacman.auto.warning.mail.subject.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : PacBot autofix - S3 bucket detected with anonymous access
+pacman.autofix.rule.violation.message.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : a S3 bucket  (<b>${RESOURCE_ID}</b>) from account (<b>${ACCOUNT_ID}</b>) of region (<b>${REGION}</b>) created by you is open to internet for anonymous access
+pacman.autofix.rule.warning.message.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : The permissions for this S3 bucket will be automatically fixed by PacBot after {days} days if no exception is granted.
+pacman.autofix.rule.post.fix.message.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : PacBot has now automatically revoked the public permissions of s3 bucket (<b>${RESOURCE_ID}</b>) created by you as it was a violation of
+pacman.autofix.waittime.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : 2
+pacman.auto.fix.max.email.notifications.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : 1
+pacman.login.user.name : Pacman login user id
+pacman.login.password :  Pacman login password 
+email.banner : Enter s3 URL/pacman_emailheader.jpg
+pacbot.autofix.resourceowner.fallbak.email : If heimdall URL is not there then it will send mail to this address.Please enter the single email id or DL
+
+```
