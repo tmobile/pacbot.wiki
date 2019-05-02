@@ -33,7 +33,7 @@ Go to Eclipse(Package Explorer)-->Right click-->import Rule Engine-->import batc
 7.Add the logic inside addDetailsToTransactionLog, which helps sending transactions
 
 ### Step 3:
-
+Enter the below properties with required values and replace the ruleId "PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3" with your ruleId
 
 ```
 pacman.es.host:  Enter the ES URL
