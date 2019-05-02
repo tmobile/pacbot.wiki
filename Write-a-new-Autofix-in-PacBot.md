@@ -35,7 +35,7 @@ Go to Eclipse(Package Explorer)-->Right click-->import Rule Engine-->import batc
 ### Step 3:
 Enter the below properties in `pac_config_key_metadata` and `pac_config_properties` with required values of your ruleId for which you want to autofix
 
-NOTE : Here `PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3` and `PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2` is used as an example, while writing your own autofix, you need to follow the same steps as mentioned below for your ruleId
+NOTE : Here `PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3` and `PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2` is used as an example. While writing your own autofix, you need to follow the same steps as mentioned below for your ruleId
 
 #### Common properties for all the autofix's
 ```
