@@ -33,8 +33,11 @@ Go to Eclipse(Package Explorer)-->Right click-->import Rule Engine-->import batc
 7.Add the logic inside addDetailsToTransactionLog, which helps sending transactions
 
 ### Step 3:
-Enter the below properties with required values and replace the ruleId "PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3" with your ruleId
+Enter the below properties in `pac_config_key_metadata` and `pac_config_properties` with required values of your ruleId for which you want to autofix
 
+NOTE : Here "PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3" is used as an example, while writing your own autofix, you need to follow the same steps as mentioned below
+
+#### Common properties for all the autofix's
 ```
 pacman.es.host:  Enter the ES URL
 pacman.es.port: Enter the ES port
@@ -47,7 +50,6 @@ pacman.auto.fix.orphan.resource.owner : Enter the single mail id,if there is no 
 pacman.auto.fix.role.name : role/pacman
 pacman.integrations.slack.webhook.url : Enter the slack URL(optional)
 pacman.target.type.alias : Enter the alias name Ex:-volume=ec2
-autofix.whitelist.accounts.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : Enter the comma seaparted account number for which you want to do the autofix
 autofix.cufoff.date : 3/28/2018
 api.backup.asset.config : pacman.es.host/api/asset/v1/save-asset-config
 api.resource.creationdate : pacman.es.host/api/asset/v1/get-resource-created-date
@@ -70,14 +72,6 @@ pacman.auto.fix.tag.encyption.algorithm : AES
 pacman.exempted.mail.subject : PacMan AutoFix - Vulnerable resource is now exempted
 pacman.autofix.exempted.types.for.cutoff.data : iam
 pacman.autofix.non.taggable.services : iam
-pacman.autofix.policy.url.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : pacman.es.host/pl/compliance/policy-knowledgebase-details/PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3?ag=aws-all&domain=Infra%20%26%20Platforms
-pacman.auto.fix.mail.subject.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : PacBot autofix action - S3 bucket policy with anonymous read/write access restored back
-pacman.auto.warning.mail.subject.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : PacBot autofix - S3 bucket detected with anonymous access
-pacman.autofix.rule.violation.message.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : a S3 bucket  (<b>${RESOURCE_ID}</b>) from account (<b>${ACCOUNT_ID}</b>) of region (<b>${REGION}</b>) created by you is open to internet for anonymous access
-pacman.autofix.rule.warning.message.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : The permissions for this S3 bucket will be automatically fixed by PacBot after {days} days if no exception is granted.
-pacman.autofix.rule.post.fix.message.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : PacBot has now automatically revoked the public permissions of s3 bucket (<b>${RESOURCE_ID}</b>) created by you as it was a violation of
-pacman.autofix.waittime.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : 2
-pacman.auto.fix.max.email.notifications.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : 1
 pacman.login.user.name : Pacman login user id
 pacman.login.password :  Pacman login password 
 email.banner : Enter s3 URL/pacman_emailheader.jpg
