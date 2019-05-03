@@ -160,6 +160,8 @@
 3.	[Non White listed IAM Role should not have EC2 RunInstance privilege](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-ec2-runinstance-privilege)
 
 4.	[Non white listed IAM Role Should not have Lambda privilege](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-lambda-privilege)
+
+
 # PacBot Policies from Release 1.3
 
 1.	[Service Account should not have listed privileges](https://github.com/tmobile/pacbot/wiki/Policies#service-account-should-not-have-listed-privileges)
@@ -171,7 +173,6 @@
 4.	[EC2 instances should not be publicly accessible on default MySQL port 3306](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mysql-port-3306)
 
 5.	[Cloudfront should not have unauthorized html content](https://github.com/tmobile/pacbot/wiki/Policies#cloudfront-should-not-have-unauthorized-html-content)
-
 
 ## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
@@ -610,8 +611,6 @@ List of privileges it’s checking right now are
 To remediate this issue:
 1) Remove lambda create permission from role or if you want exception you may please request exception for this rule through PacBot.
 
-   
-   
 ## Service Account should not have listed privileges
 ### Pre-requisite: Iamuser Inventory
 ### Description
@@ -662,8 +661,6 @@ This rule checks if the cloudfront has unauthorized html content, if so then it 
 ### Resolution
 To remediate this issue:
 1) 
-
-   
 ### Note
 This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
 
