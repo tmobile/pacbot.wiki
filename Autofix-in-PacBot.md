@@ -1,5 +1,5 @@
 # Autofix: 
-This feature is to auto re-mediate the AWS issues created by PacBot. This will send the reminder mails to user/owner before autofixing, based on the number of mails you mentioned in the property and the waiting period. When the waiting period is finished, then RE will backup the old configurations and then it will fix the resource. After the fix, it will send the autofix action mail to the owner.
+This feature is to auto remediate the AWS violations created by PacBot. This will send the reminder mails to user/owner before autofixing, based on the number of mails you mentioned in the property and the waiting period. When the waiting period is finished, then Rule Engine(RE) will backup the old configurations and then it will fix the resource. After the fix, it will send the autofix action mail to the owner.
 ### Autofix reminder mail with the subject "PacBot autofix - S3 bucket detected with anonymous access"
 <img src="images/ReminderMail.png">
 
@@ -24,7 +24,7 @@ After the query execution, search for these properties and update the values as 
 
 ```
 pacman.auto.fix.mail.cc.to = Enter the comma separated mail id to whom you want to send the autofix mails
-pacman.auto.fix.orphan.resource.owner =Enter the comma separated mail id. If the resource is not having the owner then the mail will send to this address
+pacman.auto.fix.orphan.resource.owner =Enter the mail id. If the resource is not having the owner then the mail will send to this address
 autofix.whitelist.accounts.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 = Enter the comma seaparted account number for which you want to do the autofix
 pacman.auto.fix.max.email.notifications = Enter the number of auto generated notification mail you want to send before autofix to the owner/user Ex:2
 ```
