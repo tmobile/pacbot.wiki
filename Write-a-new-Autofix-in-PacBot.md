@@ -4,7 +4,7 @@ You have to perform the autofix, for the rules which you have already written an
 Follow below steps to write a new autofix in PacBot.
 1. [Create Autofix class using JAVA editor ](https://github.com/tmobile/pacbot/wiki/Write-A-New-Autofix-In-PacBot#create-autofix-class)
 
-2. [Eanble Autofix for the Rule from PacBot Admin page](https://github.com/tmobile/pacbot/wiki/Autofix-in-PacBot#Steps-to-enable-the-autofix-for-above-rules-are-as-follows)
+2. [Enable Autofix for the Rule from PacBot Admin page](https://github.com/tmobile/pacbot/wiki/Autofix-in-PacBot#Steps-to-enable-the-autofix-for-above-rules-are-as-follows)
 
 
 
