@@ -226,7 +226,7 @@ New AWS account management page with features to add remove accounts is being de
 Till then you have to configure it manually
 ```
 
-# How to setup SSL
+# How to setup SSL?
 You can secure PacBot by enabling SSL. To enable this you have to follow the below steps
 Configure the below variables in local.py
 -   Set  **ALB_PROTOCOL**  to  **HTTPS**
