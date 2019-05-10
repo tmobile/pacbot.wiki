@@ -267,6 +267,37 @@ If you don't have any domain for PacBot and want to use AWS internal URL with ht
 5.  Run  **sudo python manager.py install**  if you are installing for first time or  **sudo python manager.py redeploy**  if you already installed PacBot
 6.  Refer Example 2
 
+## How to scale up PacBot infrastructure ?
+PacBot is capable to monitor thousands of accounts for compliance. As more and more accounts are onboarded to PacBot for monitoring, the infrastructure has to be scaled to support the increased data volume. Any performance issues that follow may entail to upgrade the underlying resources.
+
+
+### Upgrade RDS instance
+
+PacBot default instance type for RDS-MySQL is  **db.t2.medium**, but there is a provision to upgrade it if you need higher instance type. To upgrade RDS follow the below steps
+
+1.  Go to local.py file
+2.  Set  **RDS_INSTANCE_TYPE**  to a type you require.
+
+   ```
+   RDS_INSTANCE_TYPE = "db.t2.large"
+
+   ```
+
+3.  Run the command,  **sudo python3 manager.py upgrade**  to upgrade the server instance type
+
+### Upgrade Elasticsearch instance
+
+PacBot default instance type for Elasticsearch cluster is  **m4.large.elasticsearch**, but there is a provision to upgrade it if you need higher instance type. To upgrade Elasticsearch follow the below steps
+
+1.  Go to local.py file
+2.  Set  **ES_INSTANCE_TYPE**  to an instance type you require.
+
+```
+ES_INSTANCE_TYPE = "m4.xlarge.elasticsearch"
+
+```
+
+3.  Run the command,  **sudo python3 manager.py upgrade**  to upgrade the server instance typ
 ## Limitations:
    * Current version supports only AWS stack.
    * AWS Fargate is not available in all AWS regions.
