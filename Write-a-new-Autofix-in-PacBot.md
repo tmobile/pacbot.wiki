@@ -109,6 +109,7 @@ pacman.autofix.waittime.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAcce
 pacman.auto.fix.max.email.notifications.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : 4
 pacman.auto.fix.mail.template.columns.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : Resource Id,Account Id,Region,Attached Sg,Detached Sg
 pacman.auto.fix.common.email.notifications.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : commonTemplate
+```
 
 #### Properties required for "Application ELB should not be exposed to internet" are as follows
 ```
@@ -123,8 +124,6 @@ pacman.auto.fix.max.email.notifications.PacMan_ElbWithPublicAccess_version-1_App
 pacman.auto.fix.mail.template.columns.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : Resource Id,Account Id,Region,Attached Sg,Detached Sg
 pacman.auto.fix.common.email.notifications.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : commonTemplate
 ```
-
-
 #### Properties required for "Classic ELB should not be exposed to internet" are as follows
 ```
 autofix.whitelist.accounts.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPublicAccess_classicelb : Enter the comma separted account number for which you want to do the autofix
