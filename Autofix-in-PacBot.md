@@ -13,9 +13,9 @@ We have provided the autofix feature for below rules in release 1.3
 
 
 We have provided the autofix feature for below rules in release 1.4
-1. [Application ELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#Application-ELB-should-not-be-exposed-to-internet)
+1. [Application ELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#ELB-should-not-be-exposed-to-internet)
 
-2. [ClassicELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#ClassicELB-should-not-be-exposed-to-internet)
+2. [ClassicELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#ELB-should-not-be-exposed-to-internet)
 
 3. [Redshift attached Security Group should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#Redshift-attached-Security-Group-should-not-be-publicly-accessible)
 
