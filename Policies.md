@@ -174,6 +174,22 @@
 
 5.	[Cloudfront should not have unauthorized html content](https://github.com/tmobile/pacbot/wiki/Policies#cloudfront-should-not-have-unauthorized-html-content)
 
+
+# PacBot Policies from Release 1.4
+
+1.	[S3 bucket should not have hosting website or redirecting requests](https://github.com/tmobile/pacbot/wiki/Policies#S3-bucket-should-not-have-hosting-website-or-redirecting-requests)
+
+2.	[Unauthorized Cloudfront Content Distribution](https://github.com/tmobile/pacbot/wiki/Policies#Unauthorized-Cloudfront-Content-Distribution)
+
+3.	[EC2 instances should not be publicly accessible on default SQL Browser port 1434](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-default-SQL-Browser-port-1434)
+
+4.	[EC2 instances should not be publicly accessible on default POSTGRESQL port 5432](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-default-POSTGRESQL- port-5432)
+
+5.	[EC2 instances should not be publicly accessible on port 3389](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-port-3389)
+
+
+
+
 ## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
 ### Description
