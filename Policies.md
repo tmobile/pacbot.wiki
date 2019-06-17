@@ -183,7 +183,7 @@
 
 3.	[EC2 instances should not be publicly accessible on default SQL Browser port 1434](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-default-SQL-Browser-port-1434)
 
-4.	[EC2 instances should not be publicly accessible on default POSTGRESQL port 5432](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-default-POSTGRESQL- port-5432)
+4.	[EC2 instances should not be publicly accessible on default POSTGRESQL port 5432](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-default-POSTGRESQL-port-5432)
 
 5.	[EC2 instances should not be publicly accessible on port 3389](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-port-3389)
 
