@@ -76,6 +76,7 @@ pacman.login.user.name : Pacman login user id
 pacman.login.password :  Pacman login password 
 email.banner : Enter s3 URL/pacman_emailheader.jpg
 pacbot.autofix.resourceowner.fallbak.email : If heimdall URL is not there then it will send mail to this address.Please enter the single email id or DL
+pacman.autofix.policy.url.path : https://pacbot.t-mobile.com/pl/(compliance/compliance-dashboard//details:policy-knowledgebase-details/${RULE_ID})?ag=aws-all&domain=Infra%20%26%20Platforms
 ##NOTE : 
 Many of the above are part of your installation, so only few you need to update in the DB for the above mentioned tables
 
@@ -87,7 +88,6 @@ Many of the above are part of your installation, so only few you need to update 
 
 ```
 autofix.whitelist.accounts.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : Enter the comma seaparted account number for which you want to do the autofix
-pacman.autofix.policy.url.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : pacman.es.host/pl/compliance/policy-knowledgebase-details/PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3?ag=aws-all&domain=Infra%20%26%20Platforms
 pacman.auto.fix.mail.subject.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : PacBot autofix action - S3 bucket policy with anonymous read/write access restored back
 pacman.auto.warning.mail.subject.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : PacBot autofix - S3 bucket detected with anonymous access
 pacman.autofix.rule.violation.message.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 : a S3 bucket  (<b>${RESOURCE_ID}</b>) from account (<b>${ACCOUNT_ID}</b>) of region (<b>${REGION}</b>) created by you is open to internet for anonymous access
@@ -100,7 +100,6 @@ pacman.auto.fix.max.email.notifications.PacMan_S3GlobalAccess_version-1_S3Bucket
 #### Properties required for "EC2 instances should not have any publicly accessible ports" are as follows
 ```
 autofix.whitelist.accounts.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : Enter the comma seaparted account number for which you want to do the autofix
-pacman.autofix.policy.url.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 :pacman.es.host/pl/compliance/policy-knowledgebase-details/PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2?ag=aws-all&domain=Infra%20%26%20Platforms
 pacman.auto.fix.mail.subject.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : PacBot autofix action - Ec2 with public access restored back
 pacman.auto.warning.mail.subject.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : PacBot autofix - Ec2 instance detected with public access
 pacman.autofix.rule.violation.message.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : an Ec2 instance  (<b>${RESOURCE_ID}</b>) from account (<b>${ACCOUNT_ID}</b>) of region (<b>${REGION}</b>) created by you is open to internet
@@ -110,6 +109,48 @@ pacman.autofix.waittime.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAcce
 pacman.auto.fix.max.email.notifications.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : 4
 pacman.auto.fix.mail.template.columns.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : Resource Id,Account Id,Region,Attached Sg,Detached Sg
 pacman.auto.fix.common.email.notifications.PacMan_EC2WithPublicIPAccess_version-1_Ec2WithPublicAccess_ec2 : commonTemplate
+
+#### Properties required for "Application ELB should not be exposed to internet" are as follows
+```
+autofix.whitelist.accounts.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : Enter the comma seaparted account number for which you want to do the autofix
+pacman.auto.fix.mail.subject.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : PacBot autofix action - Application ELB with public access restored back
+pacman.auto.warning.mail.subject.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : PacBot autofix - Application ELB detected with public access
+pacman.autofix.rule.violation.message.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : an Application ELB (<b>${RESOURCE_ID}</b>) from account (<b>${ACCOUNT_ID}</b>) of region (<b>${REGION}</b>) created by you is open to internet
+pacman.autofix.rule.warning.message.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : The access to this Application ELB will be automatically fixed by PacBot after {days} days if no exception is granted.
+pacman.autofix.rule.post.fix.message.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : PacBot has now automatically revoked the public access of this Application ELB created by you as it was a violation of
+pacman.autofix.waittime.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : 48
+pacman.auto.fix.max.email.notifications.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : 4
+pacman.auto.fix.mail.template.columns.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : Resource Id,Account Id,Region,Attached Sg,Detached Sg
+pacman.auto.fix.common.email.notifications.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : commonTemplate
+
+
+#### Properties required for "Classic ELB should not be exposed to internet" are as follows
+```
+autofix.whitelist.accounts.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPublicAccess_classicelb : Enter the comma separted account number for which you want to do the autofix
+pacman.auto.fix.mail.subject.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPublicAccess_classicelb : PacBot autofix action - Classic ELB with public access restored back
+pacman.auto.warning.mail.subject.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPublicAccess_classicelb : PacBot autofix - Classic ELB detected with public access
+pacman.autofix.rule.violation.message.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPublicAccess_classicelb : an Classic ELB (<b>${RESOURCE_ID}</b>) from account (<b>${ACCOUNT_ID}</b>) of region (<b>${REGION}</b>) created by you is open to internet
+pacman.autofix.rule.warning.message.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPublicAccess_classicelb : The access to this Classic ELB will be automatically fixed by PacBot after {days} days if no exception is granted.
+pacman.autofix.rule.post.fix.message.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPublicAccess_classicelb : PacBot has now automatically revoked the public access of this Classic ELB created by you as it was a violation of
+pacman.autofix.waittime.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPublicAccess_classicelb : 48
+pacman.auto.fix.max.email.notifications.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPublicAccess_classicelb : 4
+pacman.auto.fix.mail.template.columns.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPublicAccess_classicelb : Resource Id,Account Id,Region,Attached Sg,Detached Sg
+pacman.auto.fix.common.email.notifications.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPublicAccess_classicelb : commonTemplate
+
+#### Properties required for "Redshift attached Security Group should not be publicly accessible" are as follows
+```
+autofix.whitelist.accounts.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAccess_redshift : Enter the comma separted account number for which you want to do the autofix
+pacman.auto.fix.mail.subject.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAccess_redshift : PacBot autofix action - Redshift with public access restored back
+pacman.auto.warning.mail.subject.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAccess_redshift : PacBot autofix - Redshift detected with public access
+pacman.autofix.rule.violation.message.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAccess_redshift : Redshift <b>${RESOURCE_ID}</b>) from account (<b>${ACCOUNT_ID}</b>) of region (<b>${REGION}</b>) created by you is open to internet
+pacman.autofix.rule.warning.message.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAccess_redshift : The access to this Redshift will be automatically fixed by PacBot after {days} days if no exception is granted.
+pacman.autofix.rule.post.fix.message.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAccess_redshift : PacBot has now automatically revoked the public access of this Redshift created by you as it was a violation of
+pacman.autofix.waittime.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAccess_redshift : 48
+pacman.auto.fix.max.email.notifications.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAccess_redshift : 4
+pacman.auto.fix.mail.template.columns.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAccess_redshift : Resource Id,Account Id,Region,Attached Sg,Detached Sg
+pacman.auto.fix.common.email.notifications.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAccess_redshift : commonTemplate
+
+
 
 ```
 
