@@ -122,6 +122,7 @@ pacman.autofix.waittime.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithP
 pacman.auto.fix.max.email.notifications.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : 4
 pacman.auto.fix.mail.template.columns.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : Resource Id,Account Id,Region,Attached Sg,Detached Sg
 pacman.auto.fix.common.email.notifications.PacMan_ElbWithPublicAccess_version-1_ApplicationElbWithPublicAccess_appelb : commonTemplate
+```
 
 
 #### Properties required for "Classic ELB should not be exposed to internet" are as follows
@@ -136,6 +137,7 @@ pacman.autofix.waittime.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPubli
 pacman.auto.fix.max.email.notifications.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPublicAccess_classicelb : 4
 pacman.auto.fix.mail.template.columns.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPublicAccess_classicelb : Resource Id,Account Id,Region,Attached Sg,Detached Sg
 pacman.auto.fix.common.email.notifications.PacMan_ElbWithPublicAccess_version-1_ClassicElbWithPublicAccess_classicelb : commonTemplate
+```
 
 #### Properties required for "Redshift attached Security Group should not be publicly accessible" are as follows
 ```
@@ -149,9 +151,6 @@ pacman.autofix.waittime.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAcce
 pacman.auto.fix.max.email.notifications.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAccess_redshift : 4
 pacman.auto.fix.mail.template.columns.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAccess_redshift : Resource Id,Account Id,Region,Attached Sg,Detached Sg
 pacman.auto.fix.common.email.notifications.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAccess_redshift : commonTemplate
-
-
-
 ```
 
 
