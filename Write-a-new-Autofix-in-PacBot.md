@@ -76,7 +76,7 @@ pacman.login.user.name : Pacman login user id
 pacman.login.password :  Pacman login password 
 email.banner : Enter s3 URL/pacman_emailheader.jpg
 pacbot.autofix.resourceowner.fallbak.email : If heimdall URL is not there then it will send mail to this address.Please enter the single email id or DL
-pacman.autofix.policy.url.path : https://pacbot.t-mobile.com/pl/(compliance/compliance-dashboard//details:policy-knowledgebase-details/${RULE_ID})?ag=aws-all&domain=Infra%20%26%20Platforms
+pacman.autofix.policy.url.path : Enter the pacman host/pl/(compliance/compliance-dashboard//details:policy-knowledgebase-details/${RULE_ID})?ag=aws-all&domain=Infra%20%26%20Platforms
 ##NOTE : 
 Many of the above are part of your installation, so only few you need to update in the DB for the above mentioned tables
 
