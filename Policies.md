@@ -678,8 +678,52 @@ This rule checks if the cloudfront has unauthorized html content, if so then it 
 To remediate this issue:
 1) 
 ### Note
-This policy can applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
+This policy can be applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
 
+## S3 bucket should not have hosting website or redirecting requests 
+### Pre-requisite: S3 Inventory
+### Description
+This rule checks for s3 bucket containing web-site configuration.If its true then its an issue.
+
+### Resolution
+To remediate this issue:
+1) 
+
+## Unauthorized Cloudfront Content Distribution 
+### Pre-requisite: cloudfront Inventory
+### Description
+This policy checks for unauthorized CloudFront distribution.
+
+### Resolution
+To remediate this issue:
+1) 
+
+## EC2 instances should not be publicly accessible on default SQL Browser port 1434 
+### Pre-requisite: Ec2 Inventory
+### Description
+Global permission to access the well known services like TCP on port 1434 (SQL Browser) should not be allowed.
+
+### Resolution
+To remediate this issue:
+1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+
+## EC2 instances should not be publicly accessible on default POSTGRESQL port 5432 
+### Pre-requisite: Ec2 Inventory
+### Description
+Global permission to access the well known services like TCP on port 5432 (POSTGRESQL) should not be allowed.
+
+### Resolution
+To remediate this issue:
+1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+
+## EC2 instances should not be publicly accessible on port 3389 
+### Pre-requisite: Ec2 Inventory
+### Description
+RDP port 3389 should not be accessible from internet. Port 3389 should be open only to the internal 10.*.*.* network. Further reducing the permitted IP addresses or ranges allowed to communicate to destination hosts on RDP port 3389 is recommended. An exposed RDP port 3389 pose a great security risk.
+
+### Resolution
+To remediate this issue:
+1) Remove the rule from the security groups that allows inbound access from 0.0.0.0/0.
 
 
 ```
