@@ -6,10 +6,18 @@ This feature is to auto remediate the AWS violations created by PacBot. This wil
 ### Autofixed mail with the subject "PacBot autofix action - S3 bucket policy with anonymous read/write access restored back"
 <img src="images/AutofixMail.png">
 
-We have provided the autofix feature for below rules
+We have provided the autofix feature for below rules in release 1.3
 1. [EC2 instances should not have any publicly accessible ports](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-have-any-publicly-accessible-ports)
 
 2. [Non whitelisted S3 buckets should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible)
+
+
+We have provided the autofix feature for below rules in release 1.4
+1. [Application ELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#Application-ELB-should-not-be-exposed-to-internet)
+
+2. [ClassicELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#ClassicELB-should-not-be-exposed-to-internet)
+
+3. [Redshift attached Security Group should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#Redshift-attached-Security-Group-should-not-be-publicly-accessible)
 
 ## Steps to use the above autofix are as follows
 ### Step1 : 
