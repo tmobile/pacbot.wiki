@@ -47,7 +47,7 @@ heimdall-port: Enter the Heimdall ES port
 pacman.host: Enter the pacman host
 pacman.auto.fix.mail.cc.to: Enter the comma separated email Id's
 pacman.auto.fix.orphan.resource.owner : Enter the single mail id,if there is no owner then it will pick it from here
-pacman.auto.fix.role.name : role/pacman
+pacman.auto.fix.role.name : role/pacbot
 pacman.integrations.slack.webhook.url : Enter the slack URL(optional)
 pacman.target.type.alias : Enter the alias name Ex:-volume=ec2
 autofix.cufoff.date : 3/28/2018
