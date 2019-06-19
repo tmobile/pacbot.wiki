@@ -20,7 +20,7 @@ This feature is to auto remediate the AWS violations created by PacBot. This wil
 3. [Redshift attached Security Group should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#Redshift-attached-Security-Group-should-not-be-publicly-accessible)
 
 ### How to write new autofix in pacbot
-[Click here to write new autofix in pacbot](https://github.com/tmobile/pacbot/wiki/Write-a-new-Autofix-in-PacBot)
+[Click here to know how to write new autofix in pacbot?](https://github.com/tmobile/pacbot/wiki/Write-a-new-Autofix-in-PacBot)
 
 ## Steps to use the above autofix are as follows
 ### Step1 : 
