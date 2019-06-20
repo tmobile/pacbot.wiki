@@ -1,6 +1,6 @@
 # Notification Service
 
-Notification will allow users to send Issue- Asset details in a email.
+Notification will allow users to send Issue- Asset details in a email.Also while sending the autofix mails.
 It supports both open and non open relay servers.
 
 [Open relay server configurations](https://github.com/tmobile/pacbot/wiki/Notification-Service#open-relay-server)
