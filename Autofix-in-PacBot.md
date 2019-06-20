@@ -11,6 +11,9 @@ This feature is to auto remediate the AWS violations created by PacBot. This wil
 
 2. [Non whitelisted S3 buckets should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible)
 
+### How to get the autofix mails in pacbot
+[Click here to know how to get the autofix mails in pacbot?](https://github.com/tmobile/pacbot/wiki/Notification-Service)
+
 
 ### We have provided the autofix feature for below rules in release 1.4
 1. [Application ELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#ELB-should-not-be-exposed-to-internet)
