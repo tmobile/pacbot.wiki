@@ -6,7 +6,7 @@ This feature is to auto remediate the AWS violations created by PacBot. This wil
 ### Autofixed mail with the subject "PacBot autofix action - S3 bucket policy with anonymous read/write access restored back"
 <img src="images/AutofixMail.png">
 
-## NOTE:
+#### NOTE:
 [Click here to know how to get the autofix mails in pacbot?](https://github.com/tmobile/pacbot/wiki/Notification-Service)
 
 ### We have provided the autofix feature for below rules in release 1.3
@@ -22,7 +22,7 @@ This feature is to auto remediate the AWS violations created by PacBot. This wil
 
 3. [Redshift attached Security Group should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#Redshift-attached-Security-Group-should-not-be-publicly-accessible)
 
-## NOTE:
+#### NOTE:
 [Click here to know how to write new autofix in pacbot?](https://github.com/tmobile/pacbot/wiki/Write-a-new-Autofix-in-PacBot)
 
 ## Steps to use the above autofix are as follows
