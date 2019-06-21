@@ -188,7 +188,7 @@
 
 6.	[MFA should be enabled for Root User](https://github.com/tmobile/pacbot/wiki/Policies#MFA-should-be-enabled-for-Root-User)
 
-7.	[Cloudtrail should be enabled in multi region](https://github.com/tmobile/pacbot/wiki/Policies#Cloudtrail should be enabled in multi region)
+7.	[Cloudtrail should be enabled in multi region](https://github.com/tmobile/pacbot/wiki/Policies#Cloudtrail-should-be-enabled-in-multi-region)
 
 8.	[ACM certificate should not expire in mentioned days from current date](https://github.com/tmobile/pacbot/wiki/Policies#ACM-certificate-should-not-expire-in-mentioned-days-from-current-date)
 
