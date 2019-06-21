@@ -190,7 +190,7 @@
 
 7.	[Centralized_Cloudtrail](https://github.com/tmobile/pacbot/wiki/Policies#Centralized-Cloudtrail)
 
-8.	[Check ACM certificate expiry date in 90 days from current date]https://github.com/tmobile/pacbot/wiki/Policies#Check-ACM-certificate-expiry-date-in-90-days-from-current-date)
+8.	[Check ACM certificate expiry date in 90 days from current date](https://github.com/tmobile/pacbot/wiki/Policies#Check-ACM-certificate-expiry-date-in-90-days-from-current-date)
 
 9.	[IAMCertificate_Expiry_For_X_Days](https://github.com/tmobile/pacbot/wiki/Policies#IAMCertificate-Expiry-For-X-Days)
 
