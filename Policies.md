@@ -775,7 +775,7 @@ To remediate this issue:
 ## Access log should be enabled to ELB and attached to mentioned bucket 
 ### Pre-requisite: Appelb/Classicelb Inventory
 ### Description
-Access log should be enabled to App ELB and attached to mentioned bucket
+Access log should be enabled to App ELB/Classic ELB and attached to mentioned bucket
 
 ### Resolution
 To remediate this issue:
