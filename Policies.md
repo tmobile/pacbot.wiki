@@ -184,8 +184,21 @@
 3.	[EC2 instances should not be publicly accessible on default SQL Browser port 1434](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-default-SQL-Browser-port-1434)
 
 4.	[EC2 instances should not be publicly accessible on default POSTGRESQL port 5432](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-default-POSTGRESQL-port-5432)
-
 5.	[EC2 instances should not be publicly accessible on port 3389](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-port-3389)
+
+6.	[Check_MFA_RootUser](https://github.com/tmobile/pacbot/wiki/Policies#Check-MFA-RootUser)
+
+7.	[Centralized_Cloudtrail](https://github.com/tmobile/pacbot/wiki/Policies#Centralized-Cloudtrail)
+
+8.	[Check ACM certificate expiry date in 90 days from current date]https://github.com/tmobile/pacbot/wiki/Policies#Check-ACM-certificate-expiry-date-in-90-days-from-current-date)
+
+9.	[IAMCertificate_Expiry_For_X_Days](https://github.com/tmobile/pacbot/wiki/Policies#IAMCertificate-Expiry-For-X-Days)
+
+10.	[Check access log enabled in S3 for App LB with tag  name(logging)](https://github.com/tmobile/pacbot/wiki/Policies#Check-access-log-enabled-in-S3-for-App-LB-with-tag-logging)
+
+11.	[Check access log enabled in S3 for Classic LB with tag  name(logging)](https://github.com/tmobile/pacbot/wiki/Policies#Check-access-log-enabled-in-S3-for-Classic-LB-with-tag-logging)
+
+12.	[CloudFront_AccessLogs](https://github.com/tmobile/pacbot/wiki/Policies#CloudFront-AccessLogs)
 
 
 
