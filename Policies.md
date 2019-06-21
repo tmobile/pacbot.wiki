@@ -736,6 +736,60 @@ RDP port 3389 should not be accessible from internet. Port 3389 should be open o
 To remediate this issue:
 1) Remove the rule from the security groups that allows inbound access from 0.0.0.0/0.
 
+## MFA should be enabled for Root User 
+### Pre-requisite: Account Inventory
+### Description
+MFA should be enabled for Root User, if not its an issue
+
+### Resolution
+To remediate this issue:
+1) Enable the MFA for root user
+
+## Cloudtrail should be enabled in multi region 
+### Pre-requisite: Account Inventory
+### Description
+Cloudtrail should be enabled in multi region, if not its an issue
+
+### Resolution
+To remediate this issue:
+1) Enable the cloudtrail in multi region
+
+## ACM certificate should not expire in mentioned days from current date 
+### Pre-requisite: Acmcertificate Inventory
+### Description
+ACM certificate should not expire in mentioned days from current date
+
+### Resolution
+To remediate this issue:
+1) Rotate the keys before the expiry
+
+## IAM certificate should not expire in mentioned days from current date 
+### Pre-requisite: Iamcertificate Inventory
+### Description
+IAM certificate should not expire in mentioned days from current date
+
+### Resolution
+To remediate this issue:
+1) Rotate the keys before the expiry
+
+## Access log should be enabled to ELB and attached to mentioned bucket 
+### Pre-requisite: Appelb/Classicelb Inventory
+### Description
+Access log should be enabled to App ELB and attached to mentioned bucket
+
+### Resolution
+To remediate this issue:
+1) Access log should be enabled to ELB and attached to mentioned bucket
+
+## Access log should be enabled to cloudfront and attached to mentioned bucket 
+### Pre-requisite: Cloudfront Inventory
+### Description
+Access log should be enabled to cloudfront and attached to mentioned bucket
+
+### Resolution
+To remediate this issue:
+1) Access log should be enabled to cloudfront and attached to mentioned bucket
+
 
 ```
      We are working to make all of the policies available in the open source version. 
