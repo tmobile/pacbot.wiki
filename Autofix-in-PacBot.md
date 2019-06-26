@@ -1,15 +1,15 @@
-# Autofix: 
-This feature is to auto remediate the AWS violations created by PacBot. This will send the reminder mails to user/owner before autofixing, based on the number of mails you mentioned in the property and the waiting period. When the waiting period is finished, then Rule Engine(RE) will backup the old configurations and then it will fix the resource. After the fix, it will send the autofix action mail to the owner.
-### Autofix reminder mail with the subject "PacBot autofix - S3 bucket detected with anonymous access"
+# Autofixes (Automatic remediations)
+This feature automatically fixes AWS violations detected by PacBot. This will send warning mails to user/owner before applying fixes, based on the number of warning mails and the waiting period specified in the properties for the Autofix. When the waiting period is over, then Rule Engine (RE) will backup the old configurations and then fix the resource. After the fix, it will send an Autofix action mail to the owner.
+### Autofix reminder mail with the subject "PacBot Autofix - S3 bucket detected with anonymous access"
 <img src="images/ReminderMail.png">
 
-### Autofixed mail with the subject "PacBot autofix action - S3 bucket policy with anonymous read/write access restored back"
+### Autofixed mail with the subject "PacBot Autofix action - S3 bucket policy with anonymous read/write access restored back"
 <img src="images/AutofixMail.png">
 
 #### NOTE:
-[Click here to know how to get the autofix mails in pacbot?](https://github.com/tmobile/pacbot/wiki/Notification-Service)
+[Click here to learn how to get the autofix mails in pacbot?](https://github.com/tmobile/pacbot/wiki/Notification-Service)
 
-### We have provided the autofix feature for below rules in release 1.3
+### We have provided the Autofix feature for below rules in release 1.3
 1. [EC2 instances should not have any publicly accessible ports](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-have-any-publicly-accessible-ports)
 
 2. [Non whitelisted S3 buckets should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible)
