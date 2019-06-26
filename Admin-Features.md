@@ -11,6 +11,8 @@
 
 [Rule Troubleshooting](https://github.com/tmobile/pacbot/wiki/Admin-Features#rule-troubleshooting)
 
+[Configuration Management](https://github.com/tmobile/pacbot/wiki/Admin-Features#configuration-management)
+
 ## Create Asset Group
 To Create new asset group follow below steps.
 ### Step 1:
