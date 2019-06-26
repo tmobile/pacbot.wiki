@@ -193,17 +193,17 @@ PacBot uses JSON data for managing the configuration of various system component
 The Configuration Management UI is visible to PacBot administrators:  Navigate to Admin → Configuration Management.  The UI provides a simple mechanism for maintaining the configuration parameters, so that administrators don't have to modify JSON data in SQL tables directly.  The management UI reflects the logical hierarchy of the corresponding configuration data as follows:
 
 * Batch (Processing)
-* * Data Shipper
-* * Inventory
+** Data Shipper
+** Inventory
 * Rule
-* * Rule Engine
+** Rule Engine
 * API
-* * Statistics Service
-* * Compliance Service
-* * Notification Service
-* * Authentication Service
-* * Asset Service
-* * Administration Service
+** Statistics Service
+** Compliance Service
+** Notification Service
+** Authentication Service
+** Asset Service
+** Administration Service
 
 Each logic group of related parameters is edited together. For example, if you select Application → Api → Asset Service and then click Edit, the Asset Service configuration parameters appear in editable text boxes, such as the Spring Datasource URL, Spring Datasource Name, etc.   
 
