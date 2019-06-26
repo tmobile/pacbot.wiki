@@ -189,7 +189,7 @@ Go to compliance tab in the PacBot-->search the rule which you have configured--
 PacBot uses JSON data for managing the configuration of various system components, such as API modules, batch processing, and policies & rules.  This data is maintained in a database, using a simple hierarchical structure. 
 
 ### Configuration Management UI
-
+<img src="images/configmgmt.png">
 The Configuration Management UI is visible to PacBot administrators:  Navigate to Admin → Configuration Management.  The UI provides a simple mechanism for maintaining the configuration parameters, so that administrators don't have to modify JSON data in SQL tables directly.  The management UI reflects the logical hierarchy of the corresponding configuration data as follows:
 
 * Batch (Processing)
