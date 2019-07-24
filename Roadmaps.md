@@ -1,7 +1,8 @@
 DISCLAIMER: Features listed were releases at T-Mobile. A few of the features were also open-sourced. 
 
 In Q2 we have had 2 releases into open source world. There are many features we have also delivered internally. These are the features we are also working on to open-source next!
-![Q2](https://github.com/tmobile/pacbot/blob/master/wiki/images/Q2%20delivered.PNG])
+
+![Q2](https://github.com/tmobile/pacbot/blob/master/wiki/images/Q2%20delivered.PNG)
 
 We have committed to improving the user experience and complete Azure integration in Q3. There are many other features we are currently working on: 
 ![Q3](https://github.com/tmobile/pacbot/blob/master/wiki/images/Q3.PNG)
