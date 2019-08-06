@@ -536,9 +536,8 @@ To remediate this issue:
 1) Make necessary changes to the access control policy and security groups to make the ES endpoint private 
 2) Allow only a specific list of IP addresses
 3) Once the Elastic Search endpoint is not publicly accessible PacBot will auotmatically close the issue
-4) In case you want this to be public then send a request for exeception to cloudsecops@t-mobile.com
-5) You can also request exception from the policy violation details page
-6) Secops will review and  involve DSO if required and grant exception and PacBot will automatically ignore this resource till the expiry of exception.
+4) You can also request exception from the policy violation details page
+5) Secops will review and  involve DSO if required and grant exception and PacBot will automatically ignore this resource till the expiry of exception.
 
 ##  ELB should not be exposed to internet
 ### Pre-requisite: Appelb/classicelb Inventory
