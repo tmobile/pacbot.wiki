@@ -796,33 +796,6 @@ Access log should be enabled to cloudfront and attached to mentioned bucket
 To remediate this issue:
 1) Access log should be enabled to cloudfront and attached to mentioned bucket
 
-## RDS database endpoints should not be publicly accessible 
-### Pre-requisite: Rds Inventory
-### Description
-A publicly accessible database end-point would be vulnerable to bruteforce login attempts and subsequent data loss. Unauthorised access should be restircted to minimize security risks.
-
-### Resolution
-To remediate this issue:
-1) To restrict access to any publicly accessible RDS database instance you must disable the database Publicly Accessible flag and update the VPC security group associated with the instance.
-
-## Elastic Search endpoint should not be open to internet
-### Pre-requisite: Elasticsearch Inventory
-### Description
-AWS Elastic Search should not be publicly accessible from internet to protect data from unauthorized user access, data loss and possible leakage of sensitive data. As a general if you need to put anything internet facing it has to go through security review and approval from DSO.
-
-### Resolution
-To remediate this issue:
-1) Make necessary changes to the access control policy and security groups to make the ES endpoint private, Allow only a specific list of IP addresses, Once the Elastic Search endpoint is not publicly accessible PacBot will auotmatically close the issue, You can also request exception from the policy violation details page, Secops will review and involve DSO if required and grant exception and PacBot will automatically ignore this resource till the expiry of exception.
-
-## Security groups should not be in unused state
-### Pre-requisite: Elasticsearch Inventory
-### Description
-Cleaning up un-used security groups is best practice to keep the security groups upto date and relevant.
-
-### Resolution
-To remediate this issue:
-1) Delete the unused security groups
-
 
 ```
      We are working to make all of the policies available in the open source version. 
