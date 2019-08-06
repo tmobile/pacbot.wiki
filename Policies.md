@@ -198,7 +198,13 @@
 
 11.	[Access log should be enabled to cloudfront and attached to mentioned bucket](https://github.com/tmobile/pacbot/wiki/Policies#Access-log-should-be-enabled-to-cloudfront-and-attached-to-mentioned-bucket)
 
+# PacBot Policies from Release 1.5
 
+1.	[RDS database endpoints should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#RDS-database-endpoints-should-not-be-publicly-accessible)
+
+2.	[Elastic Search endpoint should not be open to internet](https://github.com/tmobile/pacbot/wiki/Policies#Elastic-Search-endpoint-should-not-be-open-to-internet)
+
+3.	[Security groups should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#Security-groups-should-not-be-in-unused-state)
 
 
 ## Non white-listed S3 buckets should not be publicly accessible
