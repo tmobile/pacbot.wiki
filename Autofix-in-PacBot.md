@@ -25,7 +25,7 @@ This feature automatically fixes AWS violations detected by PacBot. This will se
 ### We have provided the autofix feature for below rules in release 1.5
 1. [RDS database endpoints should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#RDS-database-endpoints-should-not-be-publicly-accessible)
 
-2. [Elasticsearch should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#ELB-should-not-be-exposed-to-internet)
+2. [Elastic Search endpoint should not be open to internet](https://github.com/tmobile/pacbot/wiki/Policies#Elastic-Search-endpoint-should-not-be-open-to-internet)
 
 3. [Security groups should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#Redshift-attached-Security-Group-should-not-be-publicly-accessible)
 
