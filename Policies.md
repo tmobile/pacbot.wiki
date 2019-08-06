@@ -200,11 +200,11 @@
 
 # PacBot Policies from Release 1.5
 
-1.	[RDS database endpoints should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#RDS-database-endpoints-should-not-be-publicly-accessible)
+1.	[Private s3 buckets should be enabled with access logs](https://github.com/tmobile/pacbot/wiki/Policies#Private-s3-buckets-should-be-enabled-with-access-logs)
 
-2.	[Elastic Search endpoint should not be open to internet](https://github.com/tmobile/pacbot/wiki/Policies#Elastic-Search-endpoint-should-not-be-open-to-internet)
+2.	[All Cloud watch events from all accounts should be sent to Dedicated Account default event bus](https://github.com/tmobile/pacbot/wiki/Policies#All-Cloud-watch-events-from-all-accounts-should-be-sent-to-Dedicated-Account-default-event-bus)
 
-3.	[Security groups should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#Security-groups-should-not-be-in-unused-state)
+3.	[Low Utilization Amazon EC2 Instances Rule](https://github.com/tmobile/pacbot/wiki/Policies#Low-Utilization-Amazon-EC2-Instances-Rule)
 
 
 ## Non white-listed S3 buckets should not be publicly accessible
@@ -794,6 +794,34 @@ Access log should be enabled to cloudfront and attached to mentioned bucket
 ### Resolution
 To remediate this issue:
 1) Access log should be enabled to cloudfront and attached to mentioned bucket
+
+## Private s3 buckets should be enabled with access logs 
+### Pre-requisite: S3 Inventory
+### Description
+Protected S3 buckets should be server access logs enabled
+
+### Resolution
+To remediate this issue:
+1) Protected S3 buckets should be server access logs enabled
+
+## All Cloud watch events from all accounts should be sent to Dedicated Account default event bus 
+### Pre-requisite: Account Inventory
+### Description
+Events from all AWS account should be routed to a central event bus so that the events and be processed and analyzed centrally.
+
+### Resolution
+To remediate this issue:
+1) Events from all AWS account should be routed to a central event.
+
+## Low Utilization Amazon EC2 Instances Rule 
+### Pre-requisite: Account Inventory
+### Description
+Checks the Amazon Elastic Compute Cloud (Amazon EC2) instances that were running at any time during the last 14 days and alerts you if the daily CPU utilization was 10% or less and network I/O was 5 MB or less on 4 or more days. Running instances generate hourly usage charges. Although some scenarios can result in low utilization by design, you can often lower your costs by managing the number and size of your instances. 
+An instance had 10% or less daily average CPU utilization and 5 MB or less network I/O on at least 4 of the previous 14 days
+
+### Resolution
+To remediate this issue:
+1) Consider stopping or terminating instances that have low utilization, or scale the number of instances by using Auto Scaling.
 
 
 ```
