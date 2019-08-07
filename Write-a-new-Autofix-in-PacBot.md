@@ -191,7 +191,7 @@ pacman.autofix.rule.post.fix.message.PacMan_Unused-Security-group_version-1_Unus
 pacman.auto.fix.mail.template.columns.PacMan_Unused-Security-group_version-1_UnusedSecurityGroup_sg : Resource Id,Account Id,Region,Group Name
 pacman.auto.fix.common.email.notifications.PacMan_Unused-Security-group_version-1_UnusedSecurityGroup_sg : commonTemplate
 
-NOTE : Here fix type is silent, so it will not send the notification before fixing, but it will send notification after fixing in bulk
+NOTE : Here fix type is silent, so it will not send the notification before fixing, but it will send the consolidated notification after fixing in bulk
 ```
 
 
