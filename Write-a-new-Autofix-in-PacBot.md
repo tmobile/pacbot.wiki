@@ -152,4 +152,47 @@ pacman.auto.fix.mail.template.columns.PacMan_RedShiftPublicAccess_version-1_RedS
 pacman.auto.fix.common.email.notifications.PacMan_RedShiftPublicAccess_version-1_RedShiftPublicAccess_redshift : commonTemplate
 ```
 
+#### Properties required for "RDS database endpoints should not be publicly accessible" are as follows
+```
+autofix.whitelist.accounts.PacMan_rdsdb_version-1_RdsDbPublicAccess_rdsdb : Enter the comma separted account number for which you want to do the autofix
+pacman.auto.fix.mail.subject.PacMan_rdsdb_version-1_RdsDbPublicAccess_rdsdb : PacBot autofix action - Rds Db with public access restored back
+pacman.auto.warning.mail.subject.PacMan_rdsdb_version-1_RdsDbPublicAccess_rdsdb : PacBot autofix - Rds Db detected with public access
+pacman.autofix.rule.violation.message.PacMan_rdsdb_version-1_RdsDbPublicAccess_rdsdb : Rds Db <b>${RESOURCE_ID}</b>) from account (<b>${ACCOUNT_ID}</b>) of region (<b>${REGION}</b>) created by you is open to internet
+pacman.autofix.rule.warning.message.PacMan_rdsdb_version-1_RdsDbPublicAccess_rdsdb : The access to this Rds db will be automatically fixed by PacBot after {days} days if no exception is granted.
+pacman.autofix.rule.post.fix.message.PacMan_rdsdb_version-1_RdsDbPublicAccess_rdsdb : PacBot has now automatically revoked the public access of this Rds Db created by you as it was a violation of
+pacman.autofix.waittime.PacMan_rdsdb_version-1_RdsDbPublicAccess_rdsdb : 48
+pacman.auto.fix.max.email.notifications.PacMan_rdsdb_version-1_RdsDbPublicAccess_rdsdb : 4
+pacman.auto.fix.mail.template.columns.PacMan_rdsdb_version-1_RdsDbPublicAccess_rdsdb : Resource Id,Account Id,Region,Attached Sg,Detached Sg
+pacman.auto.fix.common.email.notifications.PacMan_rdsdb_version-1_RdsDbPublicAccess_rdsdb : commonTemplate
+```
+
+#### Properties required for "Elastic Search endpoint should not be open to internet" are as follows
+```
+autofix.whitelist.accounts.PacMan_ElasticSearchPublicAccess_version-1_ElasticSearchPublicAccessRule_elasticsearch : Enter the comma separted account number for which you want to do the autofix
+pacman.auto.fix.mail.subject.PacMan_ElasticSearchPublicAccess_version-1_ElasticSearchPublicAccessRule_elasticsearch : PacBot autofix action - Elasticsearch with public access restored back
+pacman.auto.warning.mail.subject.PacMan_ElasticSearchPublicAccess_version-1_ElasticSearchPublicAccessRule_elasticsearch : PacBot autofix - Elasticsearch detected with public access
+pacman.autofix.rule.violation.message.PacMan_ElasticSearchPublicAccess_version-1_ElasticSearchPublicAccessRule_elasticsearch : Elasticsearch <b>${RESOURCE_ID}</b>) from account (<b>${ACCOUNT_ID}</b>) of region (<b>${REGION}</b>) created by you is open to internet
+pacman.autofix.rule.warning.message.PacMan_ElasticSearchPublicAccess_version-1_ElasticSearchPublicAccessRule_elasticsearch : The access to this Elasticsearch will be automatically fixed by PacBot after {days} days if no exception is granted.
+pacman.autofix.rule.post.fix.message.PacMan_ElasticSearchPublicAccess_version-1_ElasticSearchPublicAccessRule_elasticsearch : PacBot has now automatically revoked the public access of this Elasticsearch created by you as it was a violation of
+pacman.autofix.waittime.PacMan_ElasticSearchPublicAccess_version-1_ElasticSearchPublicAccessRule_elasticsearch : 48
+pacman.auto.fix.max.email.notifications.PacMan_ElasticSearchPublicAccess_version-1_ElasticSearchPublicAccessRule_elasticsearch : 4
+pacman.auto.fix.mail.template.columns.PacMan_ElasticSearchPublicAccess_version-1_ElasticSearchPublicAccessRule_elasticsearch : Resource Id,Account Id,Region,Attached Sg,Detached Sg
+pacman.auto.fix.common.email.notifications.PacMan_rdsdb_version-1_RdsDbPublicAccess_rdsdb : commonTemplate
+```
+
+#### Properties required for "Security groups should not be in unused state" are as follows
+```
+autofix.whitelist.accounts.PacMan_Unused-Security-group_version-1_UnusedSecurityGroup_sg: Enter the comma separted account number for which you want to do the autofix
+pacman.autofix.contact.PacMan_Unused-Security-group_version-1_UnusedSecurityGroup_sg : Enter the mail id you want to send
+pacman.autofix.fix.type.PacMan_Unused-Security-group_version-1_UnusedSecurityGroup_sg : silent
+pacman.auto.fix.mail.subject.PacMan_Unused-Security-group_version-1_UnusedSecurityGroup_sg : PacBot - Unused AWS Security Group Auto Deleted Report which are created by PacBot 
+pacman.autofix.fix.notify.PacMan_Unused-Security-group_version-1_UnusedSecurityGroup_sg : To whom you want to notify
+pacman.autofix.rule.post.fix.message.PacMan_Unused-Security-group_version-1_UnusedSecurityGroup_sg : PacBot has now automatically deleted the following list of unused security group resources which are created by PacBot
+pacman.auto.fix.mail.template.columns.PacMan_Unused-Security-group_version-1_UnusedSecurityGroup_sg : Resource Id,Account Id,Region,Group Name
+pacman.auto.fix.common.email.notifications.PacMan_Unused-Security-group_version-1_UnusedSecurityGroup_sg : commonTemplate
+
+NOTE : Here fix type is silent, so it will not send the notification before fixing, but it will send notification after fixing in bulk
+```
+
+
 
