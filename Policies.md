@@ -1,59 +1,59 @@
 # PacBot Policies
 
-1.	[Security groups should not have inbound rule allowing 0.0.0.0/0 for non DMZ resources](https://github.com/tmobile/pacbot/wiki/Policies#security-groups-should-not-have-inbound-rule-allowing-00000-for-non-dmz-resources)
-2.	[RDS snapshots should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#rds-snapshots-should-not-be-publicly-accessible)
+1.	[Security groups should not have an inbound rule allowing 0.0.0.0/0 for non DMZ resources.](https://github.com/tmobile/pacbot/wiki/Policies#security-groups-should-not-have-inbound-rule-allowing-00000-for-non-dmz-resources)
+2.	[RDS snapshots should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#rds-snapshots-should-not-be-publicly-accessible)
 
-3.	[EC2 instances should not have any publicly accessible ports](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-have-any-publicly-accessible-ports)
+3.	[EC2 instances should not have any publicly accessible ports.](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-have-any-publicly-accessible-ports)
 
-4.	[EC2 instance should not have guard duty findings](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instance-should-not-have-guard-duty-findings)
-5.	[Security group with RDP port 3389 should not be open to internet](https://github.com/tmobile/pacbot/wiki/Policies#security-group-with-rdp-port-3389-should-not-be-open-to-internet)
-6.	[Amazon EBS volumes should not be underutilized](https://github.com/tmobile/pacbot/wiki/Policies#amazon-ebs-volumes-should-not-be-underutilized) 
-7.	[EBS snapshots should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#ebs-snapshots-should-not-be-publicly-accessible)
-8.	[RDS snapshot should not be publicly accessible]( https://github.com/tmobile/pacbot/wiki/Policies#rds-snapshot-should-not-be-publicly-accessible)
-9.	[Amazon Redshift clusters should not be underutilized](https://github.com/tmobile/pacbot/wiki/Policies#amazon-redshift-clusters-should-not-be-underutilized)
-10.	[Elastic IP should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#elastic-ip-should-not-be-in-unused-state)
-11.	[Amazon RDS DB instances should not be idle](https://github.com/tmobile/pacbot/wiki/Policies#amazon-rds-db-instances-should-not-be-idle)
-12.	[Application ELB should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#application-elb-should-not-be-in-unused-state)
-13.	[RDS database endpoints should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#rds-database-endpoints-should-not-be-publicly-accessible)
-14.	[All AWS accounts should follow the IAM password policy](https://github.com/tmobile/pacbot/wiki/Policies#all-aws-accounts-should-follow-the-iam-password-policy)
-15.	[AWS Guard Duty service should be enabled on all regions of all AWS accounts](https://github.com/tmobile/pacbot/wiki/Policies#aws-guard-duty-service-should-be-enabled-on-all-regions-of-all-aws-accounts)
-16.	[Security groups should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#security-groups-should-not-be-in-unused-state)
-17.	[EBS volumes should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-state)
-18.	[Load balancer should not be idle](https://github.com/tmobile/pacbot/wiki/Policies#load-balancer-should-not-be-idle)
-19.	[Classic ELB should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#classic-elb-should-not-be-in-unused-state)
-20.	[EC2 instances should not be in stopped state for more than 60 days](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-in-stopped-state-for-more-than-60-days)
-21.	[VPC flow logs should be enabled for all VPCs](https://github.com/tmobile/pacbot/wiki/Policies#vpc-flow-logs-should-be-enabled-for-all-vpcs)
-22.	[Deprecated EC2 instances types should not be used to launch instances](https://github.com/tmobile/pacbot/wiki/Policies#deprecated-ec2-instances-types-should-not-be-used-to-launch-instances)
-23.	[Amazon EC2 instances should not have low utilization](https://github.com/tmobile/pacbot/wiki/Policies#amazon-ec2-instances-should-not-have-low-utilization)
-24.	[CORP ADFS integrated AWS accounts should not have IAM account for individuals](https://github.com/tmobile/pacbot/wiki/Policies#corp-adfs-integrated-aws-accounts-should-not-have-iam-account-for-individuals)
-25.	[Non Admin IAM roles should not have full IAM access](https://github.com/tmobile/pacbot/wiki/Policies#non-admin-iam-roles-should-not-have-full-iam-access)
-26.	[Lambda function invocations count should not exceed the threshold](https://github.com/tmobile/pacbot/wiki/Policies#lambda-function-invocations-count-should-not-exceed-the-threshold)
-27.	[All Mongo DB instances should be protected with access control mechanism](https://github.com/tmobile/pacbot/wiki/Policies#all-mongo-db-instances-should-be-protected-with-access-control-mechanism)
-28.	[IAM access key must be rotated every 90 days](https://github.com/tmobile/pacbot/wiki/Policies#iam-access-key-must-be-rotated-every-90-days)
-29.	[All publicly accessible API behind API gateway should be protected with at least one custom authorizer](https://github.com/tmobile/pacbot/wiki/Policies#all-publicly-accessible-api-behind-api-gateway-should-be-protected-at-least-one-custom-authorizer)
-30.	[IAM users should not be inactive for more than 90 days](https://github.com/tmobile/pacbot/wiki/Policies#iam-users-should-not-be-inactive-for-more-than-90-days)
-31.	[AWS service limits should be upgraded to match growing needs](https://github.com/tmobile/pacbot/wiki/Policies#aws-service-limits-should-be-upgraded-to-match-growing-needs)
+4.	[EC2 instances should not have guard duty findings.](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instance-should-not-have-guard-duty-findings)
+5.	[Security groups with RDP port 3389 should not be open to internet.](https://github.com/tmobile/pacbot/wiki/Policies#security-group-with-rdp-port-3389-should-not-be-open-to-internet)
+6.	[Amazon EBS volumes should not be underutilized.](https://github.com/tmobile/pacbot/wiki/Policies#amazon-ebs-volumes-should-not-be-underutilized) 
+7.	[EBS snapshots should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#ebs-snapshots-should-not-be-publicly-accessible)
+8.	[RDS snapshots should not be publicly accessible.]( https://github.com/tmobile/pacbot/wiki/Policies#rds-snapshot-should-not-be-publicly-accessible)
+9.	[Amazon Redshift clusters should not be underutilized.](https://github.com/tmobile/pacbot/wiki/Policies#amazon-redshift-clusters-should-not-be-underutilized)
+10.	[Elastic IPs should not be in unused state.](https://github.com/tmobile/pacbot/wiki/Policies#elastic-ip-should-not-be-in-unused-state)
+11.	[Amazon RDS DB instances should not be idle.](https://github.com/tmobile/pacbot/wiki/Policies#amazon-rds-db-instances-should-not-be-idle)
+12.	[Application ELB should not be in unused state.](https://github.com/tmobile/pacbot/wiki/Policies#application-elb-should-not-be-in-unused-state)
+13.	[RDS database endpoints should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#rds-database-endpoints-should-not-be-publicly-accessible)
+14.	[All AWS accounts should follow the IAM password policy.](https://github.com/tmobile/pacbot/wiki/Policies#all-aws-accounts-should-follow-the-iam-password-policy)
+15.	[AWS Guard Duty service should be enabled on all regions of all AWS accounts.](https://github.com/tmobile/pacbot/wiki/Policies#aws-guard-duty-service-should-be-enabled-on-all-regions-of-all-aws-accounts)
+16.	[Security groups should not be in unused state.](https://github.com/tmobile/pacbot/wiki/Policies#security-groups-should-not-be-in-unused-state)
+17.	[EBS volumes should not be in unused state.](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-state)
+18.	[Load balancer should not be idle.](https://github.com/tmobile/pacbot/wiki/Policies#load-balancer-should-not-be-idle)
+19.	[Classic ELB should not be in unused state.](https://github.com/tmobile/pacbot/wiki/Policies#classic-elb-should-not-be-in-unused-state)
+20.	[EC2 instances should not be in stopped state for more than 60 days.](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-in-stopped-state-for-more-than-60-days.)
+21.	[VPC flow logs should be enabled for all VPCs.](https://github.com/tmobile/pacbot/wiki/Policies#vpc-flow-logs-should-be-enabled-for-all-vpcs)
+22.	[Deprecated EC2 instances types should not be used to launch instances.](https://github.com/tmobile/pacbot/wiki/Policies#deprecated-ec2-instances-types-should-not-be-used-to-launch-instances)
+23.	[Amazon EC2 instances should not have low utilization.](https://github.com/tmobile/pacbot/wiki/Policies#amazon-ec2-instances-should-not-have-low-utilization)
+24.	[CORP ADFS integrated AWS accounts should not have IAM account for individuals.](https://github.com/tmobile/pacbot/wiki/Policies#corp-adfs-integrated-aws-accounts-should-not-have-iam-account-for-individuals)
+25.	[Non Admin IAM roles should not have full IAM access.](https://github.com/tmobile/pacbot/wiki/Policies#non-admin-iam-roles-should-not-have-full-iam-access)
+26.	[Lambda function invocations count should not exceed the threshold.](https://github.com/tmobile/pacbot/wiki/Policies#lambda-function-invocations-count-should-not-exceed-the-threshold)
+27.	[All Mongo DB instances should be protected with access control mechanism.](https://github.com/tmobile/pacbot/wiki/Policies#all-mongo-db-instances-should-be-protected-with-access-control-mechanism)
+28.	[IAM access key must be rotated every 90 days.](https://github.com/tmobile/pacbot/wiki/Policies#iam-access-key-must-be-rotated-every-90-days)
+29.	[All publicly accessible API behind API gateway should be protected with at least one custom authorizer.](https://github.com/tmobile/pacbot/wiki/Policies#all-publicly-accessible-api-behind-api-gateway-should-be-protected-at-least-one-custom-authorizer)
+30.	[IAM users should not be inactive for more than 90 days.](https://github.com/tmobile/pacbot/wiki/Policies#iam-users-should-not-be-inactive-for-more-than-90-days)
+31.	[AWS service limits should be upgraded to match growing needs.](https://github.com/tmobile/pacbot/wiki/Policies#aws-service-limits-should-be-upgraded-to-match-growing-needs.)
 
 
 
 # PacBot Policies from Release 1.1
-1.	[Application ELB  should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
+1.	[Application ELB  should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
 
-2.	[Auto scaling groups should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
+2.	[Auto scaling groups should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
 
-3.	[Classic ELB should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+3.	[Classic ELB should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-4.	[Cloudfront should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
+4.	[Cloudfront should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
 
-5.	[Dynamo db should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+5.	[Dynamo db should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-6.	[EC2 instances should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+6.	[EC2 instances should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-7.	[EFS should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+7.	[EFS should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-8.	[Elasticache should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+8.	[Elasticache should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-9.	[AWS EMR should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+9.	[AWS EMR should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
 10.	[AWS KMS should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
@@ -81,98 +81,98 @@
 
 22.	[API resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-23.	[Appelb resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+23.	[App ELB resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-24.	[Dynamodb should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+24.	[Dynamo DB should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-25.	[Efs resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+25.	[EFS resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-26.	[Elasticache resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+26.	[Elasticache resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-27.	[Elasticip resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+27.	[Elasticip resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-28.	[Elasticsearch resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+28.	[Elasticsearch resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-29.	[Emr resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+29.	[Emr resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-30.	[Eni resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+30.	[Eni resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-31.	[KMS resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+31.	[KMS resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-32.	[Rdsdb resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+32.	[Rdsdb resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-33.	[Redshift resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+33.	[Redshift resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-34.	[VPC resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+34.	[VPC resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-35.	[Asg should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+35.	[Asg should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-36.	[Classicelb should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+36.	[Classicelb should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-37.	[Lambda should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+37.	[Lambda should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-38.	[Launchconfig should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+38.	[Launchconfig should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-39.	[RDS Snapshot should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+39.	[RDS Snapshot should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-40.	[EC2 instance should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+40.	[EC2 instance should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-41.	[S3 should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+41.	[S3 should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-42.	[Security group should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+42.	[Security group should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-43.	[Snapshot should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+43.	[Snapshot should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-44.	[Stack should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+44.	[Stack should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-45.	[Subnet should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+45.	[Subnet should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-46.	[EBS Volume should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+46.	[EBS Volume should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-47.	[Snstopic should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+47.	[Snstopic should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-48.	[EC2 instances should not be publicly accessible on port 80](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-80)
+48.	[EC2 instances should not be publicly accessible on port 80.](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-80)
 
-49.	[Elastic Search endpoint should not be open to internet](https://github.com/tmobile/pacbot/wiki/Policies#elastic-search-endpoint-should-not-be-open-to-internet)
+49.	[Elastic Search endpoint should not be open to internet.](https://github.com/tmobile/pacbot/wiki/Policies#elastic-search-endpoint-should-not-be-open-to-internet)
 
-50.	[Application ELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#elb-should-not-be-exposed-to-internet)
+50.	[Application ELB should not be exposed to internet.](https://github.com/tmobile/pacbot/wiki/Policies#elb-should-not-be-exposed-to-internet)
 
-51.	[Classic ELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#elb-should-not-be-exposed-to-internet)
+51.	[Classic ELB should not be exposed to internet.](https://github.com/tmobile/pacbot/wiki/Policies#elb-should-not-be-exposed-to-internet)
 
-52.	[Redshift attached Security Group should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#redshift-attached-security-group-should-not-be-publicly-accessible)
+52.	[Redshift attached Security Group should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#redshift-attached-security-group-should-not-be-publicly-accessible)
 
-53.	[Non whitelisted S3 buckets should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible)
+53.	[Non whitelisted S3 buckets should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible)
 
-54.	[Unapproved security groups should not have inbound rule allowing 0.0.0.0/0 for any port](https://github.com/tmobile/pacbot/wiki/Policies#unapproved-security-groups-should-not-have-open-to-internet-port)
+54.	[Unapproved security groups should not have inbound rule allowing 0.0.0.0/0 for any port.](https://github.com/tmobile/pacbot/wiki/Policies#unapproved-security-groups-should-not-have-open-to-internet-port)
 
-55.	[Security group with SSH port 22 should not be open to the internet](https://github.com/tmobile/pacbot/wiki/Policies#unapproved-security-groups-should-not-have-open-to-internet-port)
+55.	[Security group with SSH port 22 should not be open to the internet.](https://github.com/tmobile/pacbot/wiki/Policies#unapproved-security-groups-should-not-have-open-to-internet-port)
 
-56.	[Non-White listed SQS resources should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-sqs-resources-should-not-be-publicly-accessible)
+56.	[Non-White listed SQS resources should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-sqs-resources-should-not-be-publicly-accessible)
 
-57.	[EBS volumes should not be in unused or untagged state](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-or-untagged-state)
+57.	[EBS volumes should not be in unused or untagged state.](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-or-untagged-state)
 
 # PacBot Policies from Release 1.2
 
-1.	[Non White listed IAM users should not have core networking privileges](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-users-should-not-have-core-networking-privileges)
+1.	[Non White listed IAM users should not have core networking privileges.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-users-should-not-have-core-networking-privileges)
 
-2.	[Non white listed IAM Roles should not have core networking privileges](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-roles-should-not-have-core-networking-privileges)
+2.	[Non white listed IAM Roles should not have core networking privileges.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-roles-should-not-have-core-networking-privileges)
 
-3.	[Non White listed IAM Role should not have EC2 RunInstance privilege](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-ec2-runinstance-privilege)
+3.	[Non White listed IAM Role should not have EC2 RunInstance privilege.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-ec2-runinstance-privilege)
 
-4.	[Non white listed IAM Role Should not have Lambda privilege](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-lambda-privilege)
+4.	[Non white listed IAM Role Should not have Lambda privilege.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-lambda-privilege)
 
 
 # PacBot Policies from Release 1.3
 
-1.	[Service Account should not have listed privileges](https://github.com/tmobile/pacbot/wiki/Policies#service-account-should-not-have-listed-privileges)
+1.	[Service Account should not have listed privileges.](https://github.com/tmobile/pacbot/wiki/Policies#service-account-should-not-have-listed-privileges)
 
-2.	[EC2 instances should not be publicly accessible on port 8080](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-8080)
+2.	[EC2 instances should not be publicly accessible on port 8080.](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-8080)
 
-3.	[EC2 instances should not be publicly accessible on port 138](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-138)
+3.	[EC2 instances should not be publicly accessible on port 138.](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-138)
 
-4.	[EC2 instances should not be publicly accessible on default MySQL port 3306](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mysql-port-3306)
+4.	[EC2 instances should not be publicly accessible on default MySQL port 3306.](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mysql-port-3306)
 
-5.	[Cloudfront should not have unauthorized html content](https://github.com/tmobile/pacbot/wiki/Policies#cloudfront-should-not-have-unauthorized-html-content)
+5.	[Cloudfront should not have unauthorized HTML content.](https://github.com/tmobile/pacbot/wiki/Policies#cloudfront-should-not-have-unauthorized-html-content)
 
 
 # PacBot Policies from Release 1.4
