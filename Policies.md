@@ -200,11 +200,11 @@
 
 # PacBot Policies from Release 1.5
 
-1.	[Private s3 buckets should be enabled with access logs](https://github.com/tmobile/pacbot/wiki/Policies#Private-s3-buckets-should-be-enabled-with-access-logs)
+1.	[Private S3 buckets should be enabled with access logs.](https://github.com/tmobile/pacbot/wiki/Policies#Private-s3-buckets-should-be-enabled-with-access-logs)
 
-2.	[All Cloud watch events from all accounts should be sent to Dedicated Account default event bus](https://github.com/tmobile/pacbot/wiki/Policies#All-Cloud-watch-events-from-all-accounts-should-be-sent-to-Dedicated-Account-default-event-bus)
+2.	[All Cloud watch events from all accounts should be sent to Dedicated Account default event bus.](https://github.com/tmobile/pacbot/wiki/Policies#All-Cloud-watch-events-from-all-accounts-should-be-sent-to-Dedicated-Account-default-event-bus)
 
-3.	[Low Utilization Amazon EC2 Instances Rule](https://github.com/tmobile/pacbot/wiki/Policies#Low-Utilization-Amazon-EC2-Instances-Rule)
+3.	[Low Utilization Amazon EC2 Instances Rule.](https://github.com/tmobile/pacbot/wiki/Policies#Low-Utilization-Amazon-EC2-Instances-Rule)
 
 
 ## Non white-listed S3 buckets should not be publicly accessible
