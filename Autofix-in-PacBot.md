@@ -1,9 +1,9 @@
 # Autofixes (Automatic remediations)
-This feature automatically fixes AWS violations detected by PacBot. This will send warning mails to user/owner before applying fixes, based on the number of warning mails and the waiting period specified in the properties for the Autofix. When the waiting period is over, then Rule Engine (RE) will backup the old configurations and then fix the resource. After the fix, it will send an Autofix action mail to the owner.
-### Autofix reminder mail with the subject "PacBot Autofix - S3 bucket detected with anonymous access"
+This feature automatically fixes AWS violations detected by PacBot. This will send warning emails to user/owner before applying fixes, based on the number of warning emails and the waiting period specified in the properties for the Autofix. When the waiting period is over, then Rule Engine (RE) will backup the old configurations and then fix the resource. After the fix, it will send an Autofix action email to the owner.
+### Autofix reminder email with the subject "PacBot Autofix - S3 bucket detected with anonymous access"
 <img src="images/ReminderMail.png">
 
-### Autofixed mail with the subject "PacBot Autofix action - S3 bucket policy with anonymous read/write access restored back"
+### Autofixed email with the subject "PacBot Autofix action - S3 bucket policy with anonymous read/write access restored back"
 <img src="images/AutofixMail.png">
 
 #### NOTE:
@@ -44,10 +44,10 @@ SELECT * FROM `pac_config_properties` WHERE application = 'rule' AND PROFILE='pr
 After the query execution, search for these properties and update the values as mentioned below
 
 ```
-pacman.auto.fix.mail.cc.to = Enter the comma separated mail id to whom you want to send the autofix mails
-pacman.auto.fix.orphan.resource.owner =Enter the mail id. If the resource is not having the owner then the mail will send to this address
+pacman.auto.fix.mail.cc.to = Enter the comma separated email id to whom you want to send the autofix emails
+pacman.auto.fix.orphan.resource.owner =Enter the email id. If the resource is not having the owner then the email will send to this address
 autofix.whitelist.accounts.PacMan_S3GlobalAccess_version-1_S3BucketShouldnotpubliclyaccessble_s3 = Enter the comma seaparted account number for which you want to do the autofix
-pacman.auto.fix.max.email.notifications = Enter the number of auto generated notification mail you want to send before autofix to the owner/user Ex:2
+pacman.auto.fix.max.email.notifications = Enter the number of auto generated notification email you want to send before autofix to the owner/user Ex:2
 ```
 
 
