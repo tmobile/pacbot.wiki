@@ -7,7 +7,7 @@ This feature automatically fixes AWS violations detected by PacBot. This will se
 <img src="images/AutofixMail.png">
 
 #### NOTE:
-[Click here to learn how to get the autofix mails in pacbot?](https://github.com/tmobile/pacbot/wiki/Notification-Service)
+Click [here] to learn how to get the autofix mails in PacBot.(https://github.com/tmobile/pacbot/wiki/Notification-Service)
 
 ### We have provided the Autofix feature for below rules in release 1.3
 1. [EC2 instances should not have any publicly accessible ports](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-have-any-publicly-accessible-ports)
