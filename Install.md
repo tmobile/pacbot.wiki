@@ -133,6 +133,7 @@ IAM account.
 ```
 
 5. Run the installer. (Go grab a coffee now :), it would take a while to provision the AWS resources)
+
 ```
     sudo python3 manager.py install
 ```
@@ -150,8 +151,9 @@ IAM account.
   * Readonly User : user@pacbot.org / user
 
 
+
 ## Redeploy
-Once you have installed the application and later if any updation occurs then you would be able to redeploy it without any change
+Once you have installed the application and later if any update occurs then you would be able to redeploy it without any change
 in endpoints and URL. Please follow the below steps to redeploy the applications
 1. Go to pacbot source code and pull the latest changes
 ```
@@ -164,6 +166,10 @@ in endpoints and URL. Please follow the below steps to redeploy the applications
 ```
     sudo python3 manager.py redeploy
 ```
+
+# Recommendation & Health Notification installation
+Note that the above 'redeploy' command is the mechanism to install the new Recommendation and Health Notification features.
+
 
 ## Uninstall
 ```
