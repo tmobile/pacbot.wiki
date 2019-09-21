@@ -209,6 +209,8 @@
 # PacBot Policies from Release 1.6
 
 1.	[Any Ec2 instance should not have S3 S4 S5 vulnerability](https://github.com/tmobile/pacbot/wiki/Policies#Any-Ec2-instance-should-not-have-S3-S4-S5-vulnerability)
+2.	[Ec2 Public Access Port With S5 Vulnerability](https://github.com/tmobile/pacbot/wiki/Policies#Ec2-Public-Access-Port-With-S5-Vulnerability)
+3.	[Every EC2 instance should be scanned by Qualys vulnerability assessment tool atleast once a month](https://github.com/tmobile/pacbot/wiki/Policies#Every-EC2-instance-should-be-scanned-by-Qualys-vulnerability-assessment-tool-atleast-once-a-month)
 
 
 
@@ -837,14 +839,23 @@ If an EC2 Instance having S5, S4 and S3 vulnerability report it as an issue with
 ### Resolution
 To remediate this issue:
 
-## Any Ec2 instance should not have S3 S4 S5 vulnerability 
+## Ec2 Public Access Port With S5 Vulnerability 
 ### Pre-requisite: Ec2 Inventory
 ### Description
-If an EC2 Instance having S5, S4 and S3 vulnerability report it as an issue with severity high, medium and low respectively
+An Ec2 instance with remotely exploitable vulnerability (S5) should not be open to internet, this instance can be easily compromised from a remote location
 
 ### Resolution
 To remediate this issue:
-1) 
+1) Immediately remove the internet access,Apply the vulnerability fix
+
+## Every EC2 instance should be scanned by Qualys vulnerability assessment tool atleast once a month 
+### Pre-requisite: Ec2 Inventory
+### Description
+All assets in Cloud should be scanned by Qualys vulnerability assessment tool atleast once a month. It would be ideal to have the Qulays Cloud Agent installed on all the assets. This would eliminate the need to have manual external scans
+
+### Resolution
+To remediate this issue:
+1) Install Qualys Cloud Agent on the server or get the asset scanned manually by VMAS team every month
 
 
 
