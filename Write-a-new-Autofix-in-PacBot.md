@@ -195,6 +195,19 @@ NOTE : 1.Here fix type is silent, so it will not send the notification before fi
 2.This will automatically fix only the unused sg which are created by pacbot as part of other public access autofix.
 
 ```
+#### Properties required for "Elastic Ip's should not be in unused state" are as follows
+```
+autofix.whitelist.accounts.PacMan_UnusedElasticIpRule_version-1_UnusedElasticIpRule_elasticip: Enter the comma separted account number for which you want to do the autofix
+pacman.autofix.contact.PacMan_UnusedElasticIpRule_version-1_UnusedElasticIpRule_elasticip : Enter the mail id you want to send
+pacman.autofix.fix.type.PacMan_UnusedElasticIpRule_version-1_UnusedElasticIpRule_elasticip : silent
+pacman.auto.fix.mail.subject.PacMan_UnusedElasticIpRule_version-1_UnusedElasticIpRule_elasticip : PacBot - AWS Unassociated Elastic IP Addresses Auto Delete Report 
+pacman.autofix.fix.notify.PacMan_UnusedElasticIpRule_version-1_UnusedElasticIpRule_elasticip : To whom you want to notify
+pacman.autofix.issue.creation.time.elapsed.PacMan_UnusedElasticIpRule_version-1_UnusedElasticIpRule_elasticip : 72
+pacman.autofix.rule.post.fix.message.PacMan_UnusedElasticIpRule_version-1_UnusedElasticIpRule_elasticip : PacBot has now automatically deleted the following list of Unassociated Elastic IP Addresses
+pacman.auto.fix.mail.template.columns.PacMan_UnusedElasticIpRule_version-1_UnusedElasticIpRule_elasticip : Resource Id,Account Id,Region,Allocation Id
+pacman.auto.fix.common.email.notifications.PacMan_UnusedElasticIpRule_version-1_UnusedElasticIpRule_elasticip : commonTemplate
 
+NOTE : 1.Here fix type is silent, so it will not send the notification before fixing, but it will send the consolidated notification after fixing in bulk.
+```
 
 
