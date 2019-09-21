@@ -206,6 +206,12 @@
 
 3.	[Low Utilization Amazon EC2 Instances Rule.](https://github.com/tmobile/pacbot/wiki/Policies#Low-Utilization-Amazon-EC2-Instances-Rule)
 
+# PacBot Policies from Release 1.6
+
+1.	[Any Ec2 instance should not have S3 S4 S5 vulnerability](https://github.com/tmobile/pacbot/wiki/Policies#Any-Ec2-instance-should-not-have-S3-S4-S5-vulnerability)
+
+
+
 
 ## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
@@ -822,6 +828,24 @@ An instance had 10% or less daily average CPU utilization and 5 MB or less netwo
 ### Resolution
 To remediate this issue:
 1) Consider stopping or terminating instances that have low utilization, or scale the number of instances by using Auto Scaling.
+
+## Any Ec2 instance should not have S3 S4 S5 vulnerability 
+### Pre-requisite: Ec2 Inventory
+### Description
+If an EC2 Instance having S5, S4 and S3 vulnerability report it as an issue with severity high, medium and low respectively
+
+### Resolution
+To remediate this issue:
+
+## Any Ec2 instance should not have S3 S4 S5 vulnerability 
+### Pre-requisite: Ec2 Inventory
+### Description
+If an EC2 Instance having S5, S4 and S3 vulnerability report it as an issue with severity high, medium and low respectively
+
+### Resolution
+To remediate this issue:
+1) 
+
 
 
 ```
