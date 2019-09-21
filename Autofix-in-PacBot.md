@@ -29,6 +29,9 @@ Click [here](https://github.com/tmobile/pacbot/wiki/Notification-Service) to lea
 
 3. [Security groups should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#Security-groups-should-not-be-in-unused-state)
 
+### We have provided the autofix feature for below rule in release 1.6
+1. [Elastic Ip should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#RDS-database-endpoints-should-not-be-publicly-accessible)
+
 #### NOTE:
 [Click here to know how to write new autofix in pacbot?](https://github.com/tmobile/pacbot/wiki/Write-a-new-Autofix-in-PacBot)
 
