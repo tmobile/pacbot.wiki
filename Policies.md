@@ -208,10 +208,9 @@
 
 # PacBot Policies from Release 1.6
 
-1.	[Any Ec2 instance should not have S3 S4 S5 vulnerability](https://github.com/tmobile/pacbot/wiki/Policies#Any-Ec2-instance-should-not-have-S3-S4-S5-vulnerability)
-2.	[Ec2 Public Access Port With S5 Vulnerability](https://github.com/tmobile/pacbot/wiki/Policies#Ec2-Public-Access-Port-With-S5-Vulnerability)
-3.	[Every EC2 instance should be scanned by Qualys vulnerability assessment tool atleast once a month](https://github.com/tmobile/pacbot/wiki/Policies#Every-EC2-instance-should-be-scanned-by-Qualys-vulnerability-assessment-tool-atleast-once-a-month)
-
+1.	[An EC2 instance should not have an S3, S4 or S5 vulnerability.](https://github.com/tmobile/pacbot/wiki/Policies#Any-Ec2-instance-should-not-have-S3-S4-S5-vulnerability)
+2.	[EC2 Public Access Port With S5 Vulnerability](https://github.com/tmobile/pacbot/wiki/Policies#Ec2-Public-Access-Port-With-S5-Vulnerability)
+3.	[Every EC2 instance should be scanned by the Qualys vulnerability assessment tool at least once a month.](https://github.com/tmobile/pacbot/wiki/Policies#Every-EC2-instance-should-be-scanned-by-Qualys-vulnerability-assessment-tool-atleast-once-a-month)
 
 
 
@@ -227,15 +226,15 @@ To remediate this issue:
 1) S3 buckets should be protected by using the bucket ACL and bucket policies
 2) If you want to share data via S3 buckets to other users
 3) you could create pre-signed URLs which will be valid only for short duration
-4) For example below command will generate a pre-signed URL for the file 'samplefile.zip' 
+4) For example, the following command will generate a pre-signed URL for the file 'samplefile.zip':
  aws s3 presign --expires-in 36000 s3://sharedfolder/samplefile.zip
-5) This command will generate pre-signed URLS for every object in a S3 bucket
+5) This command will generate pre-signed URLS for every object in a S3 bucket.
  ```
  aws s3 ls --recursive s3://sharedfolder | awk '{print $4}' | while read line; do aws s3 presign --expires-in 36000 s3://sharedfolder/$line; done
 ```
-6) For all automation related work use the bucket policy and grant access to the required roles.
+6) For all automation-related work use the bucket policy and grant access to the required roles.
 
-## Security groups should not have inbound rule allowing 0.0.0.0/0 for non dmz resources
+## Security groups should not have inbound rule allowing 0.0.0.0/0 for non-DMZ resources.
 ### Pre-requisite: Security Groups Inventory
 ### Description
 It is best practice to allow required IP ranges and specific port in the security groups that will be used for securing EC2 instances in private subnets.
@@ -253,7 +252,7 @@ To remediate this issue:
 1) Make the snapshot private
 
 ## EC2 instances should not have any publicly accessible ports
-### Pre-requisite: Ec2 Inventory
+### Pre-requisite: EC2 Inventory
 ### Description
 EC2 instances should not be directly accessible from internet (Except for the servers in DMZ zone). Ideally these instances should be behind firewall (AWS WAF or any other firewall).
 ### Resolution
@@ -261,7 +260,7 @@ To remediate this issue:
 1) Do not allow global access to well known ports of an EC2 instance directly.
 
 ## EC2 instance should not have guard duty findings
-### Pre-requisite: Ec2 Inventory
+### Pre-requisite: EC2 Inventory
 ### Description
 Amazon GuardDuty is a managed threat detection service that continuously monitors your VPC flow logs, CloudTrail event logs and DNS logs for malicious or unauthorized behavior. When GuardDuty detects a suspicious or unexpected behavior in your AWS account, it generates a finding. A finding is a notification that contains information about a potential security threat identified by the GuardDuty service. The finding details includes data about the finding actor, the AWS resource(s) involved in the suspicious activity, the time when the activity occurred and so on.
 ### Resolution
@@ -401,7 +400,7 @@ To remediate this issue:
 1) Terminate the ELB if it is no longer required
 
 ## EC2 instances should not be in stopped state for more than 60 days
-### Pre-requisite: Ec2 Inventory
+### Pre-requisite: EC2 Inventory
 ### Description
 Stopped EC2 instances still incur cost for the volumes, elastic IP associated with it, potential AWS marketplace license costs as well.
 ### Resolution
@@ -417,15 +416,15 @@ To remediate this issue:
 1) Enable VPC flow logs
 
 ## Deprecated EC2 instances types should not be used to launch instances
-### Pre-requisite: Ec2 Inventory
+### Pre-requisite: EC2 Inventory
 ### Description
-Deprecated Ec2 instance types (Old generation instance types) should not be used. Using old generation instance types have cost implication, they are not covered in our RI purchase as well
+Deprecated EC2 instance types (Old generation instance types) should not be used. Using old generation instance types have cost implication, they are not covered in our RI purchase as well
 ### Resolution
 To remediate this issue:
 1) Stop the instance and change the instance type to a newer generation one and start it
 
 ## Amazon EC2 instances should not have low utilization
-### Pre-requisite: Ec2 Inventory
+### Pre-requisite: EC2 Inventory
 ### Description
 Checks the Amazon Elastic Compute Cloud (Amazon EC2) instances that were running at any time during the last 14 days and alerts yu if the daily CPU utilization was 10% or less and network I/O was 5 MB or less on 4 or more days.
 
@@ -452,13 +451,13 @@ To remediate this issue:
 ## Lambda function invocations count should not exceed the threshold
 ### Pre-requisite: Lambda Inventory
 ### Description
-AWS Lambda is cheap but is pay per use. An errant lambda function calling itself, cyclic lambda function calls bentween functions can result is huge bills. Any lambda functions that is going to exceed 1 million executions a day should be reviewed.
+AWS Lambda is cheap but is pay per use. An errant lambda function calling itself, cyclic lambda function calls between functions can result is huge bills. Any lambda functions that is going to exceed 1 million executions a day should be reviewed.
 ### Resolution
 To remediate this issue:
-1) Review the code and design and inspect if there is any problem with the logic. If it known and expected behaviour please request for an exception.
+1) Review the code and design and inspect if there is any problem with the logic. If it known and expected behavior please request for an exception.
 
 ## All Mongo DB instances should be protected with access control mechanism
-### Pre-requisite: Ec2 Inventory
+### Pre-requisite: EC2 Inventory
 ### Description
 To prevent data theft and data loss all Mongo DBs should be protected with access control mechanism.
 ### Resolution
@@ -476,7 +475,7 @@ To remediate this issue:
 
 
 ## All publicly accessible API behind API gateway should be protected with at least one custom authorizer
-### Pre-requisite: Api Inventory
+### Pre-requisite: API Inventory
 ### Description
 AWS API gateway resources are by default publicly accessible, all of the API resources should be protected by a Authorizer or a API key. Unprotected API's can lead to data leaks and security breaches.
 ### Resolution
@@ -528,7 +527,7 @@ All AWS assets in T-Mobile using some standard region (us-est/west). As part of 
 To remediate this issue:
 
 ## EC2 instances should not be publicly accessible on port 80
-### Pre-requisite: Ec2 Inventory
+### Pre-requisite: EC2 Inventory
 ### Description
 Global permission to access the well known services like HTTP on port 80 should not be allowed.
 ### Resolution
@@ -666,7 +665,7 @@ To remediate this issue:
 1) Remove write permissions from service accounts.
 
 ## EC2 instances should not be publicly accessible on port 8080
-### Pre-requisite: Ec2 Inventory
+### Pre-requisite: EC2 Inventory
 ### Description
 This rule creates an issue, if the port 8080 is open to internet.
 
@@ -675,7 +674,7 @@ To remediate this issue:
 1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
 
 ## EC2 instances should not be publicly accessible on port 138
-### Pre-requisite: Ec2 Inventory
+### Pre-requisite: EC2 Inventory
 ### Description
 Global permission to access the well known services like TCP on port 138 should not be allowed.
 
@@ -684,7 +683,7 @@ To remediate this issue:
 1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
 
 ## EC2 instances should not be publicly accessible on default MySQL port 3306
-### Pre-requisite: Ec2 Inventory
+### Pre-requisite: EC2 Inventory
 ### Description
 Global permission to access the well known services like TCP on port 3306 (MySQL) should not be allowed.
 
@@ -723,7 +722,7 @@ To remediate this issue:
 1) 
 
 ## EC2 instances should not be publicly accessible on default SQL Browser port 1434 
-### Pre-requisite: Ec2 Inventory
+### Pre-requisite: EC2 Inventory
 ### Description
 Global permission to access the well known services like TCP on port 1434 (SQL Browser) should not be allowed.
 
@@ -732,7 +731,7 @@ To remediate this issue:
 1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
 
 ## EC2 instances should not be publicly accessible on default POSTGRESQL port 5432 
-### Pre-requisite: Ec2 Inventory
+### Pre-requisite: EC2 Inventory
 ### Description
 Global permission to access the well known services like TCP on port 5432 (POSTGRESQL) should not be allowed.
 
@@ -741,7 +740,7 @@ To remediate this issue:
 1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
 
 ## EC2 instances should not be publicly accessible on port 3389 
-### Pre-requisite: Ec2 Inventory
+### Pre-requisite: EC2 Inventory
 ### Description
 RDP port 3389 should not be accessible from internet. Port 3389 should be open only to the internal 10.*.*.* network. Further reducing the permitted IP addresses or ranges allowed to communicate to destination hosts on RDP port 3389 is recommended. An exposed RDP port 3389 pose a great security risk.
 
@@ -768,7 +767,7 @@ To remediate this issue:
 1) Enable the cloudtrail in multi region
 
 ## ACM certificate should not expire in mentioned days from current date 
-### Pre-requisite: Acmcertificate Inventory
+### Pre-requisite: ACMCertificate Inventory
 ### Description
 ACM certificate should not expire in mentioned days from current date
 
@@ -831,25 +830,25 @@ An instance had 10% or less daily average CPU utilization and 5 MB or less netwo
 To remediate this issue:
 1) Consider stopping or terminating instances that have low utilization, or scale the number of instances by using Auto Scaling.
 
-## Any Ec2 instance should not have S3 S4 S5 vulnerability 
-### Pre-requisite: Ec2 Inventory
+## Any EC2 instance should not have S3 S4 S5 vulnerability 
+### Pre-requisite: EC2 Inventory
 ### Description
 If an EC2 Instance having S5, S4 and S3 vulnerability report it as an issue with severity high, medium and low respectively
 
 ### Resolution
 To remediate this issue:
 
-## Ec2 Public Access Port With S5 Vulnerability 
-### Pre-requisite: Ec2 Inventory
+## EC2 Public Access Port With S5 Vulnerability 
+### Pre-requisite: EC2 Inventory
 ### Description
-An Ec2 instance with remotely exploitable vulnerability (S5) should not be open to internet, this instance can be easily compromised from a remote location
+An EC2 instance with remotely exploitable vulnerability (S5) should not be open to internet, this instance can be easily compromised from a remote location
 
 ### Resolution
 To remediate this issue:
 1) Immediately remove the internet access,Apply the vulnerability fix
 
 ## Every EC2 instance should be scanned by Qualys vulnerability assessment tool atleast once a month 
-### Pre-requisite: Ec2 Inventory
+### Pre-requisite: EC2 Inventory
 ### Description
 All assets in Cloud should be scanned by Qualys vulnerability assessment tool atleast once a month. It would be ideal to have the Qulays Cloud Agent installed on all the assets. This would eliminate the need to have manual external scans
 
