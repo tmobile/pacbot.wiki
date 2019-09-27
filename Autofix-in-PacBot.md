@@ -9,33 +9,33 @@ This feature automatically fixes AWS violations detected by PacBot. This will se
 #### NOTE:
 Click [here](https://github.com/tmobile/pacbot/wiki/Notification-Service) to learn how to receive autofix emails in PacBot.
 
-### We have provided the Autofix feature for below rules in release 1.3
-1. [EC2 instances should not have any publicly accessible ports](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-have-any-publicly-accessible-ports)
+### We have provided Autofixes for the following rules in release 1.3:
+1. [EC2 instances should not have any publicly accessible ports.](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-have-any-publicly-accessible-ports)
 
-2. [Non whitelisted S3 buckets should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible)
+2. [Non whitelisted S3 buckets should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible)
 
 
-### We have provided the autofix feature for below rules in release 1.4
-1. [Application ELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#ELB-should-not-be-exposed-to-internet)
+### We have provided Autofixes for the following rules in release 1.4:
+1. [Application ELB should not be exposed to internet.](https://github.com/tmobile/pacbot/wiki/Policies#ELB-should-not-be-exposed-to-internet)
 
-2. [ClassicELB should not be exposed to internet](https://github.com/tmobile/pacbot/wiki/Policies#ELB-should-not-be-exposed-to-internet)
+2. [ClassicELB should not be exposed to internet.](https://github.com/tmobile/pacbot/wiki/Policies#ELB-should-not-be-exposed-to-internet)
 
-3. [Redshift attached Security Group should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#Redshift-attached-Security-Group-should-not-be-publicly-accessible)
+3. [Redshift-attached Security Group should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#Redshift-attached-Security-Group-should-not-be-publicly-accessible)
 
-### We have provided the autofix feature for below rules in release 1.5
-1. [RDS database endpoints should not be publicly accessible](https://github.com/tmobile/pacbot/wiki/Policies#RDS-database-endpoints-should-not-be-publicly-accessible)
+### We have provided Autofixes for the following rules in release 1.5:
+1. [RDS database endpoints should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#RDS-database-endpoints-should-not-be-publicly-accessible)
 
-2. [Elastic Search endpoint should not be open to internet](https://github.com/tmobile/pacbot/wiki/Policies#Elastic-Search-endpoint-should-not-be-open-to-internet)
+2. [Elastic Search endpoint should not be open to internet.](https://github.com/tmobile/pacbot/wiki/Policies#Elastic-Search-endpoint-should-not-be-open-to-internet)
 
 3. [Security groups should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#Security-groups-should-not-be-in-unused-state)
 
-### We have provided the autofix feature for below rule in release 1.6
-1. [Elastic Ip should not be in unused state](https://github.com/tmobile/pacbot/wiki/Policies#elastic-ip-should-not-be-in-unused-state)
+### We have provided the Autofix for the following rule in release 1.6
+1. [Elastic Ip should not be in unused state.](https://github.com/tmobile/pacbot/wiki/Policies#elastic-ip-should-not-be-in-unused-state)
 
 #### NOTE:
-[Click here to know how to write new autofix in pacbot?](https://github.com/tmobile/pacbot/wiki/Write-a-new-Autofix-in-PacBot)
+[Click here to learn how to write a new Autofix in PacBot.](https://github.com/tmobile/pacbot/wiki/Write-a-new-Autofix-in-PacBot)
 
-## Steps to use the above autofix are as follows
+## Steps to use the above Autofix are as follows:
 ### Step1 : 
 Execute this SQL query
 
