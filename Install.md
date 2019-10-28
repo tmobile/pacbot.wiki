@@ -62,7 +62,7 @@ PacBot installer is developed using Python and Terraform. For the installer to r
  5. Install the following npm packages
     * Install `Angular-CLI` version 7.1.4 or higher
     * Install `bower` version 1.8.4 or higher
- 6. Install `java` version openjdk1.8 or higher
+ 6. Install `java` version openjdk1.8
  7. Install `mvn`(Maven) version 3.0 or higher
  8. Install `docker` version 18.06 or higher
  9. Install `MySQL` version 15.1 or higher
