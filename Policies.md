@@ -223,6 +223,7 @@
 7.	[Enable Network Security Groups on virtual machines](https://github.com/tmobile/pacbot/wiki/Policies#Enable-Network-Security-Groups-on-virtual-machines)
 8.	[Install a vulnerability assessment solution on your virtual machines](https://github.com/tmobile/pacbot/wiki/Policies#Install-a-vulnerability-assessment-solution-on-your-virtual-machines)
 9.	[Harden Network Security Group rules of internet facing Virtual Machines](https://github.com/tmobile/pacbot/wiki/Policies#Harden-Network-Security-Group-rules-of-internet-facing-Virtual-Machines)
+10.	[Blobcontainer should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Blobcontainer-should-be-tagged-with-mandatory-tags)
 
 
 
@@ -952,7 +953,37 @@ This is Azure Secuirty Rule
 
 ### Resolution
 To remediate this issue:
-1)  
+1) 
+
+## Blobcontainer should be tagged with mandatory tags
+### Pre-requisite: Blobcontainer Inventory
+### Description
+All cloud assets should be tagged with following mandatory tags. Application, Environment, Role and Stack. Assets without these mandatory tags will be marked as non-complaint. Below is an example for the tag value pairs.
+
+Tag name: Application
+Example value: Rebellion
+
+Notes
+This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
+
+Tag name: Environment
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+
+Notes
+The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
+
+Tag name: Stack
+Example Value: Apache Httpd
+
+Tag name: Role
+Example value: Webserver
+
+
+Each asset should at least have these 4 mandatory tags. You can have additional tags as well
+### Resolution
+To remediate this issue:
+1) Add the mandatory tags to the assets
+2) Follow the Cloud Asset Tagging guidelines. 
 
 
 
