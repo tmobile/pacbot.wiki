@@ -218,6 +218,7 @@
 2.	[Apply a Just In Time network access control](https://github.com/tmobile/pacbot/wiki/Policies#Apply-a-Just-In-Time-network-access-control)
 3.	[Remediate vulnerabilities by a Vulnerability Assessment solution](https://github.com/tmobile/pacbot/wiki/Policies#Remediate-vulnerabilities-by-a-Vulnerability-Assessment-solution)
 4.	[Enable Adaptive Application Controls](https://github.com/tmobile/pacbot/wiki/Policies#Enable-Adaptive-Application-Controls)
+5.	[Resolve monitoring agent health issues on your machines](https://github.com/tmobile/pacbot/wiki/Policies#Resolve-monitoring-agent-health-issues-on-your-machines)
 
 
 
@@ -901,6 +902,15 @@ Application control helps you deal with malicious and/or unauthorized software, 
 ### Resolution
 To remediate this issue:
 1) Open the Security Center dashboard.,In the left pane select Adaptive application controls located under Advanced cloud defense and Follow the guidelines.
+
+## Resolve monitoring agent health issues on your machines
+### Pre-requisite: Virtualmachine Inventory
+### Description
+This is Azure Secuirty Rule
+
+### Resolution
+To remediate this issue:
+1) 
 
 
 ```
