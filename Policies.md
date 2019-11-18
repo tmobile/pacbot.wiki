@@ -221,6 +221,7 @@
 5.	[Resolve monitoring agent health issues on your machines](https://github.com/tmobile/pacbot/wiki/Policies#Resolve-monitoring-agent-health-issues-on-your-machines)
 6.	[Close management ports on your Virtual Machines](https://github.com/tmobile/pacbot/wiki/Policies#Close-management-ports-on-your-Virtual-Machines)
 7.	[Enable Network Security Groups on virtual machines](https://github.com/tmobile/pacbot/wiki/Policies#Enable-Network-Security-Groups-on-virtual-machines)
+8.	[Install a vulnerability assessment solution on your virtual machines](https://github.com/tmobile/pacbot/wiki/Policies#Install-a-vulnerability-assessment-solution-on-your-virtual-machines)
 
 
 
@@ -924,6 +925,7 @@ This is Azure Secuirty Rule
 ### Resolution
 To remediate this issue:
 1) 
+
 ## Enable Network Security Groups on virtual machines
 ### Pre-requisite: Virtualmachine Inventory
 ### Description
@@ -931,7 +933,16 @@ This is Azure Secuirty Rule
 
 ### Resolution
 To remediate this issue:
-1) 
+1)
+
+## Install a vulnerability assessment solution on your virtual machines
+### Pre-requisite: Virtualmachine Inventory
+### Description
+The vulnerability assessment in Azure Security Center is part of the Security Center virtual machine (VM) recommendations. If Security Center doesnt find a vulnerability assessment solution installed on your VM, it recommends that you install one. A partner agent, after being deployed, starts reporting vulnerability data to the partner’s management platform. In turn, the partners management platform provides vulnerability and health monitoring data back to Security Center. You can quickly identify vulnerable VMs on the Security Center dashboard. Switch to the partner management console directly from Security Center for additional reports and information.
+
+### Resolution
+To remediate this issue:
+1)  
 
 
 
