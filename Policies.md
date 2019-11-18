@@ -231,7 +231,7 @@
 15.	[Networkinterface should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Networkinterface-should-be-tagged-with-mandatory-tags)
 16.	[Nsg should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Nsg-should-be-tagged-with-mandatory-tags)
 17.	[Vnet should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Vnet-should-be-tagged-with-mandatory-tags)
-18.	[Virtualmachine should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Vnet-should-be-tagged-with-mandatory-tags)
+18.	[Virtualmachine should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Virtualmachine-should-be-tagged-with-mandatory-tags)
 19.	[Sqldatabase should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Sqldatabase-should-be-tagged-with-mandatory-tags)
 20.	[Databricks should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Databricks-should-be-tagged-with-mandatory-tags)
 21.	[Sqlserver should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Sqlserver-should-be-tagged-with-mandatory-tags)
