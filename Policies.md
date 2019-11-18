@@ -1394,6 +1394,36 @@ To remediate this issue:
 1) Add the mandatory tags to the assets
 2) Follow the Cloud Asset Tagging guidelines.
 
+## Mysqlserver should be tagged with mandatory tags
+### Pre-requisite: Mysqlserver Inventory
+### Description
+All cloud assets should be tagged with following mandatory tags. Application, Environment, Role and Stack. Assets without these mandatory tags will be marked as non-complaint. Below is an example for the tag value pairs.
+
+Tag name: Application
+Example value: Rebellion
+
+Notes
+This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
+
+Tag name: Environment
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+
+Notes
+The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
+
+Tag name: Stack
+Example Value: Apache Httpd
+
+Tag name: Role
+Example value: Webserver
+
+
+Each asset should at least have these 4 mandatory tags. You can have additional tags as well
+### Resolution
+To remediate this issue:
+1) Add the mandatory tags to the assets
+2) Follow the Cloud Asset Tagging guidelines.
+
 ```
      We are working to make all of the policies available in the open source version. 
      This is not the exhaustive list.
