@@ -236,7 +236,7 @@
 20.	[Databricks should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Databricks-should-be-tagged-with-mandatory-tags)
 21.	[Sqlserver should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Sqlserver-should-be-tagged-with-mandatory-tags)
 22.	[Loadbalancer should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Loadbalancer-should-be-tagged-with-mandatory-tags)
-23.	[Mysqlsrver should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Mysqlsrver-should-be-tagged-with-mandatory-tags)
+23.	[Mysqlserver should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Mysqlserver-should-be-tagged-with-mandatory-tags)
 
 
 
