@@ -212,7 +212,7 @@
 2.	[EC2 Public Access Port With S5 Vulnerability](https://github.com/tmobile/pacbot/wiki/Policies#Ec2-Public-Access-Port-With-S5-Vulnerability)
 3.	[Every EC2 instance should be scanned by the Qualys vulnerability assessment tool at least once a month.](https://github.com/tmobile/pacbot/wiki/Policies#Every-EC2-instance-should-be-scanned-by-Qualys-vulnerability-assessment-tool-atleast-once-a-month)
 
-# PacBot Policies from Release 2.0
+# PacBot Policies from Release 2.0(Azure Policies)
 
 1.	[Install monitoring agent on your machines](https://github.com/tmobile/pacbot/wiki/Policies#Install-monitoring-agent-on-your-machines)
 2.	[Apply a Just In Time network access control](https://github.com/tmobile/pacbot/wiki/Policies#Apply-a-Just-In-Time-network-access-control)
