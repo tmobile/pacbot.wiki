@@ -216,7 +216,7 @@
 
 1.	[Install monitoring agent on your machines](https://github.com/tmobile/pacbot/wiki/Policies#Install-monitoring-agent-on-your-machines)
 2.	[Apply a Just In Time network access control](https://github.com/tmobile/pacbot/wiki/Policies#Apply-a-Just-In-Time-network-access-control)
-3.	[Remediate vulnerabilities by a Vulnerability Assessment solution](https://github.com/tmobile/pacbot/wiki/Policies#Remediate-vulnerabilities-by-a-Vulnerability-Assessment-solution)
+3.	[Remediate vulnerabilities by a Vulnerability Assessment solution]https://github.com/tmobile/pacbot/wiki/Policies#Remediate-vulnerabilities-by-a-Vulnerability-Assessment-solution)
 
 
 
@@ -882,6 +882,15 @@ Just-in-time (JIT) virtual machine (VM) access can be used to lock down inbound 
 ### Resolution
 To remediate this issue:
 1) Open the Security Center dashboard.,In the left pane, select Just-in-time VM access.,The Just-in-time VM access window opens.,Select the Recommended tab.,Under VIRTUAL MACHINE, click the VMs that you want to enable. This puts a checkmark next to a VM.
+
+## Remediate vulnerabilities by a Vulnerability Assessment solution 
+### Pre-requisite: Virtualmachine Inventory
+### Description
+This is Azure security rule
+
+### Resolution
+To remediate this issue:
+1) 
 
 
 ```
