@@ -220,6 +220,8 @@
 4.	[Enable Adaptive Application Controls](https://github.com/tmobile/pacbot/wiki/Policies#Enable-Adaptive-Application-Controls)
 5.	[Resolve monitoring agent health issues on your machines](https://github.com/tmobile/pacbot/wiki/Policies#Resolve-monitoring-agent-health-issues-on-your-machines)
 6.	[Close management ports on your Virtual Machines](https://github.com/tmobile/pacbot/wiki/Policies#Close-management-ports-on-your-Virtual-Machines)
+7.	[Enable Network Security Groups on virtual machines](https://github.com/tmobile/pacbot/wiki/Policies#Enable-Network-Security-Groups-on-virtual-machines)
+
 
 
 
@@ -915,6 +917,14 @@ To remediate this issue:
 1) 
 
 ## Close management ports on your Virtual Machines
+### Pre-requisite: Virtualmachine Inventory
+### Description
+This is Azure Secuirty Rule
+
+### Resolution
+To remediate this issue:
+1) 
+## Enable Network Security Groups on virtual machines
 ### Pre-requisite: Virtualmachine Inventory
 ### Description
 This is Azure Secuirty Rule
