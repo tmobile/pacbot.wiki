@@ -225,6 +225,18 @@
 9.	[Harden Network Security Group rules of internet facing Virtual Machines](https://github.com/tmobile/pacbot/wiki/Policies#Harden-Network-Security-Group-rules-of-internet-facing-Virtual-Machines)
 10.	[Blobcontainer should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Blobcontainer-should-be-tagged-with-mandatory-tags)
 11.	[Disk should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Disk-should-be-tagged-with-mandatory-tags)
+12.	[Storageaccount should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Storageaccount-should-be-tagged-with-mandatory-tags)
+13.	[Resourcegroup should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Resourcegroup-should-be-tagged-with-mandatory-tags)
+14.	[Securitycenter should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Securitycenter-should-be-tagged-with-mandatory-tags)
+15.	[Networkinterface should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Networkinterface-should-be-tagged-with-mandatory-tags)
+16.	[Nsg should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Nsg-should-be-tagged-with-mandatory-tags)
+17.	[Vnet should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Vnet-should-be-tagged-with-mandatory-tags)
+18.	[Virtualmachine should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Vnet-should-be-tagged-with-mandatory-tags)
+19.	[Sqldatabase should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Sqldatabase-should-be-tagged-with-mandatory-tags)
+20.	[Databricks should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Databricks-should-be-tagged-with-mandatory-tags)
+21.	[Sqlserver should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Sqlserver-should-be-tagged-with-mandatory-tags)
+22.	[Loadbalancer should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Loadbalancer-should-be-tagged-with-mandatory-tags)
+23.	[Mysqlsrver should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Mysqlsrver-should-be-tagged-with-mandatory-tags)
 
 
 
