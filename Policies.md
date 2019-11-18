@@ -212,6 +212,14 @@
 2.	[EC2 Public Access Port With S5 Vulnerability](https://github.com/tmobile/pacbot/wiki/Policies#Ec2-Public-Access-Port-With-S5-Vulnerability)
 3.	[Every EC2 instance should be scanned by the Qualys vulnerability assessment tool at least once a month.](https://github.com/tmobile/pacbot/wiki/Policies#Every-EC2-instance-should-be-scanned-by-Qualys-vulnerability-assessment-tool-atleast-once-a-month)
 
+# PacBot Policies from Release 2.0
+
+1.	[Install monitoring agent on your machines](https://github.com/tmobile/pacbot/wiki/Policies#Install-monitoring-agent-on-your-machines)
+2.	[Apply a Just In Time network access control](https://github.com/tmobile/pacbot/wiki/Policies#Apply-a-Just-In-Time-network-access-control)
+3.	[Remediate vulnerabilities by a Vulnerability Assessment solution](https://github.com/tmobile/pacbot/wiki/Policies#Remediate-vulnerabilities-by-a-Vulnerability-Assessment-solution)
+
+
+
 
 
 ## Non white-listed S3 buckets should not be publicly accessible
@@ -856,6 +864,15 @@ All assets in Cloud should be scanned by Qualys vulnerability assessment tool at
 To remediate this issue:
 1) Install Qualys Cloud Agent on the server or get the asset scanned manually by VMAS team every month
 
+## Install monitoring agent on your machines 
+### Pre-requisite: Virtualmachine Inventory
+### Description
+All assets in Cloud should be scanned by Qualys vulnerability assessment tool atleast once a month. It would be ideal to have the Qulays Cloud Agent installed on all the assets. This would eliminate the need to have manual external scansSecurity Center uses the Microsoft Monitoring Agent (MMA) to collect security events from your Azure virtual machines. To make sure your virtual machines are successfully monitored, you need to enable data collection in Security Center and make sure the MMA agent is both installed on the virtual machines and properly collects security events to the configured workspace. Enabling data collection in Security Center enables you to benefit from multiple agent-based features, including OS baselines rules assessments, monitoring for missing system updates, endpoint protection issues and advanced threat detection capabilities.
+
+
+### Resolution
+To remediate this issue:
+1) Installation of the monitoring agent and enabling data collection in Security Center can be done in several ways: Using Security Center’s automatic provisioning on your subscription(s). This will automatically provision the monitoring agent on current and future-created virtual machines on your subscription(s). You can enable automatic provisioning on multiple subscriptions by clicking on the Getting started menu item, and select 'Install agents'. You can also enable it for specific subscriptions and customize additional settings by clicking on the 'Security policy' menu item, select 'Edit settings' on a subscription and enable auto provisioning in the 'data collection' menu item. Install the Microsoft Monitoring agent on your Virtual machines as a VM extension or directly, by following these instructions. Provision the Microsoft Monitoring agent with Azure Policies.
 
 
 ```
