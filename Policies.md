@@ -1477,6 +1477,16 @@ To remediate this issue:
 1) Add the mandatory tags to the assets
 2) Follow the Cloud Asset Tagging guidelines.
 
+
+## Access through Internet facing endpoint should be restricted
+### Pre-requisite: Virtualmachine Inventory
+### Description
+Inbound rules should not allow access from Any or Internet ranges
+
+### Resolution
+To remediate this issue:
+1) Access through Internet-facing endpoint should be restricted.
+
 ```
      We are working to make all of the policies available in the open source version. 
      This is not the exhaustive list.
