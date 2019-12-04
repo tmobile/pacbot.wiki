@@ -246,7 +246,7 @@
 30.	[Metric alert rules should be configured on Batch accounts](https://github.com/tmobile/pacbot/wiki/Policies#Metric-alert-rules-should-be-configured-on-Batch-accounts)
 31.	[Diagnostic logs in Batch accounts should be enabled](https://github.com/tmobile/pacbot/wiki/Policies#Diagnostic-logs-in-Batch-accounts-should-be-enabled)
 32.	[Diagnostic logs in Service Bus should be enabled](https://github.com/tmobile/pacbot/wiki/Policies#Diagnostic-logs-in-Service-Bus-should-be-enabled)
-33.	[SQL Auditing settings should have Action Groups configured to capture critical activities](https://github.com/tmobile/pacbot/wiki/Policies#SQL-Auditing-settings-should-have-Action-Groups-configured-to-capture-critical-activities.)
+33.	[SQL Auditing settings should have Action Groups configured to capture critical activities](https://github.com/tmobile/pacbot/wiki/Policies#SQL-Auditing-settings-should-have-Action-Groups-configured-to-capture-critical-activities)
 34.	[An Active Directory administrator should be provisioned for SQL Servers](https://github.com/tmobile/pacbot/wiki/Policies#An-Active-Directory-administrator-should-be-provisioned-for-SQL-Servers)
 35.	[Configure Email In Data Security Settings](https://github.com/tmobile/pacbot/wiki/Policies#Configure-Email-In-Data-Security-Settings)
 36.	[Container Security Configuration](https://github.com/tmobile/pacbot/wiki/Policies#Container-Security-Configuration)
