@@ -215,54 +215,50 @@
 # PacBot Policies from Release 2.0 (Azure Policies)
 
 1.	[Install monitoring agent on your machines](https://github.com/tmobile/pacbot/wiki/Policies#Install-monitoring-agent-on-your-machines)
-2.	[Apply a Just In Time network access control](https://github.com/tmobile/pacbot/wiki/Policies#Apply-a-Just-In-Time-network-access-control)
+2.	[Apply a Just-In-Time network access control](https://github.com/tmobile/pacbot/wiki/Policies#Apply-a-Just-In-Time-network-access-control)
 3.	[Remediate vulnerabilities by a Vulnerability Assessment solution](https://github.com/tmobile/pacbot/wiki/Policies#Remediate-vulnerabilities-by-a-Vulnerability-Assessment-solution)
 4.	[Enable Adaptive Application Controls](https://github.com/tmobile/pacbot/wiki/Policies#Enable-Adaptive-Application-Controls)
 5.	[Resolve monitoring agent health issues on your machines](https://github.com/tmobile/pacbot/wiki/Policies#Resolve-monitoring-agent-health-issues-on-your-machines)
 6.	[Close management ports on your Virtual Machines](https://github.com/tmobile/pacbot/wiki/Policies#Close-management-ports-on-your-Virtual-Machines)
-7.	[Enable Network Security Groups on virtual machines](https://github.com/tmobile/pacbot/wiki/Policies#Enable-Network-Security-Groups-on-virtual-machines)
+7.	[Enable Network Security Groups on Virtual Machines](https://github.com/tmobile/pacbot/wiki/Policies#Enable-Network-Security-Groups-on-virtual-machines)
 8.	[Install a vulnerability assessment solution on your virtual machines](https://github.com/tmobile/pacbot/wiki/Policies#Install-a-vulnerability-assessment-solution-on-your-virtual-machines)
 9.	[Harden Network Security Group rules of internet facing Virtual Machines](https://github.com/tmobile/pacbot/wiki/Policies#Harden-Network-Security-Group-rules-of-internet-facing-Virtual-Machines)
-10.	[Blobcontainer should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Blobcontainer-should-be-tagged-with-mandatory-tags)
+10.	[Blob Container should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Blobcontainer-should-be-tagged-with-mandatory-tags)
 11.	[Disk should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Disk-should-be-tagged-with-mandatory-tags)
-12.	[Storageaccount should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Storageaccount-should-be-tagged-with-mandatory-tags)
-13.	[Resourcegroup should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Resourcegroup-should-be-tagged-with-mandatory-tags)
-14.	[Securitycenter should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Securitycenter-should-be-tagged-with-mandatory-tags)
-15.	[Networkinterface should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Networkinterface-should-be-tagged-with-mandatory-tags)
-16.	[Nsg should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Nsg-should-be-tagged-with-mandatory-tags)
-17.	[Vnet should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Vnet-should-be-tagged-with-mandatory-tags)
-18.	[Virtualmachine should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Virtualmachine-should-be-tagged-with-mandatory-tags)
-19.	[Sqldatabase should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Sqldatabase-should-be-tagged-with-mandatory-tags)
+12.	[Storage Account should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Storageaccount-should-be-tagged-with-mandatory-tags)
+13.	[Resource Group should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Resourcegroup-should-be-tagged-with-mandatory-tags)
+14.	[Security Center should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Securitycenter-should-be-tagged-with-mandatory-tags)
+15.	[Network Interface should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Networkinterface-should-be-tagged-with-mandatory-tags)
+16.	[NSG should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Nsg-should-be-tagged-with-mandatory-tags)
+17.	[VNet should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Vnet-should-be-tagged-with-mandatory-tags)
+18.	[Virtual Machine should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Virtualmachine-should-be-tagged-with-mandatory-tags)
+19.	[SQL Database should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Sqldatabase-should-be-tagged-with-mandatory-tags)
 20.	[Databricks should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Databricks-should-be-tagged-with-mandatory-tags)
-21.	[Sqlserver should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Sqlserver-should-be-tagged-with-mandatory-tags)
-22.	[Loadbalancer should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Loadbalancer-should-be-tagged-with-mandatory-tags)
-23.	[Mysqlserver should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Mysqlserver-should-be-tagged-with-mandatory-tags)
-
-
-
-
+21.	[Sql Server should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Sqlserver-should-be-tagged-with-mandatory-tags)
+22.	[Load Balancer should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Loadbalancer-should-be-tagged-with-mandatory-tags)
+23.	[MySQL Server should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#Mysqlserver-should-be-tagged-with-mandatory-tags)
 
 
 
 ## Non white-listed S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
 ### Description
-Unprotected S3 buckets are one of the major causes for data theft and intrusions. Except for the S3 buckets used for hosting static website, none of the S3 buckets should be globally accessible for unauthenticated users or for 'Any AWS Authenticate Users'.
+Unprotected S3 buckets are one of the major causes of data theft and intrusions. With the exception of S3 buckets used for hosting public websites, no S3 buckets should be publicly accessible for unauthenticated users or for 'Any AWS Authenticated Users'.
 
-AWS S3 buckets cannot be publicly accessible for WRITE/READ actions in order to protect S3 data from unauthorized users. An S3 bucket that allows WRITE (UPLOAD/DELETE) access to everyone (i.e. anonymous users) can provide attackers the capability to add, delete and replace objects within the bucket, which can lead to S3 data loss or unintended changes to applications using that bucket or a big bill.
+AWS S3 buckets cannot be publicly accessible for READ/WRITE actions in order to protect S3 data from unauthorized users. An S3 bucket that allows WRITE (UPLOAD/DELETE) access to everyone (i.e. anonymous users) can provide attackers the capability to add, delete and replace objects within the bucket, which can lead to data loss, unintended changes to applications using the S3 bucket, a big bill or all three.
 
 ### Resolution
 To remediate this issue:
-1) S3 buckets should be protected by using the bucket ACL and bucket policies
-2) If you want to share data via S3 buckets to other users
-3) you could create pre-signed URLs which will be valid only for short duration
+1) S3 buckets should be protected by using the bucket ACL and bucket policies.
+2) If you want to share data via S3 buckets to other users.
+3) you could create pre-signed URLs which will be valid only for short duration.
 4) For example, the following command will generate a pre-signed URL for the file 'samplefile.zip':
  aws s3 presign --expires-in 36000 s3://sharedfolder/samplefile.zip
 5) This command will generate pre-signed URLS for every object in a S3 bucket.
  ```
  aws s3 ls --recursive s3://sharedfolder | awk '{print $4}' | while read line; do aws s3 presign --expires-in 36000 s3://sharedfolder/$line; done
 ```
-6) For all automation-related work use the bucket policy and grant access to the required roles.
+6) For all automation-related work, use the bucket policy and grant access to the required roles.
 
 ## Security groups should not have inbound rule allowing 0.0.0.0/0 for non-DMZ resources.
 ### Pre-requisite: Security Groups Inventory
@@ -270,60 +266,60 @@ To remediate this issue:
 It is best practice to allow required IP ranges and specific port in the security groups that will be used for securing EC2 instances in private subnets.
 ### Resolution
 To remediate this issue:
-1) Edit the security groups and allow only specific IP ranges and ports
+1) Edit the security groups and allow only specific IP ranges and ports.
 
 
-## RDS snapshots should not be publicly accessible
+## RDS snapshots should not be publicly accessible.
 ### Pre-requisite: RDS Snapshot Inventory
 ### Description
-A RDS snapshot may contain sensitive or customer information. No RDS snapshot should be made public from our accounts. There are very rare cases where this might be required. Those cases have to go through exception process.
+A RDS snapshot may contain sensitive or customer information. No RDS snapshot should be made public, although there may be some rare cases where this is required. Such cases have to go through the exemption process.
 ### Resolution
 To remediate this issue:
-1) Make the snapshot private
+1) Make the snapshot private.
 
 ## EC2 instances should not have any publicly accessible ports
 ### Pre-requisite: EC2 Inventory
 ### Description
-EC2 instances should not be directly accessible from internet (Except for the servers in DMZ zone). Ideally these instances should be behind firewall (AWS WAF or any other firewall).
+EC2 instances should not be publicly accessible from internet (Except for the servers in DMZ zone). Ideally these instances should be behind a firewall (AWS WAF or any other firewall).
 ### Resolution
 To remediate this issue:
-1) Do not allow global access to well known ports of an EC2 instance directly.
+1) Do not allow public access to well known ports of an EC2 instance directly.
 
-## EC2 instance should not have guard duty findings
+## EC2 instance should not have GuardDuty findings.
 ### Pre-requisite: EC2 Inventory
 ### Description
 Amazon GuardDuty is a managed threat detection service that continuously monitors your VPC flow logs, CloudTrail event logs and DNS logs for malicious or unauthorized behavior. When GuardDuty detects a suspicious or unexpected behavior in your AWS account, it generates a finding. A finding is a notification that contains information about a potential security threat identified by the GuardDuty service. The finding details includes data about the finding actor, the AWS resource(s) involved in the suspicious activity, the time when the activity occurred and so on.
 ### Resolution
 To remediate this issue:
-1) Follow the step by step guide line provided for each finding from the Guard Duty console
+1) Follow the step by step guide line provided for each finding from the GuardDuty console.
 
-## Security group with RDP port 3389 should not be open to internet
+## Security group with RDP port 3389 should not be publicly accessible.
 ### Pre-requisite: Security Group Inventory
 ### Description
 Global permission to access the well known services like RDP on port 3389 (Windows RDP) should not be allowed.
 ### Resolution
 To remediate this issue:
-1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+1) Do not allow public access to well known ports of an EC2 instance directly (except for 80 and 443).
 
-## Amazon EBS volumes should not be underutilized
+## Amazon EBS volumes should not be underutilized.
 ### Pre-requisite:EBS volume Inventory
 ### Description
 Charges begin when a volume is created. If a volume remains unattached or has very low write activity (excluding boot volumes) for a period of time, the volume is probably not being used.
 ### Resolution
 To remediate this issue:
-1) Consider creating a snapshot and deleting the volume to reduce costs
+1) Consider creating a snapshot and deleting the volume to reduce costs.
 #### Alert Criteria
 Yellow: A volume is unattached or had less than 1 IOPS per day for the past 7 days.
 
-## EBS snapshots should not be publicly accessible
+## EBS snapshots should not be publicly accessible.
 ### Pre-equisite:EBS Snapshot Inventory
 ### Description
-Depending on the purpose for which the EBS was used, the snapshot might carry sensitive information about our cloud ecosystem or might carry customer PII or CPNI or it could be anything. The cases where we need to make a snapshot public is very rare, those cases have to go through an exception process
+Depending on the purpose for which the EBS was used, the snapshot might carry sensitive information about its cloud ecosystem, customer PII, customer CPNI or other sensitive data. The cases where a publicly accessible snapshot is very rare; such cases have to go through an exemption process.
 ### Resolution
 To remediate this issue:
-1) Make the snapshot private
+1) Make the snapshot private.
 
-## RDS snapshot should not be publicly accessible
+## RDS snapshot should not be publicly accessible.
 ### Pre-requisite: Snapshot Inventory
 ### Description
 A RDS snapshot may contain sensitive or customer information. No RDS snapshot should be made public from our accounts. There are very rare cases where this might be required. Those cases have to go through exception process.
