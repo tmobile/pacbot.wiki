@@ -1506,6 +1506,204 @@ Auditing should be enabled on advanced data security settings on SQL Server
 To remediate this issue:
 1) Auditing should be enabled on advanced data security settings on SQL Server
 
+## Audit unrestricted network access to storage accounts
+### Pre-requisite: Storageaccount Inventory
+### Description
+Audit unrestricted network access in your storage account firewall settings. Instead, configure network rules so only applications from allowed networks can access the storage account. To allow connections from specific internet or on-premise clients, access can be granted to traffic from specific Azure virtual networks or to public internet IP address ranges
+
+### Resolution
+To remediate this issue:
+1) 
+
+## Audit Storage VNet Integration
+### Pre-requisite: Storageaccount Inventory
+### Description
+Audit Storage Vnet Integration
+
+### Resolution
+To remediate this issue:
+1) 
+
+## Secure transfer to storage accounts should be enabled
+### Pre-requisite: Storageaccount Inventory
+### Description
+Audit requirement of Secure transfer in your storage account. Secure transfer is an option that forces your storage account to accept requests only from secure connections (HTTPS). Use of HTTPS ensures authentication between the server and the service and protects data in transit from network layer attacks such as man-in-the-middle, eavesdropping, and session-hijacking
+
+### Resolution
+To remediate this issue:
+1) 
+
+## Metric alert rules should be configured on Batch accounts
+### Pre-requisite: Batchaccounts Inventory
+### Description
+Audit configuration of metric alert rules on Batch account to enable the required metric
+
+### Resolution
+To remediate this issue:
+1) 
+
+## Diagnostic logs in Batch accounts should be enabled
+### Pre-requisite: Batchaccounts Inventory
+### Description
+Audit enabling of diagnostic logs. This enables you to recreate activity trails to use for investigation purposes; when a security incident occurs or when your network is compromised
+### Resolution
+To remediate this issue:
+1) 
+
+## Diagnostic logs in Service Bus should be enabled
+### Pre-requisite: Namespaces Inventory
+### Description
+Audit enabling of diagnostic logs. This enables you to recreate activity trails to use for investigation purposes; when a security incident occurs or when your network is compromised
+### Resolution
+To remediate this issue:
+1)
+
+## SQL Auditing settings should have Action Groups configured to capture critical activities
+### Pre-requisite: Sqlserver Inventory
+### Description
+The AuditActionsAndGroups property should contain at least SUCCESSFUL_DATABASE_AUTHENTICATION_GROUP, FAILED_DATABASE_AUTHENTICATION_GROUP, BATCH_COMPLETED_GROUP to ensure a thorough audit logging
+### Resolution
+To remediate this issue:
+1) 
+
+## An Active Directory administrator should be provisioned for SQL Servers
+### Pre-requisite: Sqlserver Inventory
+### Description
+Audit provisioning of an Azure Active Directory administrator for SQL Server to enable Azure AD authentication. Azure AD authentication enables simplified permission management and centralized identity management of database users and other Microsoft services
+### Resolution
+To remediate this issue:
+1)
+
+## Configure Email In Data Security Settings
+### Pre-requisite: Sqlserver Inventory
+### Description
+Ensure that an email address is provided for the 'Send alerts to' field in the Advanced Data Security server settings. This email address receives alert notifications when anomalous activities are detected on SQL servers.
+### Resolution
+To remediate this issue:
+1) 
+
+## Container Security Configuration
+### Pre-requisite: Virtualmachine Inventory
+### Description
+Vulnerabilities in container security configurations should be remediated
+### Resolution
+To remediate this issue:
+1) 
+
+## VMs wo enabled disk encryption will be monitored by Security Center as recommendations
+### Pre-requisite: Virtualmachine Inventory
+### Description
+Disk encryption should be applied on virtual machines
+### Resolution
+To remediate this issue:
+1) 
+
+## Just In Time network access control should be applied on Virtual Machines
+### Pre-requisite: Virtualmachine Inventory
+### Description
+Possible network Just In Time (JIT) access will be monitored by Azure Security Center as recommendations
+### Resolution
+To remediate this issue:
+1) 
+
+## Transparent Data Encryption on SQL databases should be enabled
+### Pre-requisite: Sqldatabase Inventory
+### Description
+Transparent Data Encryption on SQL databases should be enabled
+### Resolution
+To remediate this issue:
+1)  Audit transparent data encryption status for SQL databases       
+
+## IP Forwarding on Virtual Machines should be disabled
+### Pre-requisite: Virtualmachine Inventory
+### Description
+Enabling IP forwarding on a virtual machine should be reviewed by the network security team
+### Resolution
+To remediate this issue:
+1)  Enabling IP forwarding on a virtual machine should be reviewed by the network security team 
+
+## Monitor missing Endpoint Protection in Security Center
+### Pre-requisite: Virtualmachine Inventory
+### Description
+Enabling IP forwarding on a virtual machine should be reviewed by the network security teamServers without an installed Endpoint Protection agent will be monitored by Azure Security Center as recommendations
+### Resolution
+To remediate this issue:
+1)  Servers should be installed with  Endpoint Protection agent 
+
+## Diagnostic logs in namespaces should be enabled
+### Pre-requisite: Namespaces Inventory
+### Description
+Diagnostic logs in Namespaces should be enabled
+### Resolution
+To remediate this issue:
+1)  This enables you to recreate activity trails to use for investigation purposes,when a security incident occurs or when your network is compromised
+
+## SQL Auditing for configured number of retention days
+### Pre-requisite: Sqlserver Inventory
+### Description
+SQL servers should be configured with auditing retention days greater than 90 days
+### Resolution
+To remediate this issue:
+1)  Audit SQL servers configured with an auditing retention period of less than 90 days
+
+    
+## SQL TDE protector encryption check
+### Pre-requisite: Sqlserver Inventory
+### Description
+SQL server TDE protector should be encrypted with your own key
+### Resolution
+To remediate this issue:
+1)  Transparent Data Encryption (TDE) with your own key support provides increased transparency and control over the TDE Protector, increased security with an HSM-backed external service, and promotion of separation of duties
+
+## Vulnerability assessment should be enabled on SQL servers
+### Pre-requisite: Sqlserver Inventory
+### Description
+Vulnerability assessment should be enabled on your SQL servers
+### Resolution
+To remediate this issue:
+1)  Audit Azure SQL servers which do not have recurring vulnerability assessment scans enabled. Vulnerability assessment can discover, track, and help you remediate potential database vulnerabilities
+
+## Sensitive data in SQL databases should be classified
+### Pre-requisite: Sqldatabase Inventory
+### Description
+Sensitive data in your SQL databases should be classified
+### Resolution
+To remediate this issue:
+1)  Sensitive data in your SQL databases should be classified
+
+## Subnets should be associated with a Network Security Group
+### Pre-requisite: Subnets Inventory
+### Description
+Subnets should be associated with a Network Security Group
+### Resolution
+To remediate this issue:
+1)  Protect your subnet from potential threats by restricting access to it with a Network Security Group (NSG)
+
+
+## System updates should be installed on Virtual Machines
+### Pre-requisite: Virtualmachine Inventory
+### Description
+Missing security system updates on your servers will be monitored by Azure Security Center as recommendations
+### Resolution
+To remediate this issue:
+1)  System updates should be up to date
+
+## Diagnostic logs in Key Vault should be enabled
+### Pre-requisite: Vaults Inventory
+### Description
+Diagnostic logs in Key Vault should be enabled
+### Resolution
+To remediate this issue:
+1)  Diagnostic logs in Key Vault should be enabled
+
+## Diagnostic logs in Logic Apps should be enabled
+### Pre-requisite: Workflows Inventory
+### Description
+Diagnostic logs in Logic Apps should be enabled
+### Resolution
+To remediate this issue:
+1)  This enables you to recreate activity trails to use for investigation purposes,when a security incident occurs or when your network is compromised
+
 
 ```
      We are working to make all of the policies available in the open source version. 
