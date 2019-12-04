@@ -1487,6 +1487,26 @@ Inbound rules should not allow access from Any or Internet ranges
 To remediate this issue:
 1) Access through Internet-facing endpoint should be restricted.
 
+
+## Adaptive Application Controls should be enabled on virtual machines
+### Pre-requisite: Virtualmachine Inventory
+### Description
+Adaptive Application Controls should be enabled on virtual machines
+
+### Resolution
+To remediate this issue:
+1) 
+
+## Advanced Data Security SQL Server should have auditing enabled
+### Pre-requisite: Sqlserver Inventory
+### Description
+Auditing should be enabled on advanced data security settings on SQL Server
+
+### Resolution
+To remediate this issue:
+1) Auditing should be enabled on advanced data security settings on SQL Server
+
+
 ```
      We are working to make all of the policies available in the open source version. 
      This is not the exhaustive list.
