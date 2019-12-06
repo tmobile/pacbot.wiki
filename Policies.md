@@ -77,7 +77,7 @@
 
 20.	[VPCs should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
 
-21.	[Elastic search resources should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+21.	[Elasticsearch resources should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
 22.	[API resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
@@ -89,17 +89,17 @@
 
 26.	[Elasticache resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-27.	[Elasticip resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+27.	[ElasticIP resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
 28.	[Elasticsearch resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-29.	[Emr resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+29.	[EMR resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-30.	[Eni resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+30.	[ENI resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
 31.	[KMS resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-32.	[Rdsdb resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+32.	[RDS DB resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
 33.	[Redshift resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
@@ -129,17 +129,17 @@
 
 46.	[EBS Volume should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-47.	[Snstopic should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+47.	[SNS Topic should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
 48.	[EC2 instances should not be publicly accessible on port 80.](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-80)
 
-49.	[Elastic Search endpoint should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#elastic-search-endpoint-should-not-be-open-to-internet)
+49.	[Elasticsearch endpoint should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#elastic-search-endpoint-should-not-be-open-to-internet)
 
 50.	[Application ELB should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#elb-should-not-be-exposed-to-internet)
 
 51.	[Classic ELB should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#elb-should-not-be-exposed-to-internet)
 
-52.	[Redshift attached Security Group should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#redshift-attached-security-group-should-not-be-publicly-accessible)
+52.	[Redshift-attached Security Group should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#redshift-attached-security-group-should-not-be-publicly-accessible)
 
 53.	[Non-whitelisted S3 buckets should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible)
 
@@ -159,7 +159,7 @@
 
 3.	[Non-Whitelisted IAM Role should not have EC2 RunInstance privilege.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-ec2-runinstance-privilege)
 
-4.	[Non-whitelisted IAM Role Should not have Lambda privilege.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-lambda-privilege)
+4.	[Non-whitelisted IAM Role should not have Lambda privilege.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-lambda-privilege)
 
 
 # PacBot Policies from Release 1.3
@@ -172,44 +172,46 @@
 
 4.	[EC2 instances should not be publicly accessible on default MySQL port 3306.](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-default-mysql-port-3306)
 
-5.	[Cloudfront should not have unauthorized HTML content.](https://github.com/tmobile/pacbot/wiki/Policies#cloudfront-should-not-have-unauthorized-html-content)
+5.	[CloudFront should not have unauthorized HTML content.](https://github.com/tmobile/pacbot/wiki/Policies#cloudfront-should-not-have-unauthorized-html-content)
 
 
 # PacBot Policies from Release 1.4
 
-1.	[S3 bucket should not have hosting website or redirecting requests](https://github.com/tmobile/pacbot/wiki/Policies#S3-bucket-should-not-have-hosting-website-or-redirecting-requests)
+1.	[S3 bucket should not have hosting website or redirecting requests.](https://github.com/tmobile/pacbot/wiki/Policies#S3-bucket-should-not-have-hosting-website-or-redirecting-requests)
 
-2.	[Unauthorized Cloudfront Content Distribution](https://github.com/tmobile/pacbot/wiki/Policies#Unauthorized-Cloudfront-Content-Distribution)
+2.	[Unauthorized Cloudfront content distribution.](https://github.com/tmobile/pacbot/wiki/Policies#Unauthorized-Cloudfront-Content-Distribution)
 
-3.	[EC2 instances should not be publicly accessible on default SQL Browser port 1434](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-default-SQL-Browser-port-1434)
+3.	[EC2 instances should not be publicly accessible on default SQL Browser port 1434.](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-default-SQL-Browser-port-1434)
 
-4.	[EC2 instances should not be publicly accessible on default POSTGRESQL port 5432](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-default-POSTGRESQL-port-5432)
-5.	[EC2 instances should not be publicly accessible on port 3389](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-port-3389)
+4.	[EC2 instances should not be publicly accessible on default POSTGRESQL port 5432.](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-default-POSTGRESQL-port-5432)
+5.	[EC2 instances should not be publicly accessible on port 3389.](https://github.com/tmobile/pacbot/wiki/Policies#EC2-instances-should-not-be-publicly-accessible-on-port-3389)
 
-6.	[MFA should be enabled for Root User](https://github.com/tmobile/pacbot/wiki/Policies#MFA-should-be-enabled-for-Root-User)
+6.	[MFA should be enabled for Root User.](https://github.com/tmobile/pacbot/wiki/Policies#MFA-should-be-enabled-for-Root-User)
 
-7.	[Cloudtrail should be enabled in multi region](https://github.com/tmobile/pacbot/wiki/Policies#Cloudtrail-should-be-enabled-in-multi-region)
+7.	[CloudTrail should be enabled in multi region.](https://github.com/tmobile/pacbot/wiki/Policies#Cloudtrail-should-be-enabled-in-multi-region)
 
-8.	[ACM certificate should not expire in mentioned days from current date](https://github.com/tmobile/pacbot/wiki/Policies#ACM-certificate-should-not-expire-in-mentioned-days-from-current-date)
+8.	[ACM Certificate should not expire in a configurable number of days from the current date.](https://github.com/tmobile/pacbot/wiki/Policies#ACM-certificate-should-not-expire-in-mentioned-days-from-current-date)
 
-9.	[IAM certificate should not expire in mentioned days from current date](https://github.com/tmobile/pacbot/wiki/Policies#IAM-certificate-should-not-expire-in-mentioned-days-from-current-date)
+9.	[IAM certificate should not expire in mentioned days from current date.](https://github.com/tmobile/pacbot/wiki/Policies#IAM-certificate-should-not-expire-in-mentioned-days-from-current-date)
 
-10.	[Access log should be enabled to ELB and attached to mentioned bucket](https://github.com/tmobile/pacbot/wiki/Policies#Access-log-should-be-enabled-to-elb-and-attached-to-mentioned-bucket)
+10.	[Access log should be enabled to ELB and attached to mentioned bucket.](https://github.com/tmobile/pacbot/wiki/Policies#Access-log-should-be-enabled-to-elb-and-attached-to-mentioned-bucket)
 
-11.	[Access log should be enabled to cloudfront and attached to mentioned bucket](https://github.com/tmobile/pacbot/wiki/Policies#Access-log-should-be-enabled-to-cloudfront-and-attached-to-mentioned-bucket)
+11.	[Access log should be enabled to CloudFront and attached to mentioned bucket.](https://github.com/tmobile/pacbot/wiki/Policies#Access-log-should-be-enabled-to-cloudfront-and-attached-to-mentioned-bucket)
 
 # PacBot Policies from Release 1.5
 
 1.	[Private S3 buckets should be enabled with access logs.](https://github.com/tmobile/pacbot/wiki/Policies#Private-s3-buckets-should-be-enabled-with-access-logs)
 
-2.	[All Cloud watch events from all accounts should be sent to Dedicated Account default event bus.](https://github.com/tmobile/pacbot/wiki/Policies#All-Cloud-watch-events-from-all-accounts-should-be-sent-to-Dedicated-Account-default-event-bus)
+2.	[All CloudWatch events from all accounts should be sent to dedicated account default event bus.](https://github.com/tmobile/pacbot/wiki/Policies#All-Cloud-watch-events-from-all-accounts-should-be-sent-to-Dedicated-Account-default-event-bus)
 
 3.	[Low Utilization Amazon EC2 Instances Rule.](https://github.com/tmobile/pacbot/wiki/Policies#Low-Utilization-Amazon-EC2-Instances-Rule)
 
 # PacBot Policies from Release 1.6
 
 1.	[An EC2 instance should not have an S3, S4 or S5 vulnerability.](https://github.com/tmobile/pacbot/wiki/Policies#Any-Ec2-instance-should-not-have-S3-S4-S5-vulnerability)
-2.	[EC2 Public Access Port With S5 Vulnerability](https://github.com/tmobile/pacbot/wiki/Policies#Ec2-Public-Access-Port-With-S5-Vulnerability)
+
+2.	[EC2 Public Access Port With S5 vulnerability.](https://github.com/tmobile/pacbot/wiki/Policies#Ec2-Public-Access-Port-With-S5-Vulnerability)
+
 3.	[Every EC2 instance should be scanned by the Qualys vulnerability assessment tool at least once a month.](https://github.com/tmobile/pacbot/wiki/Policies#Every-EC2-instance-should-be-scanned-by-Qualys-vulnerability-assessment-tool-atleast-once-a-month)
 
 # PacBot Policies from Release 2.0 (Azure Policies)
@@ -560,15 +562,15 @@ Global permission to access the well known services like HTTP on port 80 should 
 To remediate this issue:
 1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
 
-## Elastic Search endpoint should not be publicly accessible.
+## Elasticsearch endpoint should not be publicly accessible.
 ### Pre-requisite: Elasticsearch Inventory
 ### Description
-AWS Elastic Search should not be publicly accessible from internet to protect data from unauthorized user access, data loss and possible leakage of sensitive data. As a general if you need to put anything internet facing it has to go through security review and approval from DSO.
+AWS Elasticsearch should not be publicly accessible from internet to protect data from unauthorized user access, data loss and possible leakage of sensitive data. As a general if you need to put anything internet facing it has to go through security review and approval from DSO.
 ### Resolution
 To remediate this issue:
 1) Make necessary changes to the access control policy and Security Groups to make the ES endpoint private.
 2) Allow only a specific list of IP addresses
-3) Once the Elastic Search endpoint is not publicly accessible PacBot will automatically close the issue.
+3) Once the Elasticsearch endpoint is not publicly accessible PacBot will automatically close the issue.
 4) You can also request exception from the policy violation details page.
 5) Secops will review and  involve DSO if required and grant exception and PacBot will automatically ignore this resource till the expiry of exception.
 
