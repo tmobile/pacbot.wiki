@@ -1,12 +1,12 @@
 # PacBot Policies
 
-1.	[Security groups should not have an inbound rule allowing 0.0.0.0/0 for non DMZ resources.](https://github.com/tmobile/pacbot/wiki/Policies#security-groups-should-not-have-inbound-rule-allowing-00000-for-non-dmz-resources)
+1.	[Security Groups should not have an inbound rule allowing 0.0.0.0/0 for non DMZ resources.](https://github.com/tmobile/pacbot/wiki/Policies#security-groups-should-not-have-inbound-rule-allowing-00000-for-non-dmz-resources)
 2.	[RDS snapshots should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#rds-snapshots-should-not-be-publicly-accessible)
 
 3.	[EC2 instances should not have any publicly accessible ports.](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-have-any-publicly-accessible-ports)
 
-4.	[EC2 instances should not have guard duty findings.](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instance-should-not-have-guard-duty-findings)
-5.	[Security groups with RDP port 3389 should not be open to internet.](https://github.com/tmobile/pacbot/wiki/Policies#security-group-with-rdp-port-3389-should-not-be-open-to-internet)
+4.	[EC2 instances should not have GuardDuty findings.](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instance-should-not-have-guard-duty-findings)
+5.	[Security Groups with RDP port 3389 should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#security-group-with-rdp-port-3389-should-not-be-open-to-internet)
 6.	[Amazon EBS volumes should not be underutilized.](https://github.com/tmobile/pacbot/wiki/Policies#amazon-ebs-volumes-should-not-be-underutilized) 
 7.	[EBS snapshots should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#ebs-snapshots-should-not-be-publicly-accessible)
 8.	[RDS snapshots should not be publicly accessible.]( https://github.com/tmobile/pacbot/wiki/Policies#rds-snapshot-should-not-be-publicly-accessible)
@@ -16,8 +16,8 @@
 12.	[Application ELB should not be in unused state.](https://github.com/tmobile/pacbot/wiki/Policies#application-elb-should-not-be-in-unused-state)
 13.	[RDS database endpoints should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#rds-database-endpoints-should-not-be-publicly-accessible)
 14.	[All AWS accounts should follow the IAM password policy.](https://github.com/tmobile/pacbot/wiki/Policies#all-aws-accounts-should-follow-the-iam-password-policy)
-15.	[AWS Guard Duty service should be enabled on all regions of all AWS accounts.](https://github.com/tmobile/pacbot/wiki/Policies#aws-guard-duty-service-should-be-enabled-on-all-regions-of-all-aws-accounts)
-16.	[Security groups should not be in unused state.](https://github.com/tmobile/pacbot/wiki/Policies#security-groups-should-not-be-in-unused-state)
+15.	[AWS GuardDuty service should be enabled on all regions of all AWS accounts.](https://github.com/tmobile/pacbot/wiki/Policies#aws-guard-duty-service-should-be-enabled-on-all-regions-of-all-aws-accounts)
+16.	[Security Groups should not be in unused state.](https://github.com/tmobile/pacbot/wiki/Policies#security-groups-should-not-be-in-unused-state)
 17.	[EBS volumes should not be in unused state.](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-state)
 18.	[Load balancer should not be idle.](https://github.com/tmobile/pacbot/wiki/Policies#load-balancer-should-not-be-idle)
 19.	[Classic ELB should not be in unused state.](https://github.com/tmobile/pacbot/wiki/Policies#classic-elb-should-not-be-in-unused-state)
@@ -55,111 +55,111 @@
 
 9.	[AWS EMR should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-10.	[AWS KMS should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+10.	[AWS KMS should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-11.	[Lambda functions should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+11.	[Lambda functions should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-12.	[RDS database should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+12.	[RDS database should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-13.	[Redshift should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+13.	[Redshift should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
 14.	[S3 should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-15.	[Security groups should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+15.	[Security Groups should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
 16.	[EBS volumes should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
 
-17.	[Cloud formation stacks should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+17.	[Cloud formation stacks should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-18.	[Subnets should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+18.	[Subnets should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-19.	[EBS volumes should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+19.	[EBS volumes should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-20.	[VPCs should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
+20.	[VPCs should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags) 
 
-21.	[Elastic search resources should be tagged with mandatory tags](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
+21.	[Elastic search resources should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-be-tagged-with-mandatory-tags)
 
-22.	[API resource should have standard region](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+22.	[API resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-23.	[App ELB resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+23.	[App ELB resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-24.	[Dynamo DB should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+24.	[Dynamo DB should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-25.	[EFS resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+25.	[EFS resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-26.	[Elasticache resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+26.	[Elasticache resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-27.	[Elasticip resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+27.	[Elasticip resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-28.	[Elasticsearch resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+28.	[Elasticsearch resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-29.	[Emr resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+29.	[Emr resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-30.	[Eni resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+30.	[Eni resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-31.	[KMS resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+31.	[KMS resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-32.	[Rdsdb resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+32.	[Rdsdb resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-33.	[Redshift resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+33.	[Redshift resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-34.	[VPC resource should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+34.	[VPC resource should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-35.	[Asg should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+35.	[ASG should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-36.	[Classicelb should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+36.	[Classic ELB should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-37.	[Lambda should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+37.	[Lambda should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-38.	[Launchconfig should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+38.	[LaunchConfig should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-39.	[RDS Snapshot should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+39.	[RDS Snapshot should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-40.	[EC2 instance should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+40.	[EC2 instance should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-41.	[S3 should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+41.	[S3 should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-42.	[Security group should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+42.	[Security Group should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-43.	[Snapshot should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+43.	[Snapshot should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-44.	[Stack should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+44.	[Stack should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-45.	[Subnet should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+45.	[Subnet should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-46.	[EBS Volume should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+46.	[EBS Volume should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
-47.	[Snstopic should have standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
+47.	[Snstopic should have a standard region.](https://github.com/tmobile/pacbot/wiki/Policies#aws-resources-should-have-standard-region)
 
 48.	[EC2 instances should not be publicly accessible on port 80.](https://github.com/tmobile/pacbot/wiki/Policies#ec2-instances-should-not-be-publicly-accessible-on-port-80)
 
-49.	[Elastic Search endpoint should not be open to internet.](https://github.com/tmobile/pacbot/wiki/Policies#elastic-search-endpoint-should-not-be-open-to-internet)
+49.	[Elastic Search endpoint should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#elastic-search-endpoint-should-not-be-open-to-internet)
 
-50.	[Application ELB should not be exposed to internet.](https://github.com/tmobile/pacbot/wiki/Policies#elb-should-not-be-exposed-to-internet)
+50.	[Application ELB should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#elb-should-not-be-exposed-to-internet)
 
-51.	[Classic ELB should not be exposed to internet.](https://github.com/tmobile/pacbot/wiki/Policies#elb-should-not-be-exposed-to-internet)
+51.	[Classic ELB should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#elb-should-not-be-exposed-to-internet)
 
 52.	[Redshift attached Security Group should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#redshift-attached-security-group-should-not-be-publicly-accessible)
 
-53.	[Non whitelisted S3 buckets should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible)
+53.	[Non-whitelisted S3 buckets should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-s3-buckets-should-not-be-publicly-accessible)
 
-54.	[Unapproved security groups should not have inbound rule allowing 0.0.0.0/0 for any port.](https://github.com/tmobile/pacbot/wiki/Policies#unapproved-security-groups-should-not-have-open-to-internet-port)
+54.	[Unapproved Security Groups should not have inbound rule allowing 0.0.0.0/0 for any port.](https://github.com/tmobile/pacbot/wiki/Policies#unapproved-security-groups-should-not-have-open-to-internet-port)
 
-55.	[Security group with SSH port 22 should not be open to the internet.](https://github.com/tmobile/pacbot/wiki/Policies#unapproved-security-groups-should-not-have-open-to-internet-port)
+55.	[Security Group with SSH port 22 should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#unapproved-security-groups-should-not-have-open-to-internet-port)
 
-56.	[Non-White listed SQS resources should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-sqs-resources-should-not-be-publicly-accessible)
+56.	[Non-Whitelisted SQS resources should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-sqs-resources-should-not-be-publicly-accessible)
 
 57.	[EBS volumes should not be in unused or untagged state.](https://github.com/tmobile/pacbot/wiki/Policies#ebs-volumes-should-not-be-in-unused-or-untagged-state)
 
 # PacBot Policies from Release 1.2
 
-1.	[Non White listed IAM users should not have core networking privileges.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-users-should-not-have-core-networking-privileges)
+1.	[Non-Whitelisted IAM users should not have core networking privileges.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-users-should-not-have-core-networking-privileges)
 
-2.	[Non white listed IAM Roles should not have core networking privileges.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-roles-should-not-have-core-networking-privileges)
+2.	[Non-whitelisted IAM Roles should not have core networking privileges.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-roles-should-not-have-core-networking-privileges)
 
-3.	[Non White listed IAM Role should not have EC2 RunInstance privilege.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-ec2-runinstance-privilege)
+3.	[Non-Whitelisted IAM Role should not have EC2 RunInstance privilege.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-ec2-runinstance-privilege)
 
-4.	[Non white listed IAM Role Should not have Lambda privilege.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-lambda-privilege)
+4.	[Non-whitelisted IAM Role Should not have Lambda privilege.](https://github.com/tmobile/pacbot/wiki/Policies#non-white-listed-iam-role-should-not-have-lambda-privilege)
 
 
 # PacBot Policies from Release 1.3
@@ -240,7 +240,7 @@
 
 
 
-## Non white-listed S3 buckets should not be publicly accessible
+## Non-whitelisted S3 buckets should not be publicly accessible
 ### Pre-requisite: S3 Inventory
 ### Description
 Unprotected S3 buckets are one of the major causes of data theft and intrusions. With the exception of S3 buckets used for hosting public websites, no S3 buckets should be publicly accessible for unauthenticated users or for 'Any AWS Authenticated Users'.
@@ -260,19 +260,19 @@ To remediate this issue:
 ```
 6) For all automation-related work, use the bucket policy and grant access to the required roles.
 
-## Security groups should not have inbound rule allowing 0.0.0.0/0 for non-DMZ resources.
+## Security Groups should not have inbound rule allowing 0.0.0.0/0 for non-DMZ resources.
 ### Pre-requisite: Security Groups Inventory
 ### Description
 It is best practice to allow required IP ranges and specific port in the security groups that will be used for securing EC2 instances in private subnets.
 ### Resolution
 To remediate this issue:
-1) Edit the security groups and allow only specific IP ranges and ports.
+1) Edit the Security Groups and allow only specific IP ranges and ports.
 
 
 ## RDS snapshots should not be publicly accessible.
 ### Pre-requisite: RDS Snapshot Inventory
 ### Description
-A RDS snapshot may contain sensitive or customer information. No RDS snapshot should be made public, although there may be some rare cases where this is required. Such cases have to go through the exemption process.
+An RDS snapshot may contain sensitive or customer information. No RDS snapshot should be made public, although there may be some rare cases where this is required. Such cases have to go through the exception process.
 ### Resolution
 To remediate this issue:
 1) Make the snapshot private.
@@ -293,7 +293,7 @@ Amazon GuardDuty is a managed threat detection service that continuously monitor
 To remediate this issue:
 1) Follow the step by step guide line provided for each finding from the GuardDuty console.
 
-## Security group with RDP port 3389 should not be publicly accessible.
+## Security Group with RDP port 3389 should not be publicly accessible.
 ### Pre-requisite: Security Group Inventory
 ### Description
 Global permission to access the well known services like RDP on port 3389 (Windows RDP) should not be allowed.
@@ -314,7 +314,7 @@ Yellow: A volume is unattached or had less than 1 IOPS per day for the past 7 da
 ## EBS snapshots should not be publicly accessible.
 ### Pre-equisite:EBS Snapshot Inventory
 ### Description
-Depending on the purpose for which the EBS was used, the snapshot might carry sensitive information about its cloud ecosystem, customer PII, customer CPNI or other sensitive data. The cases where a publicly accessible snapshot is very rare; such cases have to go through an exemption process.
+Depending on the purpose for which the EBS was used, the snapshot might carry sensitive information about its cloud ecosystem, customer PII, customer CPNI or other sensitive data. The cases where a publicly accessible snapshot is very rare; such cases have to go through an exception process.
 ### Resolution
 To remediate this issue:
 1) Make the snapshot private.
@@ -322,7 +322,7 @@ To remediate this issue:
 ## RDS snapshot should not be publicly accessible.
 ### Pre-requisite: Snapshot Inventory
 ### Description
-A RDS snapshot may contain sensitive or customer information. No RDS snapshot should be made public from our accounts. There are very rare cases where this might be required. Those cases have to go through exception process.
+An RDS snapshot may contain sensitive or customer information. No RDS snapshot should be made public from our accounts. There are very rare cases where this might be required. Those cases have to go through exception process.
 ### Resolution
 To remediate this issue:
 1) Make the snapshot private
@@ -372,7 +372,7 @@ To remediate this issue:
 A publicly accessible database end-point would be vulnerable to bruteforce login attempts and subsequent data leak /loss. Unauthorised access attempts should be restricted to minimize security risks.
 ### Resolution
 To remediate this issue:
-1) To restrict access to any publicly accessible RDS database instance, you must disable the database Publicly Accessible flag and update the VPC security group associated with the instance.
+1) To restrict access to any publicly accessible RDS database instance, you must disable the database Publicly Accessible flag and update the VPC Security Group associated with the instance.
 
 ## All AWS accounts should follow the IAM password policy
 ### Pre-requisite: Account Inventory
@@ -385,21 +385,21 @@ To remediate this issue:
 3) On the left menu select Password Policy which should be the bottom option
 4) Set the Minimum Password Length form field to XX (or higher) and Select each of the checkboxes so that all four required complexity options are selected
 
-## AWS Guard Duty service should be enabled on all regions of all AWS accounts
+## AWS GuardDuty service should be enabled on all regions of all AWS accounts
 ### Pre-requisite: Account Inventory
 ### Description
-All the AWS accounts should have guard duty enabled. Amazon GuardDuty is a managed threat detection service that continuously monitors for malicious or unauthorized behavior to help you protect your AWS accounts and workloads. It monitors for activity such as unusual API calls or potentially unauthorized deployments that indicate a possible account compromise. GuardDuty also detects potentially compromised instances or reconnaissance by attackers
+All the AWS accounts should have GuardDuty enabled. Amazon GuardDuty is a managed threat detection service that continuously monitors for malicious or unauthorized behavior to help you protect your AWS accounts and workloads. It monitors for activity such as unusual API calls or potentially unauthorized deployments that indicate a possible account compromise. GuardDuty also detects potentially compromised instances or reconnaissance by attackers
 ### Resolution
 To remediate this issue:
 1) Enable Guardduty for all regions.
 
-## Security groups should not be in unused state
+## Security Groups should not be in unused state.
 ### Pre-requisite: Sg Inventory
 ### Description
-Cleaning up un-used security groups is best practice to keep the security groups upto date and relevant.
+Cleaning up un-used Security Groups is best practice to keep the Security Groups up to date and relevant.
 ### Resolution
 To remediate this issue:
-1) Delete the unused security groups
+1) Delete the unused Security Groups.
 
 ## EBS volumes should not be in unused state
 ### Pre-requisite: Volume Inventory
@@ -545,14 +545,14 @@ To remediate this issue:
 This policy can applied for all AWS resources types which can be taggable. example(EC2/S3/Lambda/RDS.....).
 
 
-## AWS Resources should have standard region 
+## AWS Resources should have a standard region. 
 ### Description
 All AWS assets in T-Mobile using some standard region (us-est/west). As part of this rule if the resource finds non-standard region it should report as violation.
 
 ### Resolution
 To remediate this issue:
 
-## EC2 instances should not be publicly accessible on port 80
+## EC2 instances should not be publicly accessible on port 80.
 ### Pre-requisite: EC2 Inventory
 ### Description
 Global permission to access the well known services like HTTP on port 80 should not be allowed.
@@ -560,20 +560,20 @@ Global permission to access the well known services like HTTP on port 80 should 
 To remediate this issue:
 1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
 
-## Elastic Search endpoint should not be open to internet
+## Elastic Search endpoint should not be publicly accessible.
 ### Pre-requisite: Elasticsearch Inventory
 ### Description
 AWS Elastic Search should not be publicly accessible from internet to protect data from unauthorized user access, data loss and possible leakage of sensitive data. As a general if you need to put anything internet facing it has to go through security review and approval from DSO.
 ### Resolution
 To remediate this issue:
-1) Make necessary changes to the access control policy and security groups to make the ES endpoint private 
+1) Make necessary changes to the access control policy and Security Groups to make the ES endpoint private.
 2) Allow only a specific list of IP addresses
-3) Once the Elastic Search endpoint is not publicly accessible PacBot will auotmatically close the issue
-4) You can also request exception from the policy violation details page
+3) Once the Elastic Search endpoint is not publicly accessible PacBot will automatically close the issue.
+4) You can also request exception from the policy violation details page.
 5) Secops will review and  involve DSO if required and grant exception and PacBot will automatically ignore this resource till the expiry of exception.
 
-##  ELB should not be exposed to internet
-### Pre-requisite: Appelb/classicelb Inventory
+##  ELB should not be publicly accessible.
+### Pre-requisite: App ELB/classic ELB Inventory
 ### Description
 All internet facing ELB's will be marked as a policy violation. You would need to request for an exception by providing
 Cloud Application Name
@@ -596,16 +596,16 @@ A Redshift snapshot may contain sensitive or customer information. No RDS snapsh
 To remediate this issue:
 1) Make the snapshot private
 
-##  Unapproved security groups should not have open to internet port
+##  Unapproved Security Groups should not have publicly accessible port.
 ### Pre-requisite: Sg Inventory
 ### Description
-It is a best practice to allow only required ip ranges and specific port in the security groups. There are cases where security group should allow access to everyone, for those cases request for an exception.
+It is a best practice to allow only required ip ranges and specific port in the Security Groups. There are cases where security group should allow access to everyone, for those cases request for an exception.
 
 ### Resolution
 To remediate this issue:
 1) Edit the security groups and allow only specific IP ranges and ports
 
-##  Non White listed SQS resources should not be publicly accessible
+##  Non-Whitelisted SQS resources should not be publicly accessible.
 ### Pre-requisite: SQS Inventory
 ### Description
 
@@ -613,7 +613,7 @@ To remediate this issue:
 ### Resolution
 To remediate this issue:
 
-##  EBS volumes should not be in unused or untagged state
+##  EBS volumes should not be in unused or untagged state.
 ### Pre-requisite: Volume Inventory
 ### Description
 AWS Volume resource should not be untagged or unused to avoid the cost.
@@ -622,7 +622,7 @@ AWS Volume resource should not be untagged or unused to avoid the cost.
 To remediate this issue:
 
 
-## Non White listed IAM users should not have core networking privileges
+## Non-Whitelisted IAM users should not have core networking privileges.
 ### Pre-requisite: Iamuser Inventory
 ### Description
 Anyone outside CCOE admins not supposed to have these permissions
@@ -637,7 +637,7 @@ To remediate this issue:
 1) Attach deny policy / remove elevated permissions
 2) If you want exception you may please request exception for this rule through PacBot.
 
-## Non White listed IAM Roles should not have core networking privileges
+## Non-Whitelisted IAM Roles should not have core networking privileges
 ### Pre-requisite: Iamrole Inventory
 ### Description
 None of the roles supposed to have these permissions
@@ -651,10 +651,10 @@ To remediate this issue:
 1) Attach deny policy / remove elevated permissions
 2) If you want exception you may please request exception for this rule through PacBot.
 
-##  Non White listed IAM Role should not have EC2 RunInstance privilege
-### Pre-requisite: Iamrole Inventory
+##  Non-Whitelisted IAM Role should not have EC2 RunInstance privilege
+### Pre-requisite: IAM Role Inventory
 ### Description
- IAM roles donot have the permission to launch instances
+ IAM roles do not have the permission to launch instances
 List of privileges it’s checking right now
 ```
     ec2:*,*,ec2:RunInstances
@@ -664,8 +664,8 @@ List of privileges it’s checking right now
 To remediate this issue:
 1) Remove run instance permission from the role or if you want exception you may please request exception for this rule through PacBot.
 
-##  Non white listed IAM Role Should not have Lambda privilege
-### Pre-requisite: Iamrole Inventory
+##  Non-whitelisted IAM Role Should not have Lambda privilege
+### Pre-requisite: IAM Role Inventory
 ### Description
  IAM roles not supposed to have lambda function creation permissions
 List of privileges it’s checking right now are
@@ -693,7 +693,7 @@ To remediate this issue:
 ## EC2 instances should not be publicly accessible on port 8080
 ### Pre-requisite: EC2 Inventory
 ### Description
-This rule creates an issue, if the port 8080 is open to internet.
+This rule creates an issue, if the port 8080 is publicly accessible.
 
 ### Resolution
 To remediate this issue:
@@ -867,7 +867,7 @@ To remediate this issue:
 ## EC2 Public Access Port With S5 Vulnerability 
 ### Pre-requisite: EC2 Inventory
 ### Description
-An EC2 instance with remotely exploitable vulnerability (S5) should not be open to internet, this instance can be easily compromised from a remote location
+An EC2 instance with remotely exploitable vulnerability (S5) should not be publicly accessible, this instance can be easily compromised from a remote location
 
 ### Resolution
 To remediate this issue:
@@ -904,7 +904,7 @@ To remediate this issue:
 ## Remediate vulnerabilities by a Vulnerability Assessment solution 
 ### Pre-requisite: Virtualmachine Inventory
 ### Description
-This is Azure security rule
+This is an Azure security rule.
 
 ### Resolution
 To remediate this issue:
