@@ -11,7 +11,7 @@
 7.	[EBS snapshots should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#ebs-snapshots-should-not-be-publicly-accessible)
 8.	[RDS snapshots should not be publicly accessible.]( https://github.com/tmobile/pacbot/wiki/Policies#rds-snapshot-should-not-be-publicly-accessible)
 9.	[Amazon Redshift clusters should not be underutilized.](https://github.com/tmobile/pacbot/wiki/Policies#amazon-redshift-clusters-should-not-be-underutilized)
-10.	[Elastic IPs should not be in unused state.](https://github.com/tmobile/pacbot/wiki/Policies#elastic-ip-should-not-be-in-unused-state)
+10.	[ElasticIPs should not be in unused state.](https://github.com/tmobile/pacbot/wiki/Policies#elastic-ip-should-not-be-in-unused-state)
 11.	[Amazon RDS DB instances should not be idle.](https://github.com/tmobile/pacbot/wiki/Policies#amazon-rds-db-instances-should-not-be-idle)
 12.	[Application ELB should not be in unused state.](https://github.com/tmobile/pacbot/wiki/Policies#application-elb-should-not-be-in-unused-state)
 13.	[RDS database endpoints should not be publicly accessible.](https://github.com/tmobile/pacbot/wiki/Policies#rds-database-endpoints-should-not-be-publicly-accessible)
@@ -28,7 +28,7 @@
 24.	[CORP ADFS integrated AWS accounts should not have IAM account for individuals.](https://github.com/tmobile/pacbot/wiki/Policies#corp-adfs-integrated-aws-accounts-should-not-have-iam-account-for-individuals)
 25.	[Non Admin IAM roles should not have full IAM access.](https://github.com/tmobile/pacbot/wiki/Policies#non-admin-iam-roles-should-not-have-full-iam-access)
 26.	[Lambda function invocations count should not exceed the threshold.](https://github.com/tmobile/pacbot/wiki/Policies#lambda-function-invocations-count-should-not-exceed-the-threshold)
-27.	[All Mongo DB instances should be protected with access control mechanism.](https://github.com/tmobile/pacbot/wiki/Policies#all-mongo-db-instances-should-be-protected-with-access-control-mechanism)
+27.	[All MongoDB instances should be protected with access control mechanism.](https://github.com/tmobile/pacbot/wiki/Policies#all-mongo-db-instances-should-be-protected-with-access-control-mechanism)
 28.	[IAM access key must be rotated every 90 days.](https://github.com/tmobile/pacbot/wiki/Policies#iam-access-key-must-be-rotated-every-90-days)
 29.	[All publicly accessible API behind API gateway should be protected with at least one custom authorizer.](https://github.com/tmobile/pacbot/wiki/Policies#all-publicly-accessible-api-behind-api-gateway-should-be-protected-at-least-one-custom-authorizer)
 30.	[IAM users should not be inactive for more than 90 days.](https://github.com/tmobile/pacbot/wiki/Policies#iam-users-should-not-be-inactive-for-more-than-90-days)
@@ -232,7 +232,7 @@
 
 8.	[Install a vulnerability assessment solution on your Virtual Machines.](https://github.com/tmobile/pacbot/wiki/Policies#Install-a-vulnerability-assessment-solution-on-your-virtual-machines)
 
-9.	[Harden Network Security Group rules of internet facing Virtual Machines.](https://github.com/tmobile/pacbot/wiki/Policies#Harden-Network-Security-Group-rules-of-internet-facing-Virtual-Machines)
+9.	[Harden Network Security Group rules of publicly accessible Virtual Machines.](https://github.com/tmobile/pacbot/wiki/Policies#Harden-Network-Security-Group-rules-of-internet-facing-Virtual-Machines)
 
 10.	[Blob Container should be tagged with mandatory tags.](https://github.com/tmobile/pacbot/wiki/Policies#Blobcontainer-should-be-tagged-with-mandatory-tags)
 
@@ -346,7 +346,7 @@ To remediate this issue:
 ## RDS snapshot should not be publicly accessible.
 ### Prerequisite: Snapshot inventory
 ### Description
-An RDS snapshot may contain sensitive or customer information. No RDS snapshot should be made public from our accounts. There are very rare cases where this might be required. Those cases have to go through exception process.
+An RDS snapshot may contain sensitive or customer information. No RDS snapshot should be made public from our accounts. There are very rare cases where this might be required. Those cases have to go through an exception process.
 ### Resolution
 To remediate this issue:
 1) Make the snapshot private.
@@ -362,9 +362,9 @@ Yellow: A running cluster had less than 5% cluster-wide average CPU utilization 
 ### Resolution
 To remediate this issue:
 1) Consider shutting down the cluster and taking a final snapshot
-2) Or downsizeg the cluster
+2) Or downsize the cluster
 
-## Elastic IP should not be in unused state.
+## ElasticIP should not be in unused state.
 ### Prerequisite: ElasticIP inventory
 ### Description
 EIPs are static IP addresses designed for dynamic cloud computing. Unlike traditional static IP addresses, EIPs can mask the failure of an instance or Availability Zone by remapping a public IP address to another instance in your account. A nominal charge is imposed for an EIP that is not associated with a running instance.
@@ -393,7 +393,7 @@ To remediate this issue:
 ## RDS database endpoints should not be publicly accessible.
 ### Prerequisite: RDS DB inventory
 ### Description
-A publicly accessible database end-point would be vulnerable to bruteforce login attempts and subsequent data leak /loss. Unauthorised access attempts should be restricted to minimize security risks.
+A publicly accessible database end-point would be vulnerable to brute force login attempts and subsequent data leak /loss. Unauthorized access attempts should be restricted to minimize security risks.
 ### Resolution
 To remediate this issue:
 1) To restrict access to any publicly accessible RDS database instance, you must disable the database Publicly Accessible flag and update the VPC Security Group associated with the instance.
@@ -415,7 +415,7 @@ To remediate this issue:
 All the AWS accounts should have GuardDuty enabled. Amazon GuardDuty is a managed threat detection service that continuously monitors for malicious or unauthorized behavior to help you protect your AWS accounts and workloads. It monitors for activity such as unusual API calls or potentially unauthorized deployments that indicate a possible account compromise. GuardDuty also detects potentially compromised instances or reconnaissance by attackers
 ### Resolution
 To remediate this issue:
-1) Enable Guardduty for all regions.
+1) Enable GuardDuty for all regions.
 
 ## Security Groups should not be in unused state.
 ### Prerequisite: SG inventory
@@ -442,7 +442,7 @@ To remediate this issue:
 1) If your load balancer has no active back-end instance then consider registering instances or deleting your load balancer
 
 ## Classic ELB should not be in unused state.
-### Prerequisite: Classic ELB Inventory
+### Prerequisite: Classic ELB inventory
 ### Description
 Un-used assets should be terminated promptly for obvious cost saving reasons
 ### Resolution
@@ -452,7 +452,7 @@ To remediate this issue:
 ## EC2 instances should not be in stopped state for more than 60 days.
 ### Prerequisite: EC2 inventory
 ### Description
-Stopped EC2 instances still incur cost for the volumes, elastic IP associated with it, potential AWS marketplace license costs as well.
+Stopped EC2 instances still incur cost for the volumes, ElasticIP associated with it, potential AWS marketplace license costs as well.
 ### Resolution
 To remediate this issue:
 1) Terminate the EC2 instance if it is no longer required.
@@ -496,7 +496,7 @@ To remediate this issue:
 Only the role named 'Admin' should have full access to IAM. No other AWS role is supposed have IAM full access.
 ### Resolution
 To remediate this issue:
-1) Remove the IAM privilleges from that role.
+1) Remove the IAM privileges from that role.
 
 ## Lambda function invocations count should not exceed the threshold.
 ### Prerequisite: Lambda inventory
@@ -506,10 +506,10 @@ AWS Lambda is cheap but is pay per use. An errant lambda function calling itself
 To remediate this issue:
 1) Review the code and design and inspect if there is any problem with the logic. If it known and expected behavior please request for an exception.
 
-## All Mongo DB instances should be protected with access control mechanism.
+## All MongoDB instances should be protected with access control mechanism.
 ### Prerequisite: EC2 inventory
 ### Description
-To prevent data theft and data loss all Mongo DBs should be protected with access control mechanism.
+To prevent data theft and data loss all, MongoDB servers should be protected with access control mechanism.
 ### Resolution
 To remediate this issue:
 1) Disable anonymous access to MongoDB
@@ -585,22 +585,22 @@ To remediate this issue:
 ## Elasticsearch endpoint should not be publicly accessible.
 ### Prerequisite: Elasticsearch inventory
 ### Description
-AWS Elasticsearch should not be publicly accessible from internet to protect data from unauthorized user access, data loss and possible leakage of sensitive data. As a general if you need to put anything internet facing it has to go through security review and approval from DSO.
+AWS Elasticsearch should not be publicly accessible from internet to protect data from unauthorized user access, data loss and possible leakage of sensitive data. As a general rule, if you need to make anything publicly accessible it has to go through security review and approval from DSO.
 ### Resolution
 To remediate this issue:
 1) Make necessary changes to the access control policy and Security Groups to make the ES endpoint private.
 2) Allow only a specific list of IP addresses
 3) Once the Elasticsearch endpoint is not publicly accessible PacBot will automatically close the issue.
 4) You can also request exception from the policy violation details page.
-5) Secops will review and  involve DSO if required and grant exception and PacBot will automatically ignore this resource till the expiry of exception.
+5) SecOps will review and  involve DSO if required and grant exception and PacBot will automatically ignore this resource till the expiry of exception.
 
 ##  ELB should not be publicly accessible.
-### Prerequisite: App ELB/Classic ELB Inventory
+### Prerequisite: App ELB/Classic ELB inventory
 ### Description
-All internet facing ELB's will be marked as a policy violation. You would need to request for an exception by providing Cloud Application Name
+All publicly accessible ELB's will be marked as a policy violation. You would need to request an exception by providing a cloud application name.
 What component of the application is made public?
 Why it has to be public?
-What data will be exposed via the internet facing system?
+What data will be exposed via the publicly accessible system?
  
 The reason why all internet-facing are marked as violation is, the number of cases where we need to have internet-facing load balancers is small and these legitimate cases will be reviewed and granted exception. Developer often associate internet-facing load balancers for internal applications and end up exposing sensitive data.
 
@@ -611,7 +611,7 @@ To remediate this issue:
 ##  Redshift attached Security Group should not be publicly accessible.
 ### Prerequisite: Redshift inventory
 ### Description
-A Redshift snapshot may contain sensitive or customer information. No RDS snapshot should be made public from our accounts. There are very rare cases where this might be required. Those cases have to go through exception process. 
+A Redshift snapshot may contain sensitive or customer information. No RDS snapshot should be made public from our accounts. There are very rare cases where this might be required. Those cases have to go through an exception process. 
 
 ### Resolution
 To remediate this issue:
@@ -739,7 +739,7 @@ To remediate this issue:
 1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443).
 
 
-## Cloudfront should not have unauthorized HTML content.
+## CloudFront should not have unauthorized HTML content.
 ### Prerequisite: CloudFront inventory
 ### Description
 This rule checks if the CloudFront has unauthorized HTML content, if so then it creates a violation.
@@ -777,10 +777,10 @@ Global permission to access the well known services like TCP on port 1434 (SQL B
 To remediate this issue:
 1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443).
 
-## EC2 instances should not be publicly accessible on default POSTGRESQL port 5432.
+## EC2 instances should not be publicly accessible on default This is an Azure security rule. port 5432.
 ### Prerequisite: EC2 inventory
 ### Description
-Global permission to access the well known services like TCP on port 5432 (POSTGRESQL) should not be allowed.
+Global permission to access the well known services like TCP on port 5432 (This is an Azure security rule.) should not be allowed.
 
 ### Resolution
 To remediate this issue:
@@ -816,7 +816,7 @@ To remediate this issue:
 ## ACM certificate should not expire in mentioned days from current date.
 ### Prerequisite: ACM Certificate inventory
 ### Description
-ACM certificate should not expire in mentioned days from current date
+ACM certificate should not expire in mentioned days from current date.
 
 ### Resolution
 To remediate this issue:
@@ -834,7 +834,7 @@ To remediate this issue:
 ## Access log should be enabled to ELB and attached to mentioned bucket.
 ### Prerequisite: App ELB/Classic ELB inventory
 ### Description
-Access log should be enabled to App ELB/Classic ELB and attached to mentioned bucket
+Access log should be enabled to App ELB/Classic ELB and attached to mentioned bucket.
 
 ### Resolution
 To remediate this issue:
@@ -847,7 +847,7 @@ Access log should be enabled to CloudFront and attached to mentioned bucket.
 
 ### Resolution
 To remediate this issue:
-1) Access log should be enabled to CloudFront and attached to mentioned bucket
+1) Access log should be enabled to CloudFront and attached to mentioned bucket.
 
 ## Private s3 buckets should be enabled with access logs.
 ### Prerequisite: S3 inventory
@@ -871,16 +871,16 @@ To remediate this issue:
 ### Prerequisite: Account inventory
 ### Description
 Checks the Amazon Elastic Compute Cloud (Amazon EC2) instances that were running at any time during the last 14 days and alerts you if the daily CPU utilization was 10% or less and network I/O was 5 MB or less on 4 or more days. Running instances generate hourly usage charges. Although some scenarios can result in low utilization by design, you can often lower your costs by managing the number and size of your instances. 
-An instance had 10% or less daily average CPU utilization and 5 MB or less network I/O on at least 4 of the previous 14 days
+An instance had 10% or less daily average CPU utilization and 5 MB or less network I/O on at least 4 of the previous 14 days.
 
 ### Resolution
 To remediate this issue:
 1) Consider stopping or terminating instances that have low utilization, or scale the number of instances by using Auto Scaling.
 
-## Any EC2 instance should not have S3, S4, or S5 vulnerability.
+## Any EC2 instance should not have an S3, S4, or S5 vulnerability.
 ### Prerequisite: EC2 inventory
 ### Description
-If an EC2 Instance having S5, S4 and S3 vulnerability report it as an issue with severity high, medium and low respectively.
+If an EC2 Instance having an S5, S4 and S3 vulnerability report it as an issue with severity high, medium and low respectively.
 
 ### Resolution
 To remediate this issue:
@@ -892,7 +892,7 @@ An EC2 instance with remotely exploitable vulnerability (S5) should not be publi
 
 ### Resolution
 To remediate this issue:
-1) Immediately remove the internet access,Apply the vulnerability fix
+1) Immediately remove the internet access,Apply the vulnerability fix.
 
 ## Every EC2 instance should be scanned by Qualys vulnerability assessment tool at least once a month.
 ### Prerequisite: EC2 inventory
@@ -943,7 +943,7 @@ To remediate this issue:
 ## Resolve monitoring agent health issues on your machines.
 ### Prerequisite: Virtual Machine inventory
 ### Description
-This is Azure Security Rule
+This is an Azure security rule.
 
 ### Resolution
 To remediate this issue:
@@ -952,7 +952,7 @@ To remediate this issue:
 ## Close management ports on your Virtual Machines.
 ### Prerequisite: Virtual Machine inventory
 ### Description
-This is Azure Security Rule
+This is an Azure security rule.
 
 ### Resolution
 To remediate this issue:
@@ -961,7 +961,7 @@ To remediate this issue:
 ## Enable Network Security Groups on virtual machines.
 ### Prerequisite: Virtual Machine inventory
 ### Description
-This is Azure Secuirty Rule
+This is an Azure security rule.
 
 ### Resolution
 To remediate this issue:
@@ -970,16 +970,16 @@ To remediate this issue:
 ## Install a vulnerability assessment solution on your virtual machines.
 ### Prerequisite: Virtual Machine inventory
 ### Description
-The vulnerability assessment in Azure Security Center is part of the Security Center virtual machine (VM) recommendations. If Security Center doesnt find a vulnerability assessment solution installed on your VM, it recommends that you install one. A partner agent, after being deployed, starts reporting vulnerability data to the partner’s management platform. In turn, the partners management platform provides vulnerability and health monitoring data back to Security Center. You can quickly identify vulnerable VMs on the Security Center dashboard. Switch to the partner management console directly from Security Center for additional reports and information.
+The vulnerability assessment in Azure Security Center is part of the Security Center virtual machine (VM) recommendations. If Security Center doesn't find a vulnerability assessment solution installed on your VM, it recommends that you install one. A partner agent, after being deployed, starts reporting vulnerability data to the partner’s management platform. In turn, the partners management platform provides vulnerability and health monitoring data back to Security Center. You can quickly identify vulnerable VMs on the Security Center dashboard. Switch to the partner management console directly from Security Center for additional reports and information.
 
 ### Resolution
 To remediate this issue:
 1)  
 
-## Harden Network Security Group rules of internet facing Virtual Machines.
+## Harden Network Security Group rules of publicly accessible Virtual Machines.
 ### Prerequisite: Virtual Machine inventory
 ### Description
-This is Azure Secuirty Rule
+This is an Azure security rule.
 
 ### Resolution
 To remediate this issue:
@@ -997,7 +997,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1009,7 +1009,7 @@ Tag name: Role
 Example value: Webserver
 
 
-Each asset should at least have these 4 mandatory tags. You can have additional tags as well
+Each asset should at least have these 4 mandatory tags. You can have additional tags as well.
 ### Resolution
 To remediate this issue:
 1) Add the mandatory tags to the assets
@@ -1027,7 +1027,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide).
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer to naming conventions).
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1039,7 +1039,7 @@ Tag name: Role
 Example value: Webserver
 
 
-Each asset should at least have these 4 mandatory tags. You can have additional tags as well
+Each asset should at least have these 4 mandatory tags. You can have additional tags as well.
 ### Resolution
 To remediate this issue:
 1) Add the mandatory tags to the assets
@@ -1059,7 +1059,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1089,7 +1089,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1101,7 +1101,7 @@ Tag name: Role
 Example value: Webserver
 
 
-Each asset should at least have these 4 mandatory tags. You can have additional tags as well
+Each asset should at least have these 4 mandatory tags. You can have additional tags as well.
 ### Resolution
 To remediate this issue:
 1) Add the mandatory tags to the assets
@@ -1119,7 +1119,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1131,7 +1131,7 @@ Tag name: Role
 Example value: Webserver
 
 
-Each asset should at least have these 4 mandatory tags. You can have additional tags as well
+Each asset should at least have these 4 mandatory tags. You can have additional tags as well.
 ### Resolution
 To remediate this issue:
 1) Add the mandatory tags to the assets
@@ -1149,7 +1149,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1179,7 +1179,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1209,7 +1209,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1240,7 +1240,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1271,7 +1271,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1283,7 +1283,7 @@ Tag name: Role
 Example value: Webserver
 
 
-Each asset should at least have these 4 mandatory tags. You can have additional tags as well
+Each asset should at least have these 4 mandatory tags. You can have additional tags as well.
 ### Resolution
 To remediate this issue:
 1) Add the mandatory tags to the assets
@@ -1302,7 +1302,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1332,7 +1332,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1362,7 +1362,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1374,7 +1374,7 @@ Tag name: Role
 Example value: Webserver
 
 
-Each asset should at least have these 4 mandatory tags. You can have additional tags as well
+Each asset should at least have these 4 mandatory tags. You can have additional tags as well.
 ### Resolution
 To remediate this issue:
 1) Add the mandatory tags to the assets
@@ -1393,7 +1393,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1423,7 +1423,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1435,7 +1435,7 @@ Tag name: Role
 Example value: Webserver
 
 
-Each asset should at least have these 4 mandatory tags. You can have additional tags as well
+Each asset should at least have these 4 mandatory tags. You can have additional tags as well.
 ### Resolution
 To remediate this issue:
 1) Add the mandatory tags to the assets
@@ -1454,7 +1454,7 @@ Notes
 This value for the application tag should be the approved application name give for the project during the cloud on-boarding process. Unknown applications will be marked for review and possible termination.
 
 Tag name: Environment
-Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (Refer Naming guide)
+Example value: Production or Non Production or Non Production::qat1 or Non Production::dit1 (refer to your naming conventions)
 
 Notes
 The value for environment should distinguish the asset as a Production or Non Production class. You can further qualify Non Production assets using the :: separator. Look at the examples 3 and 4.
@@ -1466,7 +1466,7 @@ Tag name: Role
 Example value: Webserver
 
 
-Each asset should at least have these 4 mandatory tags. You can have additional tags as well
+Each asset should at least have these 4 mandatory tags. You can have additional tags as well.
 ### Resolution
 To remediate this issue:
 1) Add the mandatory tags to the assets
