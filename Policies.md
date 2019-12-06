@@ -361,8 +361,8 @@ Yellow: A running cluster has not had a connection in the last 7 days.
 Yellow: A running cluster had less than 5% cluster-wide average CPU utilization for 99% of the last 7 days.
 ### Resolution
 To remediate this issue:
-1) Consider shutting down the cluster and taking a final snapshot
-2) Or downsize the cluster
+1) Consider shutting down the cluster and taking a final snapshot, or
+2) Downsize the cluster.
 
 ## ElasticIP should not be in unused state.
 ### Prerequisite: ElasticIP inventory
@@ -370,8 +370,8 @@ To remediate this issue:
 EIPs are static IP addresses designed for dynamic cloud computing. Unlike traditional static IP addresses, EIPs can mask the failure of an instance or Availability Zone by remapping a public IP address to another instance in your account. A nominal charge is imposed for an EIP that is not associated with a running instance.
 ### Resolution
 To remediate this issue:
-1) Associate the EIP with a running active instance.
-2) Or Release the unassociated EIP.
+1) Associate the EIP with a running active instance, or
+2) Release the unassociated EIP.
 
 
 ## Amazon RDS DB instances should not be idle.
@@ -538,7 +538,7 @@ To remediate this issue:
 IAM users who have not logged into AWS and have no API activity for 90 days will be considered inactive IAM users and their accounts will be terminated.
 ### Resolution
 To remediate this issue:
-1) Reach out to xxxxxx@t-mobile.com for exceptions
+1) Resolution may depend on specific IAM policies.
 
 ## AWS service limits should be upgraded to match growing needs.
 ### Prerequisite: Account inventory
@@ -580,7 +580,7 @@ To remediate this issue:
 Global permission to access the well known services like HTTP on port 80 should not be allowed.
 ### Resolution
 To remediate this issue:
-1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443)
+1) Do not allow global access to well known ports of an EC2 instance directly (except for 80 and 443).
 
 ## Elasticsearch endpoint should not be publicly accessible.
 ### Prerequisite: Elasticsearch inventory
@@ -745,10 +745,9 @@ To remediate this issue:
 This rule checks if the CloudFront has unauthorized HTML content, if so then it creates a violation.
 
 ### Resolution
-To remediate this issue:
-1) 
+
 ### Note
-This policy can be applied for all AWS resources types which has regions. example(EC2/S3/Lambda/RDS.....).
+This policy can be applied for all AWS resources types which has regions. example (EC2/S3/Lambda/RDS etc.)
 
 ## S3 bucket should not have hosting website or redirecting requests.
 ### Prerequisite: S3 inventory
@@ -756,8 +755,6 @@ This policy can be applied for all AWS resources types which has regions. exampl
 This rule checks for S3 bucket containing website configuration.If its true then its an issue.
 
 ### Resolution
-To remediate this issue:
-1) 
 
 ## Unauthorized CloudFront Content Distribution.
 ### Prerequisite: CloudFront inventory
@@ -765,8 +762,6 @@ To remediate this issue:
 This policy checks for unauthorized CloudFront distribution.
 
 ### Resolution
-To remediate this issue:
-1) 
 
 ## EC2 instances should not be publicly accessible on default SQL Browser port 1434.
 ### Prerequisite: EC2 inventory
@@ -883,7 +878,6 @@ To remediate this issue:
 If an EC2 Instance having an S5, S4 and S3 vulnerability report it as an issue with severity high, medium and low respectively.
 
 ### Resolution
-To remediate this issue:
 
 ## EC2 Public Access Port With S5 vulnerability.
 ### Prerequisite: EC2 inventory
@@ -892,7 +886,8 @@ An EC2 instance with remotely exploitable vulnerability (S5) should not be publi
 
 ### Resolution
 To remediate this issue:
-1) Immediately remove the internet access,Apply the vulnerability fix.
+1) Immediately remove the internet access
+2) Apply the vulnerability fix.
 
 ## Every EC2 instance should be scanned by Qualys vulnerability assessment tool at least once a month.
 ### Prerequisite: EC2 inventory
@@ -920,9 +915,13 @@ Just-in-time (JIT) virtual machine (VM) access can be used to lock down inbound 
 
 ### Resolution
 To remediate this issue:
-1) Open the Security Center dashboard.,In the left pane, select Just-in-time VM access.,The Just-in-time VM access window opens.,Select the Recommended tab.,Under VIRTUAL MACHINE, click the VMs that you want to enable. This puts a checkmark next to a VM.
+1) Open the Security Center dashboard.
+2) In the left pane, select Just-in-time VM access.
+3) The Just-in-time VM access window opens.
+4) Select the Recommended tab.
+5) Under VIRTUAL MACHINE, click the VMs that you want to enable. This puts a checkmark next to a VM.
 
-## Remediate vulnerabilities by a Vulnerability Assessment solution.
+## Remediate vulnerabilities by installing a Vulnerability Assessment solution.
 ### Prerequisite: Virtual Machine inventory
 ### Description
 This is an Azure security rule.
@@ -938,7 +937,8 @@ Application control helps you deal with malicious and/or unauthorized software, 
 
 ### Resolution
 To remediate this issue:
-1) Open the Security Center dashboard.,In the left pane select Adaptive application controls located under Advanced cloud defense and Follow the guidelines.
+1) Open the Security Center dashboard.
+2) In the left pane select Adaptive application controls located under Advanced Cloud Defense and follow the guidelines.
 
 ## Resolve monitoring agent health issues on your machines.
 ### Prerequisite: Virtual Machine inventory
@@ -964,8 +964,6 @@ To remediate this issue:
 This is an Azure security rule.
 
 ### Resolution
-To remediate this issue:
-1)
 
 ## Install a vulnerability assessment solution on your virtual machines.
 ### Prerequisite: Virtual Machine inventory
@@ -973,8 +971,6 @@ To remediate this issue:
 The vulnerability assessment in Azure Security Center is part of the Security Center virtual machine (VM) recommendations. If Security Center doesn't find a vulnerability assessment solution installed on your VM, it recommends that you install one. A partner agent, after being deployed, starts reporting vulnerability data to the partner’s management platform. In turn, the partners management platform provides vulnerability and health monitoring data back to Security Center. You can quickly identify vulnerable VMs on the Security Center dashboard. Switch to the partner management console directly from Security Center for additional reports and information.
 
 ### Resolution
-To remediate this issue:
-1)  
 
 ## Harden Network Security Group rules of publicly accessible Virtual Machines.
 ### Prerequisite: Virtual Machine inventory
@@ -982,8 +978,6 @@ To remediate this issue:
 This is an Azure security rule.
 
 ### Resolution
-To remediate this issue:
-1) 
 
 ## Blobcontainer should be tagged with mandatory tags.
 ### Prerequisite: Blobcontainer inventory
